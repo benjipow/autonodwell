@@ -10,3 +10,5 @@ node_modules
 .wrangler
 .gitignore
 site-meta.json
+# Marketing agent instructions are internal
+marketing
