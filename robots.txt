@@ -1,0 +1,6 @@
+# Autonodwell: search engines and AI assistants are welcome.
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://www.autonodwell.com/sitemap.xml

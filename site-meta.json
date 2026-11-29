@@ -1,0 +1,13 @@
+{
+  "origin": "https://www.autonodwell.com",
+  "pages": {
+    "home": { "path": "/", "title": "Custom Homebuilding Made More Attainable | Autonodwell", "description": "Autonodwell is a homebuilding platform connecting family budgets to custom home design, land, and financing in one process. See a preliminary all-in estimate, free.", "faq": true, "sitemap": 1.0 },
+    "how-it-works": { "path": "/how-it-works", "title": "How It Works: From Budget to Keys in Seven Stages | Autonodwell", "description": "The seven stages from budget to move-in, the licensed professionals behind each one, and what a preliminary estimate is and isn't.", "sitemap": 0.9 },
+    "vision": { "path": "/vision", "title": "Why Home Prices Outpaced Wages, and What We're Building | Autonodwell", "description": "Since 1970, new-home prices have risen far faster than wages. Founder Sarah Sapone, AIA, on the gap and the platform Autonodwell is building to close it.", "sitemap": 0.9 },
+    "partner": { "path": "/partner", "title": "Partner With Us: Investors, Lenders and Builders | Autonodwell", "description": "Whether you're financing a factory or a first home, cost is the question. Investors, lenders, builders and landowners: partner with Autonodwell.", "faq": true, "sitemap": 0.8 },
+    "offers": { "path": "/offers", "title": "Exclusive Offers Near You | Autonodwell", "description": "Choose your state and ZIP code to see local Autonodwell offers, including an exclusive rate on an architecture floor plan review.", "sitemap": 0.6 },
+    "offer-signup": { "path": "/offer-signup", "title": "Get Exclusive Rates | Autonodwell", "description": "Claim your local Autonodwell offer.", "noindex": true },
+    "privacy": { "path": "/privacy", "title": "Privacy Policy | Autonodwell", "description": "How Autonodwell collects, uses and protects your information.", "sitemap": 0.3 },
+    "terms": { "path": "/terms", "title": "Terms of Service | Autonodwell", "description": "The terms for using the Autonodwell website and its estimates.", "sitemap": 0.3 }
+  }
+}
