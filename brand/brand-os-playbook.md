@@ -1,6 +1,6 @@
 # Autonodwell Brand OS Playbook — Edition 1.1 (Replacement Pages)
 
-**Date:** November 27, 2026 (updated November 29: policy tailwind, Financing matches; updated November 30: homepage and app hero, "architect" word rule) · **Prepared by:** Benji Pow · **Based on:** Sarah + Namrata meeting, Sprint 1 Messaging Canvas, Sarah's two-market strategy notes
+**Date:** November 27, 2026 (updated November 29: policy tailwind, Financing matches; updated November 30: homepage and app hero, "architect" word rule, homepage headline is Tagline B by founder decision) · **Prepared by:** Benji Pow · **Based on:** Sarah + Namrata meeting, Sprint 1 Messaging Canvas, Sarah's two-market strategy notes
 **How to use:** Each section below replaces the matching page in "Autonodwell Werkroom playbook.docx" (Edition 1.0, October 2026). Pages not listed here stay as they are. Items marked [VERIFY] need Sarah's confirmation before public use.
 
 ---
@@ -17,7 +17,9 @@
 
 Retired: "Your home, your future, your way" (no longer used on the cover or in ads).
 
-**Tagline usage rule:** Tagline A goes on ads, the website hero, the app and consumer email. Tagline B goes on PR, investor materials, keynotes and the founder's LinkedIn. Never use both as headlines in the same piece. No additional taglines will be added.
+**Tagline usage rule:** Tagline A goes on ads, ad landing pages, the app and consumer email. Tagline B goes on the **website homepage headline** (founder decision, Nov 30, 2026), PR, investor materials, keynotes and the founder's LinkedIn. Never use both as headlines in the same piece. No additional taglines will be added.
+
+**Why the homepage uses Tagline B:** Sarah wants the homepage to lead with the angle of helping Americans dream about building again. The subtext under it carries the practical promise (architect, estimate, permit roadmap). Keep it this way; don't switch the homepage headline to Tagline A.
 
 ---
 
@@ -135,7 +137,8 @@ The hero is where a new visitor first meets the differentiator, so it leads with
 
 | | Copy | Where |
 |---|---|---|
-| **Headline** | Home design from what you can *afford*. (Tagline A) | Website homepage, app home, `/try-it-free` |
+| **Headline, website homepage** | Making the American Dream *buildable* again. (Tagline B, founder decision) | Website homepage only |
+| **Headline, app and ads** | Home design from what you can *afford*. (Tagline A) | App home, `/try-it-free`, ads |
 | **Subtext (approved)** | Design a home around your budget. Get a licensed architect, a cost estimate and a permit roadmap for your land, before you commit. | Website homepage, app home, app page description |
 | **Subtext, next version** | Start with your budget. A licensed architect designs your home and prepares permit-ready plans, built from a precision kit of parts. | Only once the paid permit package and the kit are live [VERIFY] |
 
@@ -145,7 +148,7 @@ The hero is where a new visitor first meets the differentiator, so it leads with
 - "Land" suggests Autonodwell finds land. The hero already owns land.
 - "Financing … in one seamless process" suggests Autonodwell provides financing. Autonodwell is not a lender or mortgage broker, and "seamless" can't be proven yet.
 
-**Tagline note:** Sarah restored Tagline B as the homepage headline on Nov 29. On Nov 30 it went back to Tagline A to follow the tagline usage rule (Cover). A note to Sarah is drafted; switch back if she prefers.
+**Tagline note:** the homepage headline is Tagline B by Sarah's decision (Nov 30, 2026): she wants it to help Americans dream about building again. It was briefly switched to Tagline A that morning and changed back the same day. Don't change it again without her sign-off.
 
 ### Word rule: architect, not consultant (added November 30, 2026)
 
