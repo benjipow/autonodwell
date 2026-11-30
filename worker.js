@@ -34,7 +34,7 @@ const LEGACY = {
   // policies
   "/privacy-policy": "/privacy", "/terms-of-service": "/terms", "/terms-and-conditions": "/terms",
   // start the dream home questionnaire
-  "/try-it-free": "/#start", "/get-started": "/#start", "/start": "/#start", "/book": "/#start", "/book-now": "/#start", "/appointment": "/#start",
+  "/get-started": "/try-it-free", "/try": "/try-it-free", "/start": "/#start", "/book": "/#start", "/book-now": "/#start", "/appointment": "/#start",
 };
 // Old Squarespace product pages (e.g. /products/p/model-a-ship) go to the home page, which shows the home models.
 const LEGACY_PREFIXES = [["/products/", "/"]];

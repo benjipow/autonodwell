@@ -918,6 +918,41 @@ html.snap-on{scroll-snap-type:y mandatory}
 
 @media (max-width:760px){.signup{grid-template-columns:1fr}.signup-card{position:static}}
 
+
+/* ===== Google Ads landing page: /try-it-free (noindex, not in nav or sitemap) ===== */
+html[data-page="try-it-free"] nav.primary,html[data-page="try-it-free"] .burger{display:none}
+.lp{padding-top:clamp(112px,14vw,150px)}
+.lp-hero{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,72px);align-items:center;padding-bottom:clamp(56px,8vw,104px)}
+.lp-hero h1{font-size:clamp(44px,6.6vw,96px);color:var(--cassis);margin:14px 0 22px}
+.lp-hero .lede{max-width:34ch}
+.lp-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:30px}
+.lp-cta .cta.fill{font-size:17px;padding:17px 26px}
+.lp-note{font-size:14px;color:var(--mute)}
+.lp-media{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/5;background:var(--ink-2)}
+.lp-media img{width:100%;height:100%;object-fit:cover}
+.lp-tag{position:absolute;left:16px;bottom:16px;background:var(--wasabi);color:var(--cassis);font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:8px 12px;border-radius:999px}
+.lp-sec{padding-block:clamp(56px,8vw,104px);border-top:1px solid var(--line)}
+.lp-sec h2{font-size:clamp(32px,4.2vw,58px);color:var(--cassis);margin:12px 0 clamp(28px,4vw,48px);max-width:20ch}
+.lp-steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:lp}
+.lp-steps li{background:var(--ink-2);border-radius:18px;padding:26px 24px 28px;counter-increment:lp}
+.lp-steps li::before{content:"0" counter(lp);display:block;font-family:var(--mono);font-size:13px;color:var(--cassis);margin-bottom:28px}
+.lp-steps h3,.lp-why h3{font-size:22px;letter-spacing:-.02em;color:var(--cassis);margin-bottom:8px}
+.lp-why{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.lp-why div{border-top:3px solid var(--cassis);padding-top:18px}
+.lp-why div:nth-child(2){border-color:var(--sage)}.lp-why div:nth-child(3){border-color:var(--wasabi)}
+.lp-sarah{display:grid;grid-template-columns:120px 1fr;gap:28px;align-items:start;max-width:900px}
+.lp-sarah img{width:120px;height:120px;border-radius:50%;object-fit:cover}
+.lp-sarah blockquote{font-family:var(--serif);font-size:clamp(24px,2.8vw,36px);line-height:1.25;color:var(--cassis);font-style:italic}
+.lp-sarah p{margin-top:14px;color:var(--mute)}
+.lp-faq{display:grid;gap:10px;max-width:900px}
+.lp-faq details{background:var(--ink-2);border-radius:14px;padding:18px 22px}
+.lp-faq summary{cursor:pointer;font-weight:620;color:var(--cassis);font-size:18px}
+.lp-faq p{margin-top:10px}
+.lp-end{text-align:center;padding-block:clamp(64px,9vw,120px);border-top:1px solid var(--line)}
+.lp-end h2{font-size:clamp(36px,5vw,72px);color:var(--cassis);margin:0 auto 26px;max-width:18ch}
+.lp-end .lp-cta{justify-content:center}
+.lp-fine{max-width:70ch;margin:28px auto 0;font-size:13px;color:var(--mute)}
+@media (max-width:860px){.lp-hero{grid-template-columns:1fr}.lp-media{aspect-ratio:16/11;order:-1}.lp-steps,.lp-why{grid-template-columns:1fr}.lp-sarah{grid-template-columns:72px 1fr}.lp-sarah img{width:72px;height:72px}}
 </style>
 <script type="application/ld+json" id="ld-site">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.autonodwell.com/#organization", "name": "Autonodwell", "url": "https://www.autonodwell.com/", "logo": {"@type": "ImageObject", "url": "https://www.autonodwell.com/logo.png", "width": 512, "height": 477}, "image": "https://www.autonodwell.com/img/og-image.jpg", "description": "Autonodwell is a homebuilding platform connecting family budgets to custom home design, land, and financing in one process.", "founder": {"@type": "Person", "@id": "https://www.autonodwell.com/#sarah-sapone", "name": "Sarah Sapone", "jobTitle": "Founder and CEO", "honorificSuffix": "AIA, NCARB", "description": "Licensed California architect", "image": "https://www.autonodwell.com/img/sarah.jpg"}, "areaServed": {"@type": "Country", "name": "United States"}, "knowsAbout": ["custom home design", "home affordability", "homebuilding costs", "factory-built homes", "construction financing"]}, {"@type": "WebSite", "@id": "https://www.autonodwell.com/#website", "name": "Autonodwell", "url": "https://www.autonodwell.com/", "publisher": {"@id": "https://www.autonodwell.com/#organization"}, "inLanguage": "en-US"}]}</script>
 <script type="application/ld+json" id="ld-page">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://www.autonodwell.com/#webpage", "url": "https://www.autonodwell.com/", "name": "Custom Homebuilding Made More Attainable | Autonodwell", "description": "Autonodwell is a homebuilding platform connecting family budgets to custom home design, land, and financing in one process. See a preliminary all-in estimate, free.", "isPartOf": {"@id": "https://www.autonodwell.com/#website"}, "about": {"@id": "https://www.autonodwell.com/#organization"}, "inLanguage": "en-US"}</script>
@@ -1751,6 +1786,88 @@ html.snap-on{scroll-snap-type:y mandatory}
   </section>
 </article>
 
+<!-- ================= GOOGLE ADS LANDING (hidden: noindex, not in nav or sitemap) ================= -->
+<article class="page" id="page-try-it-free" data-title="Design a Home From What You Can Afford, Free | Autonodwell">
+  <section class="lp">
+    <div class="wrap">
+      <div class="lp-hero">
+        <div>
+          <span class="mono">Free home design · Licensed architect</span>
+          <h1 class="display">Home design from what you can afford.</h1>
+          <p class="lede">Own land, or thinking about it? Start with your budget. See a home that fits it, a preliminary all-in estimate, and the next steps with a licensed architect.</p>
+          <div class="lp-cta">
+            <a class="cta fill" href="#start" data-quiz>Start with your number, free</a>
+            <span class="lp-note">Free to explore. No deposit or commitment.</span>
+          </div>
+        </div>
+        <div class="lp-media">
+          <img src="img/home-white.jpg" alt="A light-filled Autonodwell home design" width="900" height="1125" loading="eager">
+          <span class="lp-tag">Designed backward from your budget</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="lp-sec">
+    <div class="wrap">
+      <span class="mono">How Build Backward works</span>
+      <h2 class="display">Your budget first. The home second.</h2>
+      <ol class="lp-steps">
+        <li><h3>Tell us your number</h3><p>Pick a comfortable monthly budget and where you want to build. “I don’t know yet” works too.</p></li>
+        <li><h3>See homes that fit</h3><p>Get a preliminary all-in estimate: land, site work, the house, design, permits, utility connections, financing costs and contingency.</p></li>
+        <li><h3>Talk to an architect</h3><p>Send your design to the team and plan the next steps for your land, with a licensed architect in your corner.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="lp-sec">
+    <div class="wrap">
+      <span class="mono">Why landowners start here</span>
+      <h2 class="display">Know the cost and the team from day one.</h2>
+      <div class="lp-why">
+        <div><h3>Start with your number</h3><p>Zoning tells you what fits. Your budget tells you what’s real. We design around what you can afford.</p></div>
+        <div><h3>An architect from the first step</h3><p>Not a sales script and not a list of strangers. A licensed architect guides your design from the start.</p></div>
+        <div><h3>No surprises later</h3><p>Every choice shows how it changes the cost, so you see the tradeoff as you make it.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="lp-sec">
+    <div class="wrap">
+      <div class="lp-sarah">
+        <img src="img/sarah.jpg" alt="Sarah Sapone, founder of Autonodwell" width="120" height="120" loading="lazy">
+        <div>
+          <blockquote>“Most people haven’t lost the dream. They’ve shelved it.”</blockquote>
+          <p>Sarah Sapone, AIA, NCARB · Founder and architect. Sarah has designed housing for more than 17 years, including over a thousand affordable homes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="lp-sec">
+    <div class="wrap">
+      <span class="mono">Questions</span>
+      <h2 class="display">Before you start.</h2>
+      <div class="lp-faq">
+        <details><summary>Is the price real?</summary><p>The first number is a preliminary, all-in budget, not a quote. It shows the assumptions behind each amount. As the design and site are confirmed, you see which amounts are quoted, which are still allowances, and what’s excluded.</p></details>
+        <details><summary>What does it commit me to?</summary><p>Nothing. Exploring homes and getting a starting range is free. It isn’t a reservation, deposit or purchase commitment.</p></details>
+        <details><summary>Is this manufactured housing?</summary><p>No. Our homes are designed for your lot, built there by local builders, and go through local plan review and permits. We use a pre-cut kit of parts where it saves time, labor and waste.</p></details>
+        <details><summary>Do you offer loans?</summary><p>No. Autonodwell is not a lender or mortgage broker. Financing comes from a licensed lender you choose, and lenders make their own credit decisions.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="lp-end">
+    <div class="wrap">
+      <h2 class="display">See what your budget can build.</h2>
+      <div class="lp-cta">
+        <a class="cta fill" href="#start" data-quiz>Start with your number, free</a>
+      </div>
+      <p class="lp-fine">Estimates are preliminary and are not a quote, mortgage preapproval or a loan offer. Autonodwell is not a lender or mortgage broker. See our <a href="/privacy" data-route="privacy">Privacy policy</a> and <a href="/terms" data-route="terms">Terms</a>.</p>
+    </div>
+  </section>
+</article>
+
 <article class="page" id="page-privacy" data-title="Privacy Policy | Autonodwell">
   <section class="legal-page">
     <div class="wrap">
@@ -2020,7 +2137,7 @@ document.querySelectorAll("template[data-page]").forEach(t => t.replaceWith(t.co
 <script>
 (() => {
   const routes = ["home","how-it-works","vision","partner","privacy","terms","offers","offer-signup"];
-  const PATHS = {"home": "/", "how-it-works": "/how-it-works", "vision": "/vision", "partner": "/partner", "offers": "/offers", "offer-signup": "/offer-signup", "privacy": "/privacy", "terms": "/terms"};
+  const PATHS = {"home": "/", "how-it-works": "/how-it-works", "vision": "/vision", "partner": "/partner", "offers": "/offers", "offer-signup": "/offer-signup", "try-it-free": "/try-it-free", "privacy": "/privacy", "terms": "/terms"};
   const usePaths = document.documentElement.dataset.routing === "path";
   const routeFromLocation = () => {
     const h = location.hash.slice(1);
@@ -2397,7 +2514,7 @@ document.querySelectorAll("template[data-page]").forEach(t => t.replaceWith(t.co
           type: form.type.value,
           location: form.location.value.trim(),
           org: form.org.value.trim(),
-          message: form.message.value.trim(),
+          message: form.message.value.trim() + (window.anSource ? window.anSource() : ""),
           website: form.website ? form.website.value : ""
         })
       });
@@ -2584,6 +2701,20 @@ document.querySelectorAll("template[data-page]").forEach(t => t.replaceWith(t.co
   .qf-actions .ghost{padding:12px 10px}
 }
 </style>
+<script>
+/* Ad attribution: remember utm_* and gclid from the landing URL for this visit, and add them to form submissions */
+(() => {
+  const KEY = "autonodwell-src";
+  try {
+    const q = new URLSearchParams(location.search), keep = {};
+    ["utm_source","utm_medium","utm_campaign","utm_term","utm_content","gclid","gbraid","wbraid"].forEach(k => { const v = q.get(k); if (v) keep[k] = v.slice(0, 120); });
+    if (Object.keys(keep).length && !sessionStorage.getItem(KEY)) { keep.landing = location.pathname; sessionStorage.setItem(KEY, JSON.stringify(keep)); }
+  } catch {}
+  window.anSource = () => {
+    try { const o = JSON.parse(sessionStorage.getItem(KEY) || "null"); if (!o) return ""; return "\n\nSource: " + Object.entries(o).map(([k, v]) => `${k}=${v}`).join(", "); } catch { return ""; }
+  };
+})();
+</script>
 <div class="quiz" id="quiz" role="dialog" aria-modal="true" aria-labelledby="quiz-q" aria-hidden="true">
   <form class="quiz-card" id="quiz-card" novalidate></form>
 </div>
@@ -2954,7 +3085,7 @@ document.querySelectorAll("template[data-page]").forEach(t => t.replaceWith(t.co
     try {
       const res = await fetch("/api/inquiry", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({
         name: a.name.trim(), email: a.email.trim(), type: "Dream home questionnaire", location: designZip() || "", org: "",
-        message: summary(est()), website: (card.querySelector('input[name="website"]') || {}).value || "" }) });
+        message: summary(est()) + (window.anSource ? window.anSource() : ""), website: (card.querySelector('input[name="website"]') || {}).value || "" }) });
       const out = await res.json().catch(() => ({}));
       sending = false;
       if (res.ok && out.ok) { a.sent = true; a.showForm = false; error = ""; }
@@ -3070,7 +3201,7 @@ document.querySelectorAll("template[data-page]").forEach(t => t.replaceWith(t.co
   const read = () => { try { return sessionStorage.getItem(KEY); } catch { return null; } };
   const save = () => { try { sessionStorage.setItem(KEY, "1"); } catch {} };
   const quiz = document.getElementById("quiz");
-  const blocked = () => ["privacy", "terms", "offers", "offer-signup"].includes(document.documentElement.dataset.page || location.hash.slice(1)) || (quiz && quiz.classList.contains("open"));
+  const blocked = () => ["privacy", "terms", "offers", "offer-signup", "try-it-free"].includes(document.documentElement.dataset.page || location.hash.slice(1)) || (quiz && quiz.classList.contains("open"));
   let shown = false, done = !!read();
   const setFocusable = on => el.querySelectorAll("a,button").forEach(n => on ? n.removeAttribute("tabindex") : n.setAttribute("tabindex", "-1"));
   const show = () => { if (done || shown || blocked()) return; shown = true; el.classList.add("show"); el.setAttribute("aria-hidden", "false"); setFocusable(true); };
