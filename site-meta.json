@@ -7,7 +7,7 @@
     "partner": {"path":  "/partner", "title":  "Partner With Us: Investors, Lenders and Builders | Autonodwell", "description":  "Whether you're financing a factory or a first home, cost is the question. Investors, lenders, builders and landowners: partner with Autonodwell.", "faq":  true, "sitemap":  0.8},
     "offers": {"path":  "/offers", "title":  "Exclusive Offers Near You | Autonodwell", "description":  "Choose your state and ZIP code to see local Autonodwell offers, including an exclusive rate on an architecture floor plan review.", "sitemap":  0.6},
     "offer-signup": {"path":  "/offer-signup", "title":  "Get Exclusive Rates | Autonodwell", "description":  "Claim your local Autonodwell offer.", "noindex":  true},
-    "try-it-free": {"path":  "/try-it-free", "title":  "Design a Home From What You Can Afford, Free | Autonodwell", "description":  "Start with your budget. See a home that fits it, a preliminary all-in estimate, and next steps with a licensed architect. Free to explore.", "noindex":  true},
+    "try-it-free": {"path":  "/try-it-free", "title":  "Design a Home From What You Can Afford, Free | Autonodwell", "description":  "You own the land. Start with your budget and see a home that fits it, with a cost estimate and permit roadmap from a licensed architect. Free.", "noindex":  true},
     "privacy": {"path":  "/privacy", "title":  "Privacy Policy | Autonodwell", "description":  "How Autonodwell collects, uses and protects your information.", "sitemap":  0.3},
     "terms": {"path":  "/terms", "title":  "Terms of Service | Autonodwell", "description":  "The terms for using the Autonodwell website and its estimates.", "sitemap":  0.3}
   }

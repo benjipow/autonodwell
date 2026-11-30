@@ -607,10 +607,10 @@ nav.primary a:hover,nav.primary a[aria-current="page"]{color:var(--cassis)}
 .cv-left{background:var(--sage);border-color:transparent}
 .cv-name{color:rgba(53,30,40,.28)}
 .cv-item button:hover .cv-name{color:rgba(53,30,40,.55)}
-.cv-count b,.hn,.pin-count b{color:#c4401f}
+.cv-count b,.hn{color:#c4401f}
 .steps-band .cv-name{color:rgba(53,30,40,.28)}
 .steps-band .cv-item.on .cv-name{color:var(--cassis)}
-.hticks::before,.journey::before,.pin-rail .meter span{background:var(--stake)}
+.hticks::before,.journey::before{background:var(--stake)}
 .finance{background:#fff;border-color:var(--stake)}
 .finance .mono i{color:#c4401f}
 a.path{background:#fff;border-color:transparent}
@@ -724,7 +724,7 @@ a.path:hover .msg,a.path:focus-visible .msg{border-left-color:#121212}
 }
 /* Native scroll-snap for the pinned sliders (snap points are added by script) */
 html.snap-on{scroll-snap-type:y mandatory}
-.pin,.hpin,.cv{position:relative}
+.hpin,.cv{position:relative}
 .snap-mark{position:absolute;left:0;width:1px;height:1px;scroll-snap-align:start;scroll-snap-stop:always;pointer-events:none}
 /* Legal pages */
 .legal-page{padding:clamp(120px,14vw,180px) 0 clamp(64px,8vw,120px)}
@@ -755,38 +755,14 @@ html.snap-on{scroll-snap-type:y mandatory}
 .palette-note{position:fixed;left:16px;bottom:16px;z-index:60;display:flex;gap:6px;align-items:center;background:rgba(255,255,255,.85);backdrop-filter:blur(8px);border:1px solid var(--line);padding:8px 10px;border-radius:999px;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;color:var(--cassis)}
 .palette-note i{width:14px;height:14px;border-radius:50%;display:block;box-shadow:inset 0 0 0 1px rgba(53,30,40,.2)}
 
-/* ===== Pinned section 01: fixed stage, scroll steps through four frames ===== */
-.pin{height:calc(100svh + 4 * 95svh);border-bottom:1px solid var(--line)}
-.pin-stage{position:sticky;top:0;height:100svh;overflow:hidden;display:flex;align-items:center}
-.pin-grid{position:relative;width:100%;display:grid;grid-template-columns:240px minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
-.pin-rail{list-style:none;display:grid;gap:4px;position:relative;padding-left:18px}
-.pin-rail button{all:unset;cursor:pointer;display:flex;gap:14px;align-items:baseline;padding:10px 0;font-size:15px;color:var(--mute);transition:color .5s var(--ease)}
-.pin-rail button i{font-style:normal;font-family:var(--mono);font-size:11px;letter-spacing:.1em}
-.pin-rail button:hover{color:var(--bone)}
-.pin-rail button:focus-visible{outline:2px solid var(--stake);outline-offset:4px}
-.pin-rail li.on button{color:var(--bone)}
-.pin-rail li.on button i{color:var(--stake)}
-.pin-rail .meter{position:absolute;left:0;top:10px;bottom:10px;width:1px;background:var(--line)}
-.pin-rail .meter span{position:absolute;left:0;top:0;width:1px;height:0;background:var(--stake)}
-.pin-frames{display:grid;min-height:min(56svh,460px);align-items:center}
-.frame{grid-area:1/1;display:flex;flex-direction:column;align-items:flex-start;gap:22px;opacity:0;transform:translateY(40px);pointer-events:none;
-  transition:opacity 700ms var(--ease),transform 1100ms var(--ease)}
-.frame.past{transform:translateY(-40px)}
-.frame.on{opacity:1;transform:none;pointer-events:auto}
-.frame h2{font-size:clamp(38px,5.6vw,88px);line-height:.98;font-variation-settings:"wdth" 114;max-width:16ch}
-.frame p{font-family:var(--serif);font-size:clamp(19px,1.9vw,24px);line-height:1.45;font-weight:330;color:rgba(53,30,40,.8);max-width:52ch}
-.frame .cta{margin-top:8px}
-.pin-count{position:absolute;right:var(--gutter);bottom:-12svh}
-.pin-count b{color:var(--bone);font-weight:500}
-@media (max-width:1023px){
-  .pin-grid{grid-template-columns:1fr;gap:28px;align-content:center}
-  .pin-rail{display:flex;gap:18px;padding:0 0 14px;overflow-x:auto;border-bottom:1px solid var(--line)}
-  .pin-rail button{padding:4px 0;font-size:13.5px;white-space:nowrap}
-  .pin-rail .meter{left:0;right:0;top:auto;bottom:-1px;width:auto;height:1px;background:none}
-  .pin-rail .meter span{height:1px;width:0}
-  .pin-frames{min-height:58svh;align-items:start}
-  .pin-count{position:static}
-}
+/* ===== The problem: four blocks, stacked, in normal page flow ===== */
+#problem .problem-col{width:min(100%,920px);margin-inline:auto;display:flex;flex-direction:column;gap:clamp(96px,14vw,160px)}
+#problem .frame{display:flex;flex-direction:column;align-items:flex-start;gap:22px}
+#problem .frame h2{font-size:clamp(38px,5.6vw,88px);line-height:.98;font-variation-settings:"wdth" 114;max-width:16ch}
+#problem .frame p{font-family:var(--serif);font-size:clamp(19px,1.9vw,24px);line-height:1.45;font-weight:330;color:rgba(53,30,40,.8);max-width:52ch}
+#problem .frame .cta{margin-top:8px}
+html.js #problem .frame{opacity:0;transform:translateY(28px);transition:opacity 700ms var(--ease),transform 900ms var(--ease)}
+html.js #problem .frame.in{opacity:1;transform:none}
 @media (max-width:1023px){
   .hero-grid{grid-template-columns:1fr}
   .sec-head{grid-template-columns:1fr;gap:14px}
@@ -944,6 +920,8 @@ html[data-page="try-it-free"] nav.primary,html[data-page="try-it-free"] .burger{
 .lp-sarah img{width:120px;height:120px;border-radius:50%;object-fit:cover}
 .lp-sarah blockquote{font-family:var(--serif);font-size:clamp(24px,2.8vw,36px);line-height:1.25;color:var(--cassis);font-style:italic}
 .lp-sarah p{margin-top:14px;color:var(--mute)}
+.lp-pain{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.lp-pain li{font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.4vw,30px);line-height:1.25;color:var(--cassis);border-left:3px solid var(--wasabi);padding:4px 0 4px 18px}
 .lp-faq{display:grid;gap:10px;max-width:900px}
 .lp-faq details{background:var(--ink-2);border-radius:14px;padding:18px 22px}
 .lp-faq summary{cursor:pointer;font-weight:620;color:var(--cassis);font-size:18px}
@@ -952,7 +930,7 @@ html[data-page="try-it-free"] nav.primary,html[data-page="try-it-free"] .burger{
 .lp-end h2{font-size:clamp(36px,5vw,72px);color:var(--cassis);margin:0 auto 26px;max-width:18ch}
 .lp-end .lp-cta{justify-content:center}
 .lp-fine{max-width:70ch;margin:28px auto 0;font-size:13px;color:var(--mute)}
-@media (max-width:860px){.lp-hero{grid-template-columns:1fr}.lp-media{aspect-ratio:16/11;order:-1}.lp-steps,.lp-why{grid-template-columns:1fr}.lp-sarah{grid-template-columns:72px 1fr}.lp-sarah img{width:72px;height:72px}}
+@media (max-width:860px){.lp-hero{grid-template-columns:1fr}.lp-media{aspect-ratio:16/11;order:-1}.lp-steps,.lp-why,.lp-pain{grid-template-columns:1fr}.lp-sarah{grid-template-columns:72px 1fr}.lp-sarah img{width:72px;height:72px}}
 </style>
 <script type="application/ld+json" id="ld-site">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.autonodwell.com/#organization", "name": "Autonodwell", "url": "https://www.autonodwell.com/", "logo": {"@type": "ImageObject", "url": "https://www.autonodwell.com/logo.png", "width": 512, "height": 477}, "image": "https://www.autonodwell.com/img/og-image.jpg", "description": "Autonodwell is a homebuilding platform connecting family budgets to custom home design, land, and financing in one process.", "founder": {"@type": "Person", "@id": "https://www.autonodwell.com/#sarah-sapone", "name": "Sarah Sapone", "jobTitle": "Founder and CEO", "honorificSuffix": "AIA, NCARB", "description": "Licensed California architect", "image": "https://www.autonodwell.com/img/sarah.jpg"}, "areaServed": {"@type": "Country", "name": "United States"}, "knowsAbout": ["custom home design", "home affordability", "homebuilding costs", "factory-built homes", "construction financing"]}, {"@type": "WebSite", "@id": "https://www.autonodwell.com/#website", "name": "Autonodwell", "url": "https://www.autonodwell.com/", "publisher": {"@id": "https://www.autonodwell.com/#organization"}, "inLanguage": "en-US"}]}</script>
 <script type="application/ld+json" id="ld-page">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://www.autonodwell.com/#webpage", "url": "https://www.autonodwell.com/", "name": "Custom Homebuilding Made More Attainable | Autonodwell", "description": "Autonodwell is a homebuilding platform connecting family budgets to custom home design, land, and financing in one process. See a preliminary all-in estimate, free.", "isPartOf": {"@id": "https://www.autonodwell.com/#website"}, "about": {"@id": "https://www.autonodwell.com/#organization"}, "inLanguage": "en-US"}</script>
@@ -1051,40 +1029,29 @@ html[data-page="try-it-free"] nav.primary,html[data-page="try-it-free"] .burger{
     </div>
   </section>
 
-  <section class="pin" id="problem" aria-label="The problem">
-    <div class="pin-stage">
-      <div class="grain" aria-hidden="true"></div>
-      <div class="wrap pin-grid">
-        <ol class="pin-rail" aria-label="Section 01 steps">
-          <li class="on"><button type="button" data-step="0">The problem</button></li>
-          <li><button type="button" data-step="1">Fragmented</button></li>
-          <li><button type="button" data-step="2">Late surprises</button></li>
-          <li><button type="button" data-step="3">Starter homes</button></li>
-          <li class="meter" aria-hidden="true"><span id="pin-meter"></span></li>
-        </ol>
-        <div class="pin-frames">
-          <div class="frame on" aria-hidden="false">
-            <span class="mono">The problem</span>
-            <h2>Owning a home feels out of reach. Building one feels even harder.</h2>
-            <p>Rising costs, finding land, designing a home and securing financing. It’s hard to know where to begin, or what you can actually afford.</p>
-          </div>
-          <div class="frame" aria-hidden="true">
-            <span class="mono">Fragmented</span>
-            <h2>Too many specialists, no one with the whole picture.</h2>
-            <p>Land, zoning, architects, engineers, contractors, suppliers, lenders, permits and utilities. A family can work through all of them before learning whether the home is achievable.</p>
-          </div>
-          <div class="frame" aria-hidden="true">
-            <span class="mono">Late surprises</span>
-            <h2>Cost arrives after you’ve fallen in love.</h2>
-            <p>Projects die when the numbers finally catch up with the drawings. Affordability should shape the design from the beginning, not show up at the end.</p>
-          </div>
-          <div class="frame" aria-hidden="true">
-            <span class="mono">Starter homes</span>
-            <h2>Attainable shouldn’t mean stripped down.</h2>
-            <p>A starter home should be thoughtfully designed, not stripped of daylight, function or beauty. Good design should be part of an attainable home from the start, not a luxury reserved for people who are already wealthy.</p>
-            <a class="cta fill" href="#start" data-quiz tabindex="-1">Try It Free</a>
-          </div>
-        </div>
+  <section class="band" id="problem" aria-label="The problem">
+    <div class="grain" aria-hidden="true"></div>
+    <div class="wrap problem-col">
+      <div class="frame">
+        <span class="mono">The problem</span>
+        <h2>Owning a home feels out of reach. Building one feels even harder.</h2>
+        <p>Rising costs, finding land, designing a home and securing financing. It’s hard to know where to begin, or what you can actually afford.</p>
+      </div>
+      <div class="frame">
+        <span class="mono">Fragmented</span>
+        <h2>Too many specialists, no one with the whole picture.</h2>
+        <p>Land, zoning, architects, engineers, contractors, suppliers, lenders, permits and utilities. A family can work through all of them before learning whether the home is achievable.</p>
+      </div>
+      <div class="frame">
+        <span class="mono">Late surprises</span>
+        <h2>Cost arrives after you’ve fallen in love.</h2>
+        <p>Projects die when the numbers finally catch up with the drawings. Affordability should shape the design from the beginning, not show up at the end.</p>
+      </div>
+      <div class="frame">
+        <span class="mono">Starter homes</span>
+        <h2>Attainable shouldn’t mean stripped down.</h2>
+        <p>A starter home should be thoughtfully designed, not stripped of daylight, function or beauty. Good design should be part of an attainable home from the start, not a luxury reserved for people who are already wealthy.</p>
+        <a class="cta fill" href="#start" data-quiz>Try It Free</a>
       </div>
     </div>
   </section>
@@ -1792,12 +1759,12 @@ html[data-page="try-it-free"] nav.primary,html[data-page="try-it-free"] .burger{
     <div class="wrap">
       <div class="lp-hero">
         <div>
-          <span class="mono">Free home design · Licensed architect</span>
+          <span class="mono">For landowners · Free home design</span>
           <h1 class="display">Home design from what you can afford.</h1>
-          <p class="lede">Own land, or thinking about it? Start with your budget. See a home that fits it, a preliminary all-in estimate, and the next steps with a licensed architect.</p>
+          <p class="lede">You own the land. You just don’t know where to start. Begin with your budget and see a home that fits it, whether that’s a primary home, an ADU, a second home or a rental. You’ll get a cost estimate and a permit roadmap from a licensed architect, before you commit.</p>
           <div class="lp-cta">
             <a class="cta fill" href="#start" data-quiz>Start with your number, free</a>
-            <span class="lp-note">Free to explore. No deposit or commitment.</span>
+            <span class="lp-note">Free. No deposit, no commitment.</span>
           </div>
         </div>
         <div class="lp-media">
@@ -1810,12 +1777,24 @@ html[data-page="try-it-free"] nav.primary,html[data-page="try-it-free"] .burger{
 
   <section class="lp-sec">
     <div class="wrap">
+      <span class="mono">Sound familiar?</span>
+      <h2 class="display">You shouldn’t have to bet your land on a guess.</h2>
+      <ul class="lp-pain">
+        <li>“Still paying taxes on empty land.”</li>
+        <li>“I don’t even know what I’m allowed to build.”</li>
+        <li>“Everyone’s heard about the budget that doubled.”</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="lp-sec">
+    <div class="wrap">
       <span class="mono">How Build Backward works</span>
       <h2 class="display">Your budget first. The home second.</h2>
       <ol class="lp-steps">
-        <li><h3>Tell us your number</h3><p>Pick a comfortable monthly budget and where you want to build. “I don’t know yet” works too.</p></li>
-        <li><h3>See homes that fit</h3><p>Get a preliminary all-in estimate: land, site work, the house, design, permits, utility connections, financing costs and contingency.</p></li>
-        <li><h3>Talk to an architect</h3><p>Send your design to the team and plan the next steps for your land, with a licensed architect in your corner.</p></li>
+        <li><h3>Tell us your number</h3><p>Share a comfortable budget and where your land is. “I don’t know yet” works too.</p></li>
+        <li><h3>See what it builds</h3><p>See a home that fits your budget and your lot, with a cost estimate and every assumption shown.</p></li>
+        <li><h3>Meet your architect</h3><p>Book a free 30-minute call with a licensed architect to review your land and map the permits.</p></li>
       </ol>
     </div>
   </section>
@@ -1827,7 +1806,7 @@ html[data-page="try-it-free"] nav.primary,html[data-page="try-it-free"] .burger{
       <div class="lp-why">
         <div><h3>Start with your number</h3><p>Zoning tells you what fits. Your budget tells you what’s real. We design around what you can afford.</p></div>
         <div><h3>An architect from the first step</h3><p>Not a sales script and not a list of strangers. A licensed architect guides your design from the start.</p></div>
-        <div><h3>No surprises later</h3><p>Every choice shows how it changes the cost, so you see the tradeoff as you make it.</p></div>
+        <div><h3>Make your land pay back</h3><p>Turn land that costs you every year into a home, a family home or a rental.</p></div>
       </div>
     </div>
   </section>
@@ -1849,9 +1828,10 @@ html[data-page="try-it-free"] nav.primary,html[data-page="try-it-free"] .burger{
       <span class="mono">Questions</span>
       <h2 class="display">Before you start.</h2>
       <div class="lp-faq">
-        <details><summary>Is the price real?</summary><p>The first number is a preliminary, all-in budget, not a quote. It shows the assumptions behind each amount. As the design and site are confirmed, you see which amounts are quoted, which are still allowances, and what’s excluded.</p></details>
+        <details><summary>What can my lot actually hold?</summary><p>Every lot has its own zoning, setback, access and utility rules. Your architect reviews them for your parcel and turns them into a permit roadmap, so you know what your land can hold before you commit.</p></details>
+        <details><summary>Is the estimate real?</summary><p>The first number is a preliminary, all-in estimate, not a quote. It shows the assumptions behind each amount. As the design and site are confirmed, you see which amounts are firm, which are still allowances, and what’s excluded.</p></details>
         <details><summary>What does it commit me to?</summary><p>Nothing. Exploring homes and getting a starting range is free. It isn’t a reservation, deposit or purchase commitment.</p></details>
-        <details><summary>Is this manufactured housing?</summary><p>No. Our homes are designed for your lot, built there by local builders, and go through local plan review and permits. We use a pre-cut kit of parts where it saves time, labor and waste.</p></details>
+        <details><summary>Is this manufactured housing?</summary><p>Each home is designed for your lot by a licensed architect and permitted locally. We use a pre-cut kit of parts where it saves time, labor and waste.</p></details>
         <details><summary>Do you offer loans?</summary><p>No. Autonodwell is not a lender or mortgage broker. Financing comes from a licensed lender you choose, and lenders make their own credit decisions.</p></details>
       </div>
     </div>
@@ -2424,41 +2404,20 @@ document.querySelectorAll("template[data-page]").forEach(t => t.replaceWith(t.co
   });
 
 
-  /* ---- Pinned section 01 ---- */
-  const pin = document.getElementById("problem");
-  const frames = [...pin.querySelectorAll(".frame")];
-  const railItems = [...pin.querySelectorAll(".pin-rail li:not(.meter)")];
-  const meter = document.getElementById("pin-meter");
-  const vertical = matchMedia("(min-width:1024px)");
-  let step = -1;
-  const setStep = i => {
-    if (i === step) return; step = i;
-    frames.forEach((f, k) => {
-      f.classList.toggle("on", k === i); f.classList.toggle("past", k < i);
-      f.setAttribute("aria-hidden", String(k !== i));
-      f.querySelectorAll("a").forEach(a => a.tabIndex = k === i ? 0 : -1);
-    });
-    railItems.forEach((li, k) => li.classList.toggle("on", k === i));
-    if (!vertical.matches) { const li = railItems[i], rail = li.parentElement; rail.scrollTo({ left: li.offsetLeft - 24, behavior: reduce ? "auto" : "smooth" }); }
-  };
-  const onPin = () => {
-    if (!pin.offsetParent) return;
-    const r = pin.getBoundingClientRect();
-    const span = r.height - innerHeight;
-    const p = Math.min(1, Math.max(0, -r.top / span));
-    pinPace.to(Math.min(frames.length - 1, Math.floor(p * frames.length)));
-    const pct = (p * 100).toFixed(2) + "%";
-    if (vertical.matches) { meter.style.height = pct; meter.style.width = ""; } else { meter.style.width = pct; meter.style.height = ""; }
-  };
-  pin.querySelectorAll("[data-step]").forEach(b => b.addEventListener("click", () => {
-    const i = +b.dataset.step, r = pin.getBoundingClientRect();
-    const span = r.height - innerHeight;
-    scrollTo({ top: scrollY + r.top + span * (i + .5) / frames.length, behavior: reduce ? "auto" : "smooth" });
-  }));
-  addEventListener("scroll", onPin, { passive: true });
-  addEventListener("resize", onPin);
-  const pinPace = pace(setStep);
-  setStep(0); onPin();
+  /* ---- The problem: each block fades up once as it enters the screen ---- */
+  const problemFrames = [...document.querySelectorAll("#problem .frame")];
+  if (problemFrames.length && !reduce && "IntersectionObserver" in window) {
+    const problemIO = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add("in");
+        problemIO.unobserve(entry.target);
+      });
+    }, { threshold: 0.18, rootMargin: "0px 0px -6% 0px" });
+    problemFrames.forEach(el => problemIO.observe(el));
+  } else {
+    problemFrames.forEach(el => el.classList.add("in"));
+  }
 
   /* ---- Pinned sliders: native scroll-snap. One invisible snap point per slide, placed where that slide
      shows; scroll-snap-stop: always stops the browser from skipping past a slide on a fast flick or swipe. ---- */
@@ -2477,7 +2436,6 @@ document.querySelectorAll("template[data-page]").forEach(t => t.replaceWith(t.co
   };
   snapMarks(hPin, hSlides.length);
   cvs.forEach(c => snapMarks(c.cv, c.count));
-  snapMarks(pin, frames.length);
   /* Snapping is switched on only while a slider fills the screen, so the rest of the page scrolls freely. */
   const root = document.documentElement;
   const snapCheck = () => {
@@ -2715,7 +2673,7 @@ document.querySelectorAll("template[data-page]").forEach(t => t.replaceWith(t.co
   };
 })();
 </script>
-<div class="quiz" id="quiz" role="dialog" aria-modal="true" aria-labelledby="quiz-q" aria-hidden="true">
+<div class="quiz" id="quiz" role="dialog" aria-modal="true" aria-labelledby="quiz-q" aria-hidden="true" tabindex="-1">
   <form class="quiz-card" id="quiz-card" novalidate></form>
 </div>
 <script>
@@ -3030,10 +2988,7 @@ document.querySelectorAll("template[data-page]").forEach(t => t.replaceWith(t.co
     if (on && rail) rail.scrollLeft = on.offsetLeft - 12;
     syncGo();
   };
-  const focusFirst = () => {
-    const f = isFlow() ? card.querySelector(".qf-body h2") : card.querySelector(".quiz-body input:not([tabindex='-1']), .quiz-pill[aria-checked=true], .quiz-pill, .quiz-go");
-    if (f) { if (isFlow()) f.setAttribute("tabindex", "-1"); f.focus({ preventScroll: true }); }
-  };
+  const focusFirst = () => { root.focus({ preventScroll: true }); };
   const syncGo = () => {
     const go = card.querySelector('.quiz-go[type="submit"]');
     if (go && !isFlow()) go.disabled = !ready();
@@ -3128,7 +3083,7 @@ document.querySelectorAll("template[data-page]").forEach(t => t.replaceWith(t.co
       if (/^\d{5}$/.test(v)) { a.zip = v; a.siteZip = null; render(false); }
       return;
     }
-    if (t.hasAttribute("data-showform") || t.hasAttribute("data-reopen")) { a.showForm = true; render(false); card.querySelector('[data-f="name"]')?.focus(); return; }
+    if (t.hasAttribute("data-showform") || t.hasAttribute("data-reopen")) { a.showForm = true; render(false); return; }
     if (t.hasAttribute("data-send")) { if (!sending) send(); return; }
   });
   card.addEventListener("input", e => {
