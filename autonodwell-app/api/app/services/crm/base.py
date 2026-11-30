@@ -34,6 +34,8 @@ class LeadPayload:
     lot_price_cents: int | None = None
     style: str | None = None
     stories: int | None = None
+    location_input: str | None = None
+    location_input_type: str | None = None
 
     def as_dict(self) -> dict:
         return dict(self.__dict__)

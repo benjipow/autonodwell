@@ -103,6 +103,8 @@ def create_design(body: DesignIn, user: User = Depends(current_user), db: Sessio
         home_model=hm,
         monthly_budget_cents=body.monthly_budget_cents,
         zip_code=body.zip_code,
+        location_input=body.location_input,
+        location_input_type=body.location_input_type,
         land_status=body.land_status,
         budget_mode=body.budget_mode,
         total_budget_cents=body.total_budget_cents,
@@ -146,6 +148,7 @@ def duplicate_design(design_id: uuid.UUID, user: User = Depends(current_user), d
     d = Design(
         user_id=user.id, name=f"{src.name} (copy)"[:120], home_model_id=src.home_model_id,
         monthly_budget_cents=src.monthly_budget_cents, zip_code=src.zip_code,
+        location_input=src.location_input, location_input_type=src.location_input_type,
         land_status=src.land_status, budget_mode=src.budget_mode,
         total_budget_cents=src.total_budget_cents, cash_available_cents=src.cash_available_cents,
         site_address=src.site_address, lot_price_cents=src.lot_price_cents,

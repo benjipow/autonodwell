@@ -274,6 +274,31 @@ def test_design_starting_point_round_trip(client):
     assert saved["budget_mode"] == "need_help"
 
 
+def test_location_input_round_trip(client):
+    headers = auth("location-1")
+    created = client.post(
+        "/api/v1/designs",
+        json={
+            "zip_code": "94110",
+            "location_input": "https://www.zillow.com/homedetails/123-Main-St-San-Francisco-CA-94110/12345678_zpid/",
+            "location_input_type": "listing_link",
+        },
+        headers=headers,
+    )
+    assert created.status_code == 201
+    body = created.json()
+    assert body["zip_code"] == "94110"
+    assert body["location_input_type"] == "listing_link"
+    assert body["location_input"].endswith("12345678_zpid/")
+    got = client.get(f"/api/v1/designs/{body['id']}", headers=headers).json()
+    assert got["location_input"] == body["location_input"]
+    dup = client.post(f"/api/v1/designs/{body['id']}/duplicate", headers=headers).json()
+    assert dup["location_input"] == body["location_input"]
+    assert dup["location_input_type"] == "listing_link"
+    assert dup["zip_code"] == "94110"
+    assert client.post("/api/v1/designs", json={"location_input_type": "city"}, headers=headers).status_code == 422
+
+
 def test_design_style_round_trip(client):
     headers = auth("style-1")
     created = client.post("/api/v1/designs", json={"style": "craftsman"}, headers=headers)
@@ -393,7 +418,13 @@ def test_build_payload_includes_starting_point(client):
     headers = auth("starting-crm", "starting-crm@example.com")
     created = client.post(
         "/api/v1/designs",
-        json={"land_status": "need_land", "budget_mode": "total"},
+        json={
+            "land_status": "need_land",
+            "budget_mode": "total",
+            "zip_code": "94110",
+            "location_input": "123 Main St, San Francisco, CA 94110",
+            "location_input_type": "address_or_place",
+        },
         headers=headers,
     )
     assert created.status_code == 201
@@ -415,8 +446,14 @@ def test_build_payload_includes_starting_point(client):
         payload = build_payload(lead)
     assert payload.land_status == "need_land"
     assert payload.budget_mode == "total"
+    assert payload.zip_code == "94110"
+    assert payload.location_input == "123 Main St, San Francisco, CA 94110"
+    assert payload.location_input_type == "address_or_place"
     assert payload.style is None
     assert payload.stories is None
+    dumped = payload.as_dict()
+    assert dumped["zip_code"] == "94110"
+    assert dumped["location_input_type"] == "address_or_place"
 
 
 def test_ghl_adapter_calls(monkeypatch):
@@ -442,8 +479,15 @@ def test_ghl_adapter_calls(monkeypatch):
     s = Settings(crm_provider="ghl", ghl_private_token="t", ghl_location_id="loc", ghl_pipeline_id="p", ghl_pipeline_stage_id="st")
     crm = GoHighLevelCRM(s)
     crm.client = httpx.Client(base_url=s.ghl_api_base, transport=httpx.MockTransport(handler), headers=crm.client.headers)
-    res = crm.push_lead(LeadPayload("L1", "new", "Ana", "Ruiz", "a@x.com", None, "78704", "Model Two", 35_000_000, 240_000, None, "http://x", ["autonodwell"], style="mcm", stories=2))
+    res = crm.push_lead(LeadPayload(
+        "L1", "new", "Ana", "Ruiz", "a@x.com", None, "78704", "Model Two", 35_000_000, 240_000, None, "http://x",
+        ["autonodwell"], style="mcm", stories=2,
+        location_input="12345 Main St", location_input_type="address_or_place",
+    ))
     assert res.ok and res.contact_id == "c123" and res.opportunity_id == "o456"
     assert [c[1] for c in calls] == ["/contacts/upsert", "/contacts/c123/tags", "/contacts/c123/notes", "/opportunities/"]
     assert all(c[2] == "2021-07-28" for c in calls)
     assert "Style: mcm" in notes[0]["body"] and "Stories: 2" in notes[0]["body"]
+    assert "Location: 12345 Main St" in notes[0]["body"]
+    assert "Location type: address_or_place" in notes[0]["body"]
+    assert "ZIP: 78704" in notes[0]["body"]

@@ -518,6 +518,10 @@ export interface components {
             monthly_budget_cents?: number | null;
             /** Zip Code */
             zip_code?: string | null;
+            /** Location Input */
+            location_input?: string | null;
+            /** Location Input Type */
+            location_input_type?: ("listing_link" | "zip" | "address_or_place") | null;
             /** Option Ids */
             option_ids?: number[] | null;
             /**
@@ -556,6 +560,10 @@ export interface components {
             monthly_budget_cents: number | null;
             /** Zip Code */
             zip_code: string | null;
+            /** Location Input */
+            location_input?: string | null;
+            /** Location Input Type */
+            location_input_type?: ("listing_link" | "zip" | "address_or_place") | null;
             /** Land Status */
             land_status?: ("own_lot" | "looking_at_lot" | "need_land") | null;
             /** Budget Mode */
@@ -602,6 +610,10 @@ export interface components {
             monthly_budget_cents?: number | null;
             /** Zip Code */
             zip_code?: string | null;
+            /** Location Input */
+            location_input?: string | null;
+            /** Location Input Type */
+            location_input_type?: ("listing_link" | "zip" | "address_or_place") | null;
             /** Option Ids */
             option_ids?: number[] | null;
             /** Current Step */
@@ -642,6 +654,10 @@ export interface components {
             monthly_budget_cents: number | null;
             /** Zip Code */
             zip_code: string | null;
+            /** Location Input */
+            location_input?: string | null;
+            /** Location Input Type */
+            location_input_type?: ("listing_link" | "zip" | "address_or_place") | null;
             /** Land Status */
             land_status?: ("own_lot" | "looking_at_lot" | "need_land") | null;
             /** Budget Mode */
@@ -1194,10 +1210,6 @@ export interface components {
             msg: string;
             /** Error Type */
             type: string;
-            /** Input */
-            input?: unknown;
-            /** Context */
-            ctx?: Record<string, never>;
         };
     };
     responses: never;

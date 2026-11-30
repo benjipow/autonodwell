@@ -52,6 +52,8 @@ def build_payload(lead: Lead) -> LeadPayload:
         lot_price_cents=design.lot_price_cents if design else None,
         style=design.style if design else None,
         stories=design.stories if design else None,
+        location_input=design.location_input if design else None,
+        location_input_type=design.location_input_type if design else None,
     )
 
 

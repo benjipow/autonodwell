@@ -1963,6 +1963,34 @@
       ],
       "title": "Zip Code"
      },
+     "location_input": {
+      "anyOf": [
+       {
+        "type": "string",
+        "maxLength": 2000
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Location Input"
+     },
+     "location_input_type": {
+      "anyOf": [
+       {
+        "type": "string",
+        "enum": [
+         "listing_link",
+         "zip",
+         "address_or_place"
+        ]
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Location Input Type"
+     },
      "option_ids": {
       "anyOf": [
        {
@@ -2137,6 +2165,33 @@
        }
       ],
       "title": "Zip Code"
+     },
+     "location_input": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Location Input"
+     },
+     "location_input_type": {
+      "anyOf": [
+       {
+        "type": "string",
+        "enum": [
+         "listing_link",
+         "zip",
+         "address_or_place"
+        ]
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Location Input Type"
      },
      "land_status": {
       "anyOf": [
@@ -2363,6 +2418,34 @@
       ],
       "title": "Zip Code"
      },
+     "location_input": {
+      "anyOf": [
+       {
+        "type": "string",
+        "maxLength": 2000
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Location Input"
+     },
+     "location_input_type": {
+      "anyOf": [
+       {
+        "type": "string",
+        "enum": [
+         "listing_link",
+         "zip",
+         "address_or_place"
+        ]
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Location Input Type"
+     },
      "option_ids": {
       "anyOf": [
        {
@@ -2551,6 +2634,33 @@
        }
       ],
       "title": "Zip Code"
+     },
+     "location_input": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Location Input"
+     },
+     "location_input_type": {
+      "anyOf": [
+       {
+        "type": "string",
+        "enum": [
+         "listing_link",
+         "zip",
+         "address_or_place"
+        ]
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Location Input Type"
      },
      "land_status": {
       "anyOf": [
@@ -4511,13 +4621,6 @@
      "type": {
       "type": "string",
       "title": "Error Type"
-     },
-     "input": {
-      "title": "Input"
-     },
-     "ctx": {
-      "type": "object",
-      "title": "Context"
      }
     },
     "type": "object",

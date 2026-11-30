@@ -92,6 +92,8 @@ class GoHighLevelCRM:
                 f"Estimate: {_usd(p.estimate_total_cents)} | Budget: {_usd(p.monthly_budget_cents)}/mo\n"
                 f"Land status: {p.land_status or '-'} | Budget mode: {p.budget_mode or '-'}\n"
                 f"Lot address: {p.site_address or '-'} | Asking price: {_usd(p.lot_price_cents)}\n"
+                f"Location: {p.location_input or '-'}\n"
+                f"Location type: {p.location_input_type or '-'}\n"
                 f"Message: {p.message or '-'}\nOpen in sales console: {p.app_url}"
             )
             self.client.post(f"/contacts/{contact_id}/notes", json={"body": note}).raise_for_status()

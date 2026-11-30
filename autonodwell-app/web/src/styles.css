@@ -170,6 +170,14 @@ body:has(.consent) { padding-bottom: 168px }
   text-transform: none;
   color: var(--text);
 }
+.ask-card label.ask-follow {
+  font-family: var(--display);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--text);
+}
 .ask-card input:not([type=range]):not([type=checkbox]) {
   color: var(--text);
   background: transparent;

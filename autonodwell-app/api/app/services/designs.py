@@ -84,6 +84,8 @@ def design_out(db: Session, design: Design) -> dict:
         "home_model": design.home_model,
         "monthly_budget_cents": design.monthly_budget_cents,
         "zip_code": design.zip_code,
+        "location_input": design.location_input,
+        "location_input_type": design.location_input_type,
         "land_status": design.land_status,
         "budget_mode": design.budget_mode,
         "total_budget_cents": design.total_budget_cents,

@@ -232,6 +232,9 @@ class Design(Timestamped, Base):
     home_model_id: Mapped[int] = mapped_column(ForeignKey("home_models.id"))
     monthly_budget_cents: Mapped[int | None] = mapped_column(Integer)
     zip_code: Mapped[str | None] = mapped_column(String(10))
+    # What they typed on step 01, and which kind of place it was. zip_code is the ZIP used for pricing.
+    location_input: Mapped[str | None] = mapped_column(String(2000))
+    location_input_type: Mapped[str | None] = mapped_column(String(20))  # listing_link | zip | address_or_place
     # Starting point, answered before a home is chosen.
     land_status: Mapped[str | None] = mapped_column(String(20))  # own_lot | looking_at_lot | need_land
     budget_mode: Mapped[str | None] = mapped_column(String(20))  # total | monthly | need_help

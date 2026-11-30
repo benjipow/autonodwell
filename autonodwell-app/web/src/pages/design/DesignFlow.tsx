@@ -18,6 +18,7 @@ import { useAuth } from '../../auth/AuthProvider'
 import { FloorPlan } from '../../components/Drawings'
 import { SignInDialog } from '../../components/SignInDialog'
 import { baths, fitCopy, usd, weeks } from '../../lib/format'
+import { parseLocationInput } from '../../lib/locationInput'
 import { homeLabel, photosFor, styleByKey, styles, type StyleKey } from '../../lib/styles'
 
 const STEP_NAMES = ['Start', 'Plan & style', 'Make it yours', 'Your site', 'Understand']
@@ -107,7 +108,10 @@ export default function DesignFlow() {
   const [landStatus, setLandStatus] = useState<LandStatus | null>(null)
   const [budgetMode, setBudgetMode] = useState<BudgetMode | null>(null)
   const [siteAddress, setSiteAddress] = useState('')
-  const [zip, setZip] = useState('')
+  const [locationText, setLocationText] = useState('')
+  const [followUpZip, setFollowUpZip] = useState('')
+  const parsedLocation = useMemo(() => parseLocationInput(locationText), [locationText])
+  const zip = parsedLocation.zip ?? (locationText.trim() && /^\d{5}$/.test(followUpZip) ? followUpZip : '')
   const [totalCents, setTotalCents] = useState<number | null>(null)
   const [cashCents, setCashCents] = useState<number | null>(null)
   const [lotPriceCents, setLotPriceCents] = useState<number | null>(null)
@@ -127,7 +131,8 @@ export default function DesignFlow() {
       setLandStatus(null)
       setBudgetMode(null)
       setSiteAddress('')
-      setZip('')
+      setLocationText('')
+      setFollowUpZip('')
       setTotalCents(null)
       setCashCents(null)
       setLotPriceCents(null)
@@ -150,7 +155,16 @@ export default function DesignFlow() {
         setLandStatus(d.land_status ?? null)
         setBudgetMode(d.budget_mode ?? null)
         setSiteAddress(d.site_address ?? '')
-        setZip(d.zip_code ?? '')
+        const savedLocation = d.location_input ?? ''
+        const savedZip = d.zip_code ?? ''
+        if (!savedLocation && /^\d{5}$/.test(savedZip)) {
+          setLocationText(savedZip)
+          setFollowUpZip('')
+        } else {
+          setLocationText(savedLocation)
+          const parsed = parseLocationInput(savedLocation)
+          setFollowUpZip(savedZip && savedZip !== parsed.zip ? savedZip : '')
+        }
         setTotalCents(d.total_budget_cents ?? null)
         setCashCents(d.cash_available_cents ?? null)
         setLotPriceCents(d.lot_price_cents ?? null)
@@ -241,6 +255,9 @@ export default function DesignFlow() {
       lot_price_cents: landStatus === 'looking_at_lot' ? lotPriceCents : null,
       current_step,
     }
+    const trimmedLocation = locationText.trim()
+    fields.location_input = trimmedLocation || null
+    fields.location_input_type = trimmedLocation ? parsedLocation.type : null
     const savesZip = lot || landStatus === 'need_land'
     if (savesZip && /^\d{5}$/.test(zip)) fields.zip_code = zip
     else if (savesZip && zip === '') fields.zip_code = null
@@ -302,7 +319,8 @@ export default function DesignFlow() {
           landStatus={landStatus} setLandStatus={setLandStatus}
           budgetMode={budgetMode} setBudgetMode={setBudgetMode}
           siteAddress={siteAddress} setSiteAddress={setSiteAddress}
-          zip={zip} setZip={setZip}
+          locationText={locationText} setLocationText={setLocationText}
+          followUpZip={followUpZip} setFollowUpZip={setFollowUpZip}
           totalCents={totalCents} setTotalCents={setTotalCents}
           cashCents={cashCents} setCashCents={setCashCents}
           lotPriceCents={lotPriceCents} setLotPriceCents={setLotPriceCents}
@@ -475,11 +493,12 @@ function AskPills<T extends string>({ value, choices, onPick }: {
   )
 }
 
-function StepStart({ landStatus, setLandStatus, budgetMode, setBudgetMode, siteAddress, setSiteAddress, zip, setZip, totalCents, setTotalCents, cashCents, setCashCents, lotPriceCents, setLotPriceCents, budget, setBudget, landBudget, ask, setAsk, saving, onContinue }: {
+function StepStart({ landStatus, setLandStatus, budgetMode, setBudgetMode, siteAddress, setSiteAddress, locationText, setLocationText, followUpZip, setFollowUpZip, totalCents, setTotalCents, cashCents, setCashCents, lotPriceCents, setLotPriceCents, budget, setBudget, landBudget, ask, setAsk, saving, onContinue }: {
   landStatus: LandStatus | null; setLandStatus: (v: LandStatus) => void
   budgetMode: BudgetMode | null; setBudgetMode: (v: BudgetMode) => void
   siteAddress: string; setSiteAddress: (v: string) => void
-  zip: string; setZip: (v: string) => void
+  locationText: string; setLocationText: (v: string) => void
+  followUpZip: string; setFollowUpZip: (v: string) => void
   totalCents: number | null; setTotalCents: (v: number | null) => void
   cashCents: number | null; setCashCents: (v: number | null) => void
   lotPriceCents: number | null; setLotPriceCents: (v: number | null) => void
@@ -494,12 +513,16 @@ function StepStart({ landStatus, setLandStatus, budgetMode, setBudgetMode, siteA
   const index = sequence.indexOf(current)
   const cardRef = useRef<HTMLFormElement>(null)
   const copy = askCopy(current, budgetMode)
+  const parsedPlace = useMemo(() => parseLocationInput(locationText), [locationText])
+  const hasPlace = locationText.trim().length > 0
+  const needsFollowUp = hasPlace && parsedPlace.zip == null
 
   useEffect(() => {
+    if (current === 'zip') return
     cardRef.current?.querySelector<HTMLElement>('input, .ask-pill, .ask-go')?.focus({ preventScroll: true })
   }, [current])
 
-  const ready = current === 'zip' ? /^\d{5}$/.test(zip)
+  const ready = current === 'zip' ? parsedPlace.zip != null || (hasPlace && /^\d{5}$/.test(followUpZip))
     : current === 'land' ? landStatus != null
     : current === 'lot' ? siteAddress.trim().length > 0
     : current === 'budget' ? budgetMode != null
@@ -543,10 +566,19 @@ function StepStart({ landStatus, setLandStatus, budgetMode, setBudgetMode, siteA
           {current === 'zip' && (
             <>
               <label className="ask-q">Where do you want to build?
-                <input inputMode="numeric" autoComplete="postal-code" maxLength={5} placeholder="ZIP code" value={zip}
-                  onChange={(e) => setZip(e.target.value.replace(/\D/g, '').slice(0, 5))} />
+                <input autoComplete="off" maxLength={2000} placeholder="Address, city, ZIP, or paste a listing link" value={locationText}
+                  onChange={(e) => {
+                    setLocationText(e.target.value)
+                    if (!e.target.value.trim()) setFollowUpZip('')
+                  }} />
               </label>
-              <button type="button" className="ask-skip" onClick={() => { setZip(''); advance() }}>Not sure yet</button>
+              {needsFollowUp && (
+                <label className="ask-follow">ZIP code (for local pricing)
+                  <input inputMode="numeric" autoComplete="postal-code" maxLength={5} value={followUpZip}
+                    onChange={(e) => setFollowUpZip(e.target.value.replace(/\D/g, '').slice(0, 5))} />
+                </label>
+              )}
+              <button type="button" className="ask-skip" onClick={() => { setLocationText(''); setFollowUpZip(''); advance() }}>Not sure yet</button>
             </>
           )}
           {current === 'land' && (

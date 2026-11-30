@@ -29,6 +29,8 @@ def build_email(p: LeadPayload, is_new: bool) -> dict:
         ("Phone", p.phone),
         ("Preferred contact", p.preferred_contact),
         ("ZIP", p.zip_code),
+        ("Location", p.location_input),
+        ("Location type", p.location_input_type),
         ("Home model", p.home_model),
         ("Style", p.style),
         ("Stories", str(p.stories) if p.stories else None),

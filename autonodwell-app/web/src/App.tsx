@@ -12,6 +12,7 @@ import DesignFlow from './pages/design/DesignFlow'
 import HomePage from './pages/HomePage'
 import LeadDetailPage from './pages/sales/LeadDetailPage'
 import LeadsPage from './pages/sales/LeadsPage'
+import TermsPage from './pages/TermsPage'
 
 function PageViews() {
   const { pathname } = useLocation()
@@ -74,13 +75,14 @@ export default function App() {
           <Route path="/sales" element={<StaffOnly><LeadsPage /></StaffOnly>} />
           <Route path="/sales/leads/:id" element={<StaffOnly><LeadDetailPage /></StaffOnly>} />
           <Route path="/admin" element={<StaffOnly admin><AdminPage /></StaffOnly>} />
+          <Route path="/terms" element={<TermsPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>
       <footer className="foot">
         <div className="wrap">
           <p>Autonodwell is in pre-commercial development. Homes, prices, financing, sites and timelines shown are concepts and estimates, not offers. A preliminary affordability estimate is not mortgage preapproval or a loan offer. Autonodwell is not a lender or mortgage broker.</p>
-          <div className="mono">© 2026 Autonodwell · <a className="link" href={privacyUrl}>Privacy policy</a> · <button type="button" className="link" onClick={reopenConsent}>Privacy choices</button></div>
+          <div className="mono">© 2026 Autonodwell. All rights reserved. · <Link className="link" to="/terms">Terms of Use</Link> · <a className="link" href={privacyUrl}>Privacy policy</a> · <button type="button" className="link" onClick={reopenConsent}>Privacy choices</button></div>
         </div>
       </footer>
       <ConsentBanner />

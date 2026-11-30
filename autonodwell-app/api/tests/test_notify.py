@@ -17,10 +17,21 @@ def _payload(**kw) -> LeadPayload:
 def test_email_content_escapes_and_links():
     m = notify.build_email(_payload(), is_new=True)
     assert m["subject"] == "New design review request: Ana Ruiz (94110)"
+    assert "Location type" not in m["text"]
     assert m["reply_to"] == "ana@example.com"
     assert "$312,500" in m["text"] and "$2,100" in m["text"]
     assert "&lt;b&gt;bold&lt;/b&gt;" in m["html"] and "<b>bold</b>" not in m["html"]
     assert "https://app.autonodwell.com/sales/leads/L1" in m["html"]
+
+
+def test_email_includes_location_when_present():
+    m = notify.build_email(
+        _payload(location_input="https://www.zillow.com/homedetails/123-Main-CA-94110/1_zpid/", location_input_type="listing_link"),
+        is_new=True,
+    )
+    assert "ZIP: 94110" in m["text"]
+    assert "Location: https://www.zillow.com/homedetails/123-Main-CA-94110/1_zpid/" in m["text"]
+    assert "Location type: listing_link" in m["text"]
 
 
 def test_off_without_settings(monkeypatch):

@@ -170,6 +170,7 @@ LandStatus = Literal["own_lot", "looking_at_lot", "need_land"]
 BudgetMode = Literal["total", "monthly", "need_help"]
 HouseStyle = Literal["pop", "mcm", "craftsman"]
 Stories = Literal[1, 2]
+LocationInputType = Literal["listing_link", "zip", "address_or_place"]
 
 
 class DesignIn(BaseModel):
@@ -177,6 +178,8 @@ class DesignIn(BaseModel):
     home_model_id: int | None = None
     monthly_budget_cents: int | None = Field(default=None, ge=0, le=10_000_000)
     zip_code: str | None = Field(default=None, pattern=r"^\d{5}$")
+    location_input: str | None = Field(default=None, max_length=2000)
+    location_input_type: LocationInputType | None = None
     option_ids: list[int] | None = None  # omitted -> category defaults
     current_step: int = Field(default=1, ge=1, le=5)
     land_status: LandStatus | None = None
@@ -194,6 +197,8 @@ class DesignPatch(BaseModel):
     home_model_id: int | None = None
     monthly_budget_cents: int | None = Field(default=None, ge=0, le=10_000_000)
     zip_code: str | None = Field(default=None, pattern=r"^\d{5}$")
+    location_input: str | None = Field(default=None, max_length=2000)
+    location_input_type: LocationInputType | None = None
     option_ids: list[int] | None = None
     current_step: int | None = Field(default=None, ge=1, le=5)
     land_status: LandStatus | None = None
@@ -212,6 +217,8 @@ class DesignSummary(ORM):
     home_model: HomeModelOut
     monthly_budget_cents: int | None
     zip_code: str | None
+    location_input: str | None = None
+    location_input_type: LocationInputType | None = None
     land_status: LandStatus | None = None
     budget_mode: BudgetMode | None = None
     total_budget_cents: int | None = Field(default=None, ge=0, le=1_000_000_000)
