@@ -1,6 +1,6 @@
 # Autonodwell Brand OS Playbook — Edition 1.1 (Replacement Pages)
 
-**Date:** November 27, 2026 (updated November 29: policy tailwind, Financing matches; updated November 30: homepage and app hero, "architect" word rule, homepage headline is Tagline B by founder decision) · **Prepared by:** Benji Pow · **Based on:** Sarah + Namrata meeting, Sprint 1 Messaging Canvas, Sarah's two-market strategy notes
+**Date:** November 27, 2026 (updated November 29: policy tailwind, Financing matches; updated November 30: homepage and app hero, "architect" word rule, homepage headline is Tagline B by founder decision; Designed · Permitted · Cut · Delivered and the new homepage order) · **Prepared by:** Benji Pow · **Based on:** Sarah + Namrata meeting, Sprint 1 Messaging Canvas, Sarah's two-market strategy notes
 **How to use:** Each section below replaces the matching page in "Autonodwell Werkroom playbook.docx" (Edition 1.0, October 2026). Pages not listed here stay as they are. Items marked [VERIFY] need Sarah's confirmation before public use.
 
 ---
@@ -150,6 +150,35 @@ The hero is where a new visitor first meets the differentiator, so it leads with
 
 **Tagline note:** the homepage headline is Tagline B by Sarah's decision (Nov 30, 2026): she wants it to help Americans dream about building again. It was briefly switched to Tagline A that morning and changed back the same day. Don't change it again without her sign-off.
 
+### The four-word promise: Designed · Permitted · Cut · Delivered (added November 30, 2026)
+
+The differentiator in four words. Site planning and design apps are everywhere; Autonodwell does what comes **after** the design.
+
+| Word | Means | Say it like this |
+|---|---|---|
+| **Designed** | A home designed backward from your budget, with a licensed architect from the first step | "Start with your number." |
+| **Permitted** | Our licensed architects draw the full construction set, stamp it, submit it and handle the city's corrections until it's approved | "We handle the permit process." |
+| **Cut** | The same model becomes a pre-cut kit of parts: cut to size, labeled, packed with instructions | "Cut to size before it ships." |
+| **Delivered** | The kit arrives at the lot as one delivery; local trades bid on clearly defined pieces of the work | "One delivery, local trades." |
+
+**One line:** "Most tools show you a house. We get it permitted, cut and delivered."
+**Why it holds together:** one home model produces the estimate, the permit set and the kit, so what the city approves is exactly what gets priced, cut and built.
+
+**Where it goes**
+- Website homepage hero: the four words as a strip under the buttons; "02 · Our answer" section ("We don't stop at the design."); "04 · Why it matters" ("What's approved is what's built.").
+- About page: "03 · What we do".
+- Ads: test "Permitted, cut and delivered" in message test round 2 (Feb 6). Keep January ads on the app and lot-check offers.
+- Social, decks, PR: use the four words as a sequence (carousel slides, a reel's beats, a deck's section dividers). Always in this order.
+
+**Rules**
+- Present it as how Autonodwell works, not as delivered projects: carry "In development; availability depends on your state and site" until Sarah confirms the [CONFIRM] items (architect of record by state, who cuts the kit, shipping responsibility).
+- Never promise permit timelines or approval: say "we handle the permit process", never "guaranteed permits" or "permits in X weeks".
+- "Cut" and "Delivered" describe a pre-cut kit assembled on a permanent foundation by local trades. Never "manufactured home", and "prefab" never as the headline.
+
+### Homepage order (live November 30, 2026)
+
+Hero (Tagline B, video, the four-word strip) → 01 The problem ("Most tools stop at a pretty picture. That's where projects stall.") → 02 Our answer (one model → permitted, cut, delivered) → 03 How it works (the seven-step gallery; step 5 "Permit-ready drawings & financing", step 6 "Kit delivered, local trades build") → 04 Why it matters → Try It Free / Learn How It Works buttons → 05 Questions → closing CTA "See what your budget can build." The previous homepage (The problem, Fragmented, Late surprises, Starter homes, Four stories) is archived in `docs/archive/homepage-2026-11-30.html` in case Sarah wants it back.
+
 ### Word rule: architect, not consultant (added November 30, 2026)
 
 In customer-facing copy, the person who reviews a design is **a licensed architect**, never "a consultant". The next step after an estimate is **a free 30-minute call with a licensed architect**. This carries Pillar 2 ("an architect in your corner from the first step") through the app and the website questionnaire:
@@ -189,6 +218,7 @@ Paid search runs in CA and FL only. Organic content can target any state.
 - **Flight 1:** Jan 12 – Feb 8, 2027 · CA + FL · $2,500 Meta / $500 Google (or a $1,000 test, pending Sarah's decision)
 - **Benchmark:** $60–90 cost per lead · **Goal:** 25–30 warm leads
 - **Test design:** CTA A (app) vs. CTA B (lot check) × 3 hooks; static images first; only winners become video/GIF
+- **Round 2 (Feb 6):** add the differentiator hook "Permitted, cut and delivered" (Designed · Permitted · Cut · Delivered, Page 10) against the winning Flight 1 hook
 - **Compliance:** declare Meta's Housing Special Ad Category (no age, gender or ZIP targeting; 15-mile minimum radius). Send traffic to website forms, not instant forms. Landing pages must match the ad and carry the estimate disclaimer.
 - **Warm lead:** owns land in CA/FL + valid contact info + completed an estimate or lot-check request + stated goal
 - **KPIs:** CPL ≤ $90 · cost per warm lead ≤ $120 · speed-to-lead < 5 min · lead → consult booked rate by CTA
