@@ -1,6 +1,6 @@
 # Autonodwell
 
-> Autonodwell is a homebuilding platform that connects family budgets to custom home design, land, and financing in one process. It is founded by Sarah Sapone, AIA, NCARB, a licensed California architect, and is in pre-commercial development in the United States.
+> Autonodwell connects landowners with a licensed architect, a home cost estimate and a permit roadmap for their land, before they commit. It is founded by Sarah Sapone, AIA, NCARB, a licensed California architect, and is in pre-commercial development in the United States.
 
 Autonodwell starts from what a household can afford, then shows a preliminary all-in estimate for a custom home on their land, covering design, the home, site work and installation, land, and soft costs. Estimates are planning illustrations: they are not quotes, mortgage preapproval or loan offers. Autonodwell is not a lender or mortgage broker; lenders make their own credit decisions.
 
