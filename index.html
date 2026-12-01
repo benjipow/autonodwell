@@ -931,6 +931,36 @@ html[data-page="try-it-free"] nav.primary,html[data-page="try-it-free"] .burger{
 .lp-end .lp-cta{justify-content:center}
 .lp-fine{max-width:70ch;margin:28px auto 0;font-size:13px;color:var(--mute)}
 @media (max-width:860px){.lp-hero{grid-template-columns:1fr}.lp-media{aspect-ratio:16/11;order:-1}.lp-steps,.lp-why,.lp-pain{grid-template-columns:1fr}.lp-sarah{grid-template-columns:72px 1fr}.lp-sarah img{width:72px;height:72px}}
+
+/* ===== About page ===== */
+.ab-hero{padding-top:clamp(120px,14vw,170px)}
+.ab-hero h1{font-size:clamp(44px,6.6vw,96px);line-height:.98;letter-spacing:-.035em;color:var(--cassis);max-width:15ch;margin:18px 0 26px;font-variation-settings:"wdth" 112}
+.ab-hero h1 em,.ab-h2 em{font-family:var(--serif);font-weight:400;color:#B23A1C}
+.ab-mission{background:var(--cassis)}
+.ab-mission .mono{color:#FF8A6B}
+.ab-mission h2{color:#EAF7FF}.ab-mission h2 em{font-family:var(--serif);font-weight:400;color:#FF8A6B}
+.ab-mission p{font-family:var(--serif);font-size:clamp(20px,1.8vw,24px);line-height:1.4;color:#EAF7FF;max-width:46ch;margin-top:24px}
+.ab-sub{font-family:var(--serif);font-size:clamp(20px,2vw,26px);line-height:1.35;max-width:40ch;margin-top:20px}
+.ab-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.ab-cards > div{background:#EAF7FF;padding:32px;display:flex;flex-direction:column;gap:12px}
+.ab-cards h3{font-size:26px;line-height:1.15;color:var(--cassis)}
+.ab-cards .n{font-family:var(--mono);font-size:13px;color:var(--cassis)}
+.ab-cards a{font-weight:600;color:var(--cassis);margin-top:auto}
+.ab-fine{margin-top:28px;font-size:13.5px}
+.ab-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line)}
+.ab-cols > div{padding:32px 32px 0}.ab-cols > div:first-child{padding-left:0}
+.ab-cols > div + div{border-left:1px solid var(--line)}
+.ab-cols h3,.ab-vals h3{font-size:24px;color:var(--cassis);margin-bottom:10px}
+.ab-vals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.ab-vals > div{background:#EAF7FF;padding:32px}
+.ab-vals .n{display:block;font-family:var(--mono);font-size:13px;color:var(--cassis);margin-bottom:40px}
+.ab-vals p{font-size:15.5px}
+.ab-end{background:var(--cassis)}
+.ab-end .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap}
+.ab-end .mono{color:#FF8A6B}.ab-end h2{color:#EAF7FF;font-size:clamp(34px,4.4vw,64px);line-height:1;margin-top:16px;font-variation-settings:"wdth" 112}
+.ab-end .cta.ghost{color:#EAF7FF;border-color:#EAF7FF}.ab-end .cta.ghost:hover{background:#EAF7FF;color:var(--cassis)}
+.ab-founder-link{display:inline-flex;margin-top:8px;font-weight:600;color:var(--cassis)}
+@media (max-width:900px){.ab-cards,.ab-cols,.ab-vals{grid-template-columns:1fr}.ab-cols > div{padding:24px 0 0}.ab-cols > div + div{border-left:0;border-top:1px solid var(--line);margin-top:24px}}
 </style>
 <script type="application/ld+json" id="ld-site">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.autonodwell.com/#organization", "name": "Autonodwell", "url": "https://www.autonodwell.com/", "logo": {"@type": "ImageObject", "url": "https://www.autonodwell.com/logo.png", "width": 512, "height": 477}, "image": "https://www.autonodwell.com/img/og-image.jpg", "description": "Autonodwell connects landowners with a licensed architect, a home cost estimate and a permit roadmap for their land, before they commit.", "founder": {"@type": "Person", "@id": "https://www.autonodwell.com/#sarah-sapone", "name": "Sarah Sapone", "jobTitle": "Founder and CEO", "honorificSuffix": "AIA, NCARB", "description": "Licensed California architect", "image": "https://www.autonodwell.com/img/sarah.jpg"}, "areaServed": {"@type": "Country", "name": "United States"}, "knowsAbout": ["custom home design", "home affordability", "homebuilding costs", "factory-built homes", "construction financing"]}, {"@type": "WebSite", "@id": "https://www.autonodwell.com/#website", "name": "Autonodwell", "url": "https://www.autonodwell.com/", "publisher": {"@id": "https://www.autonodwell.com/#organization"}, "inLanguage": "en-US"}]}</script>
 <script type="application/ld+json" id="ld-page">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://www.autonodwell.com/#webpage", "url": "https://www.autonodwell.com/", "name": "Custom Homebuilding Made More Attainable | Autonodwell", "description": "Design a home around your budget. Get a cost estimate, permit roadmap and licensed architect for your land. Built for landowners planning a home, ADU or rental.", "isPartOf": {"@id": "https://www.autonodwell.com/#website"}, "about": {"@id": "https://www.autonodwell.com/#organization"}, "inLanguage": "en-US"}</script>
@@ -953,6 +983,7 @@ html[data-page="try-it-free"] nav.primary,html[data-page="try-it-free"] .burger{
         <li><a href="/" data-route="home">Home</a></li>
         <li><a href="/how-it-works" data-route="how-it-works">How it works</a></li>
         <li><a href="/vision" data-route="vision">The vision</a></li>
+        <li><a href="/about" data-route="about">About</a></li>
         <li><a href="/partner" data-route="partner">Partner with us</a></li>
       </ul>
     </nav>
@@ -968,6 +999,7 @@ html[data-page="try-it-free"] nav.primary,html[data-page="try-it-free"] .burger{
       <li><a class="item" href="/" data-route="home" tabindex="-1"><span class="t">Home</span><span class="s">Beautiful homes. A real path to ownership.</span></a></li>
       <li><a class="item" href="/how-it-works" data-route="how-it-works" tabindex="-1"><span class="t">How it works</span><span class="s">From dreaming to keys, in seven steps</span></a></li>
       <li><a class="item" href="/vision" data-route="vision" tabindex="-1"><span class="t">The vision</span><span class="s">Why homes outran wages, and what we are building</span></a></li>
+      <li><a class="item" href="/about" data-route="about" tabindex="-1"><span class="t">About</span><span class="s">Who we are and what we do</span></a></li>
       <li><a class="item" href="/partner" data-route="partner" tabindex="-1"><span class="t">Partner with us</span><span class="s">Investors, lenders, builders, landowners</span></a></li>
     </ul>
     <div class="foot">
@@ -1470,13 +1502,10 @@ html[data-page="try-it-free"] nav.primary,html[data-page="try-it-free"] .burger{
     <div class="wrap">
       <div class="sec-head">
         <span class="mono">Founder</span>
-        <div class="founder">
-          <img class="founder-photo" src="img/sarah.jpg" alt="Sarah Sapone, founder and CEO of Autonodwell" width="640" height="640" loading="lazy">
-          <div class="founder-text">
+        <div>
           <p class="quote">“I don’t believe Americans stopped wanting homes. I believe we’ve made the path to owning one <em>unnecessarily difficult.</em>”</p>
-          <p class="lede" style="margin-top:28px">Sarah Sapone, AIA, NCARB, is a licensed California architect with two decades in architecture and construction. She has led design and permitting on prefabricated multifamily housing at Veev, headed architecture at Homebound as it rebuilt homes after the 2017 California wildfires, and managed hotel, market-rate and 100% affordable housing projects at Lowney Architecture. She is building Autonodwell around one conviction: affordability requires redesigning the system that delivers homes, not only the homes themselves.</p>
-          <p class="mono" style="margin-top:20px">Founder &amp; CEO</p>
-          </div>
+          <p class="mono" style="margin-top:20px">Sarah Sapone, AIA, NCARB · Founder &amp; CEO</p>
+          <a class="ab-founder-link" href="/about" data-route="about">Meet the founder →</a>
         </div>
       </div>
     </div>
@@ -1500,6 +1529,122 @@ html[data-page="try-it-free"] nav.primary,html[data-page="try-it-free"] .burger{
 </article>
 
 <!-- ================= PARTNER ================= -->
+<!-- ================= ABOUT ================= -->
+<article class="page" id="page-about" data-title="About Autonodwell: Built by an Architect, Designed From Your Budget | Autonodwell">
+  <section class="band ab-hero">
+    <div class="wrap">
+      <span class="mono">About us</span>
+      <h1 class="display">Built by an architect. Designed <em>backward</em> from your budget.</h1>
+      <p class="lede">Most landowners never find out what building would really cost until they’ve spent money on design. Autonodwell starts with your number, then puts a licensed architect, a cost estimate and a permit roadmap behind it, before you commit.</p>
+    </div>
+  </section>
+
+  <section class="band ab-mission">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="mono">01 · Our mission</span>
+        <div>
+          <h2>Making the American Dream <em>buildable</em> again.</h2>
+          <p>Most people haven’t lost the dream of building a home. They’ve shelved it, because it stopped feeling possible. We start with what families can afford and design backward from there.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<section class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="mono">02 · Who we are</span>
+        <div>
+          <h2 class="ab-h2" style="margin-bottom:40px">Founded by an architect who’s seen where it breaks.</h2>
+          <div class="founder">
+          <img class="founder-photo" src="img/sarah.jpg" alt="Sarah Sapone, founder and CEO of Autonodwell" width="640" height="640" loading="lazy">
+          <div class="founder-text">
+          <p class="quote">“I don’t believe Americans stopped wanting homes. I believe we’ve made the path to owning one <em>unnecessarily difficult.</em>”</p>
+          <p class="lede" style="margin-top:28px">Sarah Sapone, AIA, NCARB, is a licensed California architect with two decades in architecture and construction. She has led design and permitting on prefabricated multifamily housing at Veev, headed architecture at Homebound as it rebuilt homes after the 2017 California wildfires, and managed hotel, market-rate and 100% affordable housing projects at Lowney Architecture. She is building Autonodwell around one conviction: affordability requires redesigning the system that delivers homes, not only the homes themselves.</p>
+          <p class="mono" style="margin-top:20px">Founder &amp; CEO</p>
+          </div>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band pop-wasabi">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="mono">03 · What we do</span>
+        <div>
+          <h2>We don’t stop at the design.</h2>
+          <p class="ab-sub">Most tools show you a house. We get it permitted, cut and delivered.</p>
+        </div>
+      </div>
+      <div class="ab-cards">
+        <div><span class="n">01 · Permit-ready drawings</span><h3>Your permit set, handled</h3><p>Our licensed architects turn your design into the full construction set your city requires, stamp it, submit it and handle the corrections until it’s approved.</p></div>
+        <div><span class="n">02 · A pre-cut kit of parts</span><h3>Cut to size before it ships</h3><p>The same model that made your drawings makes your cut list. Your home’s parts are cut to size, labeled and packed with step-by-step instructions.</p></div>
+        <div><span class="n">03 · Shipped to your lot</span><h3>One delivery, local trades</h3><p>Your kit arrives as one delivery, and local trades bid on clearly defined pieces of the work to put it together on a permanent foundation.</p></div>
+      </div>
+      <p class="ab-fine">In development. Availability depends on your state and site.</p>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="mono">04 · How we help</span>
+        <h2>One model, from your number to your keys.</h2>
+      </div>
+      <div class="ab-cols">
+        <div><h3>Start with your number</h3><p>Tell us your budget and where your land is. See a home that fits, with a cost estimate and every assumption shown.</p></div>
+        <div><h3>One architect owns the drawings</h3><p>No stitching together a drafter, an engineer and a permit expediter. One licensed professional is responsible from the first call.</p></div>
+        <div><h3>What’s approved is what’s built</h3><p>Your estimate, your permit set and your kit come from the same model, so the plans always match the price and the parts.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="mono">05 · What we stand for</span>
+        <h2 class="ab-h2">Housing doesn’t have a dream problem. It has a <em>process</em> problem.</h2>
+      </div>
+      <div class="ab-vals">
+        <div><span class="n">01</span><h3>Design to cost</h3><p>A family’s budget shapes the home and every decision around it, from the very beginning.</p></div>
+        <div><span class="n">02</span><h3>Clear costs, clear assumptions</h3><p>A home shouldn’t be a financial guessing game. You see the costs, the assumptions and what’s still uncertain.</p></div>
+        <div><span class="n">03</span><h3>Housing is a system</h3><p>Design, codes, materials, construction and financing have to work together, so we plan them together.</p></div>
+        <div><span class="n">04</span><h3>A way in</h3><p>The path to owning a well-designed home should feel inspiring and understandable, not overwhelming.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="mono">06 · Who we work with</span>
+        <h2>One platform, built with partners.</h2>
+      </div>
+      <div class="ab-cards">
+        <div><span class="mono">Landowners</span><h3>Design from what you can afford</h3><p>See a home that fits your budget and your lot, with an architect in your corner.</p><a href="#start" data-quiz>Try it free →</a></div>
+        <div><span class="mono">Builders &amp; trades · coming soon</span><h3>Bid on clearly defined work</h3><p>Every home comes with drawings and quantities, so you price the same scope as everyone else.</p><a href="/partner" data-route="partner" data-anchor="inquiry">Get on the list →</a></div>
+        <div><span class="mono">Lenders, cities &amp; investors</span><h3>Help more homes get built</h3><p>Work with us on financing, faster approvals and the next generation of starter homes.</p><a href="/partner" data-route="partner">Partner with us →</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band ab-end">
+    <div class="wrap">
+      <div>
+        <span class="mono">Want to learn more?</span>
+        <h2>See what your budget can build.</h2>
+      </div>
+      <div style="display:flex;gap:16px;flex-wrap:wrap">
+        <a class="cta fill" href="#start" data-quiz>Start with your number</a>
+        <a class="cta ghost" href="/partner" data-route="partner" data-anchor="inquiry">Send us a message</a>
+      </div>
+    </div>
+  </section>
+</article>
+
 <article class="page" id="page-partner" data-title="Partner With Us: Investors, Lenders and Builders | Autonodwell">
   <section class="hero">
     <div class="grain" aria-hidden="true"></div>
@@ -2088,6 +2233,7 @@ with the subject line “Dispute Notice” and requesting a delivery confirmatio
           <li><a href="/" data-route="home">Home</a></li>
           <li><a href="/how-it-works" data-route="how-it-works">How it works</a></li>
           <li><a href="/vision" data-route="vision">The vision</a></li>
+          <li><a href="/about" data-route="about">About</a></li>
           <li><a href="/partner" data-route="partner">Partner with us</a></li>
           <li><a href="/" data-route="home" data-anchor="faq">FAQ</a></li>
           <li><a href="/partner" data-route="partner" data-anchor="partner-faq">Partner FAQ</a></li>
@@ -2117,7 +2263,7 @@ document.querySelectorAll("template[data-page]").forEach(t => t.replaceWith(t.co
 <script>
 (() => {
   const routes = ["home","how-it-works","vision","partner","privacy","terms","offers","offer-signup"];
-  const PATHS = {"home": "/", "how-it-works": "/how-it-works", "vision": "/vision", "partner": "/partner", "offers": "/offers", "offer-signup": "/offer-signup", "try-it-free": "/try-it-free", "privacy": "/privacy", "terms": "/terms"};
+  const PATHS = {"home": "/", "how-it-works": "/how-it-works", "vision": "/vision", "about": "/about", "partner": "/partner", "offers": "/offers", "offer-signup": "/offer-signup", "try-it-free": "/try-it-free", "privacy": "/privacy", "terms": "/terms"};
   const usePaths = document.documentElement.dataset.routing === "path";
   const routeFromLocation = () => {
     const h = location.hash.slice(1);

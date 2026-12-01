@@ -18,12 +18,12 @@ const BY_PATH = Object.fromEntries(Object.entries(PAGES).map(([name, p]) => [p.p
 // Old Squarespace and common paths, sent to the closest new page (301).
 const LEGACY = {
   // previous Squarespace site (seen in Cloudflare logs)
-  "/products": "/", "/site-a-gold": "/", "/who": "/vision", "/invest": "/partner",
+  "/products": "/", "/site-a-gold": "/", "/invest": "/partner",
   // home
   "/home": "/", "/index": "/", "/index.html": "/",
   // about the company and founder
-  "/about": "/vision", "/about-us": "/vision", "/our-story": "/vision", "/mission": "/vision", "/our-mission": "/vision",
-  "/company": "/vision", "/team": "/vision", "/our-team": "/vision", "/people": "/vision", "/leadership": "/vision", "/founder": "/vision",
+  "/about-us": "/about", "/our-story": "/about", "/mission": "/about", "/our-mission": "/about", "/who": "/about",
+  "/company": "/about", "/team": "/about", "/our-team": "/about", "/people": "/about", "/leadership": "/about", "/founder": "/about",
   // how it works
   "/process": "/how-it-works", "/services": "/how-it-works", "/our-services": "/how-it-works", "/what-we-do": "/how-it-works",
   // contact and partners (the inquiry form)
