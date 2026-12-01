@@ -22,8 +22,8 @@ const LEGACY = {
   // home
   "/home": "/", "/index": "/", "/index.html": "/",
   // about the company and founder
-  "/about-us": "/about", "/our-story": "/about", "/mission": "/about", "/our-mission": "/about", "/who": "/about",
-  "/company": "/about", "/team": "/about", "/our-team": "/about", "/people": "/about", "/leadership": "/about", "/founder": "/about",
+  "/about": "/about-us", "/aboutus": "/about-us", "/our-story": "/about-us", "/mission": "/about-us", "/our-mission": "/about-us", "/who": "/about-us",
+  "/company": "/about-us", "/team": "/about-us", "/our-team": "/about-us", "/people": "/about-us", "/leadership": "/about-us", "/founder": "/about-us",
   // how it works
   "/process": "/how-it-works", "/services": "/how-it-works", "/our-services": "/how-it-works", "/what-we-do": "/how-it-works",
   // contact and partners (the inquiry form)
