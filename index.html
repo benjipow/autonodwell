@@ -2286,8 +2286,8 @@ document.querySelectorAll("template[data-page]").forEach(t => t.replaceWith(t.co
 </script>
 <script>
 (() => {
-  const routes = ["home","how-it-works","vision","partner","privacy","terms","offers","offer-signup"];
   const PATHS = {"home": "/", "how-it-works": "/how-it-works", "vision": "/vision", "about": "/about", "partner": "/partner", "offers": "/offers", "offer-signup": "/offer-signup", "try-it-free": "/try-it-free", "privacy": "/privacy", "terms": "/terms"};
+  const routes = Object.keys(PATHS);   /* one list: every page in PATHS is routable */
   const usePaths = document.documentElement.dataset.routing === "path";
   const routeFromLocation = () => {
     const h = location.hash.slice(1);
