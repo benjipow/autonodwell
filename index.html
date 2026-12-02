@@ -895,6 +895,20 @@ html.js #problem .frame.in{opacity:1;transform:none}
 @media (max-width:760px){.signup{grid-template-columns:1fr}.signup-card{position:static}}
 
 
+/* ===== Partner page: who we work with grid ===== */
+.pt-sub{color:rgba(18,18,18,.7);font-size:17px;margin-top:10px;max-width:46ch}
+.pt-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line);margin-top:8px}
+.pt-card{display:flex;flex-direction:column;gap:14px;padding:32px 30px 30px;min-height:300px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);color:var(--bone);text-decoration:none;transition:background .35s var(--ease)}
+.pt-code{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.32em;color:#B23A1C}
+.pt-card h3{font-size:clamp(22px,2vw,28px);color:#351E28;padding-top:44px;font-variation-settings:"wdth" 105}
+.pt-card p{color:rgba(18,18,18,.72);font-size:15.5px;line-height:1.55;max-width:36ch}
+.pt-go{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:rgba(18,18,18,.66);display:inline-flex;align-items:center;gap:10px;margin-top:auto;padding-top:14px}
+.pt-go svg{width:16px;height:10px;transition:transform .35s var(--ease)}
+.pt-card:hover,.pt-card:focus-visible{background:var(--ink-2)}
+.pt-card:hover .pt-go,.pt-card:focus-visible .pt-go{color:#351E28}
+.pt-card:hover .pt-go svg,.pt-card:focus-visible .pt-go svg{transform:translateX(4px)}
+@media (max-width:980px){.pt-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.pt-grid{grid-template-columns:1fr}.pt-card{min-height:0;padding:26px 22px}.pt-card h3{padding-top:10px}}
 /* ===== Google Ads landing page: /try-it-free (noindex, not in nav or sitemap) ===== */
 html[data-page="try-it-free"] nav.primary,html[data-page="try-it-free"] .burger{display:none}
 .lp{padding-top:clamp(112px,14vw,150px)}
@@ -984,7 +998,7 @@ html[data-page="try-it-free"] nav.primary,html[data-page="try-it-free"] .burger{
 <script type="application/ld+json" id="ld-site">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.autonodwell.com/#organization", "name": "Autonodwell", "url": "https://www.autonodwell.com/", "logo": {"@type": "ImageObject", "url": "https://www.autonodwell.com/logo.png", "width": 512, "height": 477}, "image": "https://www.autonodwell.com/img/og-image.jpg?v=2", "description": "Autonodwell connects landowners with a licensed architect, a home cost estimate and a permit roadmap for their land, before they commit.", "founder": {"@type": "Person", "@id": "https://www.autonodwell.com/#sarah-sapone", "name": "Sarah Sapone", "jobTitle": "Founder and CEO", "honorificSuffix": "AIA, NCARB", "description": "Licensed California architect", "image": "https://www.autonodwell.com/img/sarah.jpg"}, "areaServed": {"@type": "Country", "name": "United States"}, "knowsAbout": ["custom home design", "home affordability", "homebuilding costs", "factory-built homes", "construction financing"]}, {"@type": "WebSite", "@id": "https://www.autonodwell.com/#website", "name": "Autonodwell", "url": "https://www.autonodwell.com/", "publisher": {"@id": "https://www.autonodwell.com/#organization"}, "inLanguage": "en-US"}]}</script>
 <script type="application/ld+json" id="ld-page">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://www.autonodwell.com/#webpage", "url": "https://www.autonodwell.com/", "name": "Custom Homebuilding Made More Attainable | Autonodwell", "description": "Design a home around your budget. Get a cost estimate, permit roadmap and licensed architect for your land. Built for landowners planning a home, ADU or rental.", "isPartOf": {"@id": "https://www.autonodwell.com/#website"}, "about": {"@id": "https://www.autonodwell.com/#organization"}, "inLanguage": "en-US"}</script>
 <script type="application/ld+json" id="ld-faq-home">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Who draws and stamps my permit set?", "acceptedAnswer": {"@type": "Answer", "text": "Our licensed architects prepare your full construction document set, stamp it and submit it to your city, then handle plan-check comments until it’s approved."}}, {"@type": "Question", "name": "What’s a pre-cut kit of parts?", "acceptedAnswer": {"@type": "Answer", "text": "The model that makes your drawings also makes a cut list. Your home’s framing and components are cut to size ahead of time, labeled and packed with step-by-step instructions, engineered and permitted for your site."}}, {"@type": "Question", "name": "How does the kit get to my land?", "acceptedAnswer": {"@type": "Answer", "text": "It arrives as one coordinated delivery with a shipping manifest that matches the drawings. Local trades bid on clearly defined parts of the work and assemble it."}}, {"@type": "Question", "name": "Is the estimate real?", "acceptedAnswer": {"@type": "Answer", "text": "The first number is a preliminary, all-in budget, not a quote. It covers land, site work, the house, design, permits, utility connections, financing costs and contingency, and shows the assumptions behind each. As the design and site are confirmed, the price breakdown shows which amounts are quoted, which are still allowances, and what’s excluded."}}, {"@type": "Question", "name": "I don’t even know where to start. What do I do first?", "acceptedAnswer": {"@type": "Answer", "text": "Answer two questions: do you have land, and do you know your budget? “I don’t know yet” works for both. If you need help with both, we start with a budget range and use it to guide the lot search. Exploring homes and getting a starting range is free."}}, {"@type": "Question", "name": "Can I afford the monthly payment and still have room to live?", "acceptedAnswer": {"@type": "Answer", "text": "Start with the monthly payment you’re comfortable with, not the house. Your budget shapes the home from the first step, and you see the full monthly cost and cash needed alongside the purchase price. A preliminary estimate is not mortgage preapproval; your lender confirms what you can borrow."}}, {"@type": "Question", "name": "Where can I actually build this?", "acceptedAnswer": {"@type": "Answer", "text": "If you own a lot or are looking at one, we check what could fit there before you commit: zoning, setbacks, easements, access, slope, hazards and utilities. If you need land, your budget sets the lot price range for your search."}}, {"@type": "Question", "name": "Will a bank finance it?", "acceptedAnswer": {"@type": "Answer", "text": "Construction financing comes from a licensed lender you choose, who checks your borrowing capacity early and explains how construction loans work. Autonodwell is not a lender or mortgage broker. If you own land, they check whether its equity can count. Before work starts, the lender reviews the plans, contract, appraisal and draw schedule. Lenders make their own credit decisions."}}, {"@type": "Question", "name": "What happens if construction costs go up?", "acceptedAnswer": {"@type": "Answer", "text": "The budget includes contingency, and early pricing happens before you pay for a full drawing set. If an estimate runs over budget, we revise the home or revisit the lot first. The final construction contract sets out what’s quoted, what’s still an allowance, and what’s excluded, so you can see where costs could still move."}}, {"@type": "Question", "name": "How long will it take?", "acceptedAnswer": {"@type": "Answer", "text": "It depends mostly on the lot, permits and financing. We don’t promise a timeline we can’t control. At each step you see what’s cleared, what’s holding up the start date, and what comes next."}}, {"@type": "Question", "name": "Who is responsible if something goes wrong?", "acceptedAnswer": {"@type": "Answer", "text": "Each stage has a named professional team: the architect or designer for the drawings, engineers for structure and systems, the general contractor for construction, trades and change orders, and the lender for financing and draws. You see who’s involved at every step, and you get warranties, manuals and maintenance information at move-in."}}, {"@type": "Question", "name": "Is this manufactured housing?", "acceptedAnswer": {"@type": "Answer", "text": "No. Manufactured homes are built entirely in a factory and delivered on a chassis. Each Autonodwell home is designed for your lot by a licensed architect, permitted locally, delivered as a pre-cut kit and assembled on a permanent foundation by local trades."}}, {"@type": "Question", "name": "Can I customize it?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, within a thoughtful range. You choose a layout that fits your lot and budget, then a curated set of finishes and materials. Each choice shows how it changes the cost, so you can see the tradeoff as you make it."}}, {"@type": "Question", "name": "What does the deposit commit me to?", "acceptedAnswer": {"@type": "Answer", "text": "Nothing today. Exploring homes and joining early access is free, and it isn’t a reservation, deposit or purchase commitment. Any future agreement would spell out what it covers, what’s refundable, and what happens next before you sign."}}, {"@type": "Question", "name": "Do I need a big house to make this work?", "acceptedAnswer": {"@type": "Answer", "text": "No. The collection starts with a thoughtfully designed starter home, about 1,100 square feet with three bedrooms and two baths. Built for daylight, function and room for family life, not size for its own sake."}}, {"@type": "Question", "name": "Every time we save more, prices go up. Is homeownership still realistic?", "acceptedAnswer": {"@type": "Answer", "text": "Prices have outpaced wages for decades, and that isn’t your fault. Starting from what you can afford, seeing real costs early, and choosing a home sized for how you live can turn “I could never” into a realistic next step."}}]}</script>
-<script type="application/ld+json" id="ld-faq-partner">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do lenders fit into the Autonodwell process?", "acceptedAnswer": {"@type": "Answer", "text": "From the first step. The lender checks borrowing capacity, explains construction financing and checks whether owned land can count as equity. Before construction, the lender reviews the plans, contract, appraisal and draw schedule, and at the end handles any final draw or loan conversion."}}, {"@type": "Question", "name": "What project information can a lender or underwriter expect?", "acceptedAnswer": {"@type": "Answer", "text": "An all-in budget, a lot feasibility screen, drawings, a construction contract and a price breakdown that separates quoted amounts from allowances and exclusions. We want to shape this package with lenders. Autonodwell outputs have not yet been validated by a lender for underwriting."}}, {"@type": "Question", "name": "When do builders and contractors get involved?", "acceptedAnswer": {"@type": "Answer", "text": "Early. The contractor or estimator prices the house and site work while the home is being fitted to the lot, then gathers trade bids, reconciles them with the estimate and finalizes the contract as scope is confirmed. During construction, the contractor manages trades, change orders and draw requests."}}, {"@type": "Question", "name": "What does the feasibility lead or architect do?", "acceptedAnswer": {"@type": "Answer", "text": "The feasibility lead screens a lot before purchase: zoning, setbacks, easements, access, slope, hazards and utilities, plus the likely approval path. The architect or designer tests the home on the site, develops the drawings, and often leads permit submissions and responses."}}, {"@type": "Question", "name": "How are trades such as plumbers involved?", "acceptedAnswer": {"@type": "Answer", "text": "A plumber can advise during design when sewer routing, connection costs or fixture placement could affect it. On site, the plumber typically handles below-slab work if needed, rough-in before walls close, and final fixtures."}}, {"@type": "Question", "name": "How does Autonodwell reduce scope ambiguity before work begins?", "acceptedAnswer": {"@type": "Answer", "text": "Budget and lot are checked before a home is picked, the home is priced on its actual site before full drawings, and the final price separates quoted amounts, allowances and exclusions. If an estimate exceeds the budget, the home or the lot is revisited first."}}, {"@type": "Question", "name": "How is Autonodwell approaching capital?", "acceptedAnswer": {"@type": "Answer", "text": "We\u2019re starting with the information, financing and delivery bottlenecks, not with an oversized factory. Capital is deployed against milestones, with a clear account of what has and hasn\u2019t been proven yet."}}, {"@type": "Question", "name": "Can developers or landowners bring a site?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Sites go through the same feasibility screen, and the delivery system is tested on individual homes before larger programs."}}, {"@type": "Question", "name": "How do I start a conversation?", "acceptedAnswer": {"@type": "Answer", "text": "Use the inquiry form on this page and choose the option that describes you. We\u2019ll follow up by email."}}]}</script>
+<script type="application/ld+json" id="ld-faq-partner">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Autonodwell trying to replace contractors or architects?", "acceptedAnswer": {"@type": "Answer", "text": "No. Homes still need licensed architects, engineers, lenders, contractors and trades. What slows the industry down is that each works from different information, and cost shows up last. Autonodwell gives everyone one model, defined scopes and early costs, so the people who already build homes can work together with less guesswork."}}, {"@type": "Question", "name": "How does Autonodwell approach energy efficiency?", "acceptedAnswer": {"@type": "Answer", "text": "Energy efficiency is part of the design from the first step, not an add-on. Every permit set includes the state’s energy compliance, such as California’s Title 24, and precision-cut parts help reduce jobsite waste."}}, {"@type": "Question", "name": "Can material suppliers or fabricators work with Autonodwell?", "acceptedAnswer": {"@type": "Answer", "text": "We’re talking with suppliers and shops that could cut, label and pack kits from our cut lists. Use the inquiry form and choose “Material supplier or fabricator” to start a conversation."}}, {"@type": "Question", "name": "How do lenders fit into the Autonodwell process?", "acceptedAnswer": {"@type": "Answer", "text": "From the first step. The lender checks borrowing capacity, explains construction financing and checks whether owned land can count as equity. Before construction, the lender reviews the plans, contract, appraisal and draw schedule, and at the end handles any final draw or loan conversion."}}, {"@type": "Question", "name": "What project information can a lender or underwriter expect?", "acceptedAnswer": {"@type": "Answer", "text": "An all-in budget, a lot feasibility screen, drawings, a construction contract and a price breakdown that separates quoted amounts from allowances and exclusions. We want to shape this package with lenders. Autonodwell outputs have not yet been validated by a lender for underwriting."}}, {"@type": "Question", "name": "When do builders and contractors get involved?", "acceptedAnswer": {"@type": "Answer", "text": "Early. The contractor or estimator prices the house and site work while the home is being fitted to the lot, then gathers trade bids, reconciles them with the estimate and finalizes the contract as scope is confirmed. During construction, the contractor manages trades, change orders and draw requests."}}, {"@type": "Question", "name": "What does the feasibility lead or architect do?", "acceptedAnswer": {"@type": "Answer", "text": "The feasibility lead screens a lot before purchase: zoning, setbacks, easements, access, slope, hazards and utilities, plus the likely approval path. The architect or designer tests the home on the site, develops the drawings, and often leads permit submissions and responses."}}, {"@type": "Question", "name": "How are trades such as plumbers involved?", "acceptedAnswer": {"@type": "Answer", "text": "A plumber can advise during design when sewer routing, connection costs or fixture placement could affect it. On site, the plumber typically handles below-slab work if needed, rough-in before walls close, and final fixtures."}}, {"@type": "Question", "name": "How does Autonodwell reduce scope ambiguity before work begins?", "acceptedAnswer": {"@type": "Answer", "text": "Budget and lot are checked before a home is picked, the home is priced on its actual site before full drawings, and the final price separates quoted amounts, allowances and exclusions. If an estimate exceeds the budget, the home or the lot is revisited first."}}, {"@type": "Question", "name": "How is Autonodwell approaching capital?", "acceptedAnswer": {"@type": "Answer", "text": "We’re starting with the information, financing and delivery bottlenecks, not with an oversized factory. Capital is deployed against milestones, with a clear account of what has and hasn’t been proven yet."}}, {"@type": "Question", "name": "Can developers or landowners bring a site?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Sites go through the same feasibility screen, and the delivery system is tested on individual homes before larger programs."}}, {"@type": "Question", "name": "How do I start a conversation?", "acceptedAnswer": {"@type": "Answer", "text": "Use the inquiry form on this page and choose the option that describes you. We’ll follow up by email."}}]}</script>
 <!-- SearchAtlas (OTTO) dynamic optimization -->
 <script nowprocket nitro-exclude type="text/javascript" id="sa-dynamic-optimization" data-uuid="9cd2309b-78db-4904-b92a-94e6f91e05e3" src="https://dashboard.searchatlas.com/scripts/dynamic_optimization.js"></script>
 </head>
@@ -1669,13 +1683,30 @@ html[data-page="try-it-free"] nav.primary,html[data-page="try-it-free"] .burger{
   </section>
 </article>
 
-<article class="page" id="page-partner" data-title="Partner With Us: Investors, Lenders and Builders | Autonodwell">
-  <section class="hero">
+<article class="page" id="page-partner" data-title="Partner With Us: Lenders, Architects, Builders and Suppliers | Autonodwell">
+  <section class="hero pt-hero">
     <div class="grain" aria-hidden="true"></div>
     <div class="wrap">
-      <span class="mono rise">Build a path with us</span>
-      <h1 class="display rise" style="max-width:17ch">The deflationary home in a sea of cost escalation.</h1>
-      <p class="lede rise">Whether you’re financing a factory or a first home, cost is the question. We build for the people who care about cost.</p>
+      <span class="mono rise">Partner with us</span>
+      <h1 class="display rise" style="max-width:16ch">One platform. Every trade at the table.</h1>
+      <p class="lede rise">Building a home takes lenders, architects, engineers, contractors, trades and suppliers. We’re not here to replace any of them. Autonodwell gives everyone one model to work from, with clear scopes and costs known early, so the pieces fit.</p>
+    </div>
+  </section>
+
+  <section class="band pt-band" aria-labelledby="pt-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="mono">Who we work with</span>
+        <div><h2 id="pt-h">Not disruption. Coordination.</h2><p class="pt-sub">Choose who you are and we’ll start the conversation.</p></div>
+      </div>
+      <div class="pt-grid">
+        <a class="pt-card" href="/partner" data-route="partner" data-anchor="inquiry" data-type="Lender or underwriter"><span class="pt-code">LND</span><h3>Lenders &amp; underwriters</h3><p>Construction lenders who want organized design, scope and cost data before they underwrite. Help us shape that package.</p><span class="pt-go">Start a conversation <svg viewBox="0 0 16 10" aria-hidden="true"><path d="M0 5h14M10 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></a>
+        <a class="pt-card" href="/partner" data-route="partner" data-anchor="inquiry" data-type="Architect or engineer"><span class="pt-code">ARC</span><h3>Architects &amp; engineers</h3><p>Licensed architects and engineers who stamp permit sets and see them through plan check, working from one shared model.</p><span class="pt-go">Start a conversation <svg viewBox="0 0 16 10" aria-hidden="true"><path d="M0 5h14M10 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></a>
+        <a class="pt-card" href="/partner" data-route="partner" data-anchor="inquiry" data-type="Builder, contractor or trade"><span class="pt-code">GC</span><h3>Builders &amp; trades</h3><p>General contractors, framers, plumbers, electricians and finish trades bidding on defined scopes, with quantities and assembly steps.</p><span class="pt-go">Start a conversation <svg viewBox="0 0 16 10" aria-hidden="true"><path d="M0 5h14M10 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></a>
+        <a class="pt-card" href="/partner" data-route="partner" data-anchor="inquiry" data-type="Material supplier or fabricator"><span class="pt-code">MAT</span><h3>Material suppliers &amp; fabricators</h3><p>Lumber, panel and component suppliers, and shops that can cut, label and pack kits from our cut lists.</p><span class="pt-go">Start a conversation <svg viewBox="0 0 16 10" aria-hidden="true"><path d="M0 5h14M10 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></a>
+        <a class="pt-card" href="/partner" data-route="partner" data-anchor="inquiry" data-type="Investor"><span class="pt-code">CAP</span><h3>Capital partners</h3><p>Investors backing a software-first, factory-ready path: demand, design and cost data first, capital against milestones.</p><span class="pt-go">Start a conversation <svg viewBox="0 0 16 10" aria-hidden="true"><path d="M0 5h14M10 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></a>
+        <a class="pt-card" href="/partner" data-route="partner" data-anchor="inquiry" data-type="Developer or landowner"><span class="pt-code">DEV</span><h3>Developers &amp; landowners</h3><p>Bring a site. It goes through the same feasibility screen, tested on individual homes before larger programs.</p><span class="pt-go">Start a conversation <svg viewBox="0 0 16 10" aria-hidden="true"><path d="M0 5h14M10 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span></a>
+      </div>
     </div>
   </section>
 
@@ -1688,80 +1719,31 @@ html[data-page="try-it-free"] nav.primary,html[data-page="try-it-free"] .burger{
     </div>
   </section>
 
-  <section class="band curve-band" aria-labelledby="curve-h">
-    <div class="wrap curve-grid">
-      <div class="curve-copy">
-        <span class="mono">Move the unknowns earlier</span>
-        <h2 id="curve-h">Known costs early. Fewer surprises later.</h2>
-        <p>Early in a project, decisions are cheap to change and shape most of the cost. Late in a project, changes are expensive and shape very little. We do the hard work up front, where it counts. That’s how you industrialize a home.</p>
-        <p class="curve-note mono">Illustrative. Based on the MacLeamy curve.</p>
-      </div>
-      <figure class="curve-fig">
-          <svg class="curve" viewBox="0 0 800 400" style="overflow:visible" role="img" aria-labelledby="curve-t curve-d">
-            <title id="curve-t">When cost decisions happen</title>
-            <desc id="curve-d">Early in a project, the ability to shape cost is high and changes are cheap. Late in a project, the ability to shape cost is low and changes are expensive. Autonodwell does most of its work early; the traditional process finds cost late.</desc>
-            <g stroke="rgba(18,18,18,.18)" stroke-width="1"><line x1="250" y1="30" x2="250" y2="300"/><line x1="420" y1="30" x2="420" y2="300"/><line x1="590" y1="30" x2="590" y2="300"/></g>
-            <line x1="80" y1="300" x2="760" y2="300" stroke="#121212" stroke-width="1.5"/>
-            <line x1="80" y1="30" x2="80" y2="300" stroke="#121212" stroke-width="1.5"/>
-            <path d="M80,300 C120,170 190,112 255,112 C335,112 420,262 760,296 L760,300 Z" fill="rgba(255,92,52,.18)"/>
-            <path d="M80,300 C120,170 190,112 255,112 C335,112 420,262 760,296" fill="none" stroke="#FF5C34" stroke-width="4" stroke-linecap="round"/>
-            <path d="M80,298 C300,298 430,128 565,122 C665,118 705,262 760,296" fill="none" stroke="#121212" stroke-width="2.5" stroke-dasharray="7 7" stroke-linecap="round"/>
-            <path d="M80,52 C300,62 420,248 760,286" fill="none" stroke="#351E28" stroke-width="2.5"/>
-            <path d="M80,288 C400,278 520,92 760,46" fill="none" stroke="#351E28" stroke-width="2.5" stroke-opacity=".45"/>
-            <g font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="600">
-              <text x="92" y="24" fill="#351E28">Your ability to shape cost</text>
-              <text x="752" y="24" fill="#351E28" fill-opacity=".75" text-anchor="end">Cost of making a change</text>
-              
-              
-            </g>
-            <g font-family="IBM Plex Mono, monospace" font-size="15" fill="#121212" text-anchor="middle" letter-spacing=".06em">
-              <text x="165" y="326">DESIGN</text><text x="335" y="326">PRICING</text><text x="505" y="326">PERMITS</text><text x="675" y="326">BUILD</text>
-              
-            </g>
-            <g font-family="Inter, system-ui, sans-serif" font-size="19" font-weight="600">
-              <rect x="80" y="362" width="34" height="14" rx="3" fill="rgba(255,92,52,.25)" stroke="#FF5C34" stroke-width="3"/>
-              <text x="124" y="375" fill="#121212">Autonodwell: cost known early</text>
-              <line x1="440" y1="369" x2="476" y2="369" stroke="#121212" stroke-width="2.5" stroke-dasharray="7 6"/>
-              <text x="486" y="375" fill="#121212">Traditional: cost found late</text>
-            </g>
-          </svg>
-      </figure>
-    </div>
-  </section>
-
   <section class="band steps-band cost-band" aria-labelledby="cost-h">
     <div class="wrap">
       <div class="sec-head">
-        <span class="mono">How we keep costs down</span>
-        <div><h2 id="cost-h">Cost out by design,<br>not by cutting corners.</h2></div>
+        <span class="mono">How we work together</span>
+        <div><h2 id="cost-h">Cost out by coordination,<br>not by cutting corners.</h2></div>
       </div>
       <div class="cv" id="cv-cost">
         <div class="cv-stage">
           <div class="cv-panel cv-left">
             <ol class="cv-list">
-            <li class="cv-item on"><button type="button" data-cv="0"><span class="cv-name">Vertically integrated</span></button><p class="cv-desc">Design, materials pricing and the build plan move in lockstep, under one roof.</p></li>
-            <li class="cv-item"><button type="button" data-cv="1"><span class="cv-name">One model, clear scopes</span></button><p class="cv-desc">We run the model. Every trade gets a defined scope, quantities and step-by-step assembly instructions.</p></li>
-            <li class="cv-item"><button type="button" data-cv="2"><span class="cv-name">Pre-cut kit of parts</span></button><p class="cv-desc">Prefabricated, not manufactured housing. Precision parts bring back the craft and make details like curved walls affordable.</p></li>
+            <li class="cv-item on"><button type="button" data-cv="0"><span class="cv-name">One shared model</span></button><p class="cv-desc">Lenders, architects, engineers, contractors and suppliers work from the same model, so drawings, quantities and costs stay in step.</p></li>
+            <li class="cv-item"><button type="button" data-cv="1"><span class="cv-name">Clear scopes</span></button><p class="cv-desc">Every trade gets a defined scope, quantities and step-by-step assembly instructions before work begins.</p></li>
+            <li class="cv-item"><button type="button" data-cv="2"><span class="cv-name">Costs known early</span></button><p class="cv-desc">Pricing happens while the home is still being designed, when changes are cheap, not after the drawings are locked.</p></li>
             <li class="cv-item"><button type="button" data-cv="3"><span class="cv-name">Open bidding</span></button><p class="cv-desc">Framers, drywall, cabinetry and finish trades compete on clearly defined work. Others cut costs by cutting quality. We cut costs by cutting uncertainty.</p></li>
+            <li class="cv-item"><button type="button" data-cv="4"><span class="cv-name">Energy-efficient by design</span></button><p class="cv-desc">Energy efficiency is designed in from the start, with energy-code compliance in every permit set, and precision-cut parts mean less jobsite waste.</p></li>
             </ol>
           </div>
           <div class="cv-panel cv-right">
-          <figure class="cv-slide on"><img src="img/step-2.jpg" alt="Hand drafting a floor plan" width="1280" height="720" loading="lazy"></figure>
-          <figure class="cv-slide"><img src="img/step-3.jpg" alt="Wireframe model of a home" width="1280" height="720" loading="lazy"></figure>
+          <figure class="cv-slide on"><img src="img/step-3.jpg" alt="Wireframe model of a home" width="1280" height="720" loading="lazy"></figure>
+          <figure class="cv-slide"><img src="img/step-2.jpg" alt="Hand drafting a floor plan" width="1280" height="720" loading="lazy"></figure>
           <figure class="cv-slide"><img src="img/step-6.jpg" alt="Wireframe of a home on its lot" width="1280" height="720" loading="lazy"></figure>
+          <figure class="cv-slide"><img src="img/step-4.jpg" alt="Sunlit open kitchen and living room" width="1280" height="720" loading="lazy"></figure>
           <figure class="cv-slide"><img src="img/step-7.jpg" alt="A finished home on its lot" width="1280" height="720" loading="lazy"></figure>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="band">
-    <div class="wrap">
-      <div class="paths">
-        <a class="path" href="#"><span class="mono">Investors</span><h3>Request investor materials</h3><p><b>Software first, factory-ready.</b> We’re starting where risk is lowest: demand, design and cost data. Every home designed on the platform builds the demand signal and the standard specifications a factory needs.</p><p class="msg">We’re not skipping the capital-intensive phase. We’re de-risking it.</p><svg class="path-arrow" viewBox="0 0 48 24" aria-hidden="true"><path d="M0 12h44M34 2l10 10-10 10" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
-        <a class="path" href="#"><span class="mono">Lenders &amp; underwriters</span><h3>Shape the data package</h3><p>Help define what design, scope, cost and delivery information makes construction lending more transparent.</p><p class="msg">Better-organized project data, built with the people who underwrite it.</p><svg class="path-arrow" viewBox="0 0 48 24" aria-hidden="true"><path d="M0 12h44M34 2l10 10-10 10" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
-        <a class="path" href="#"><span class="mono">Builders, developers &amp; landowners</span><h3>Explore a pilot site</h3><p>Qualified projects, clear scopes and coordinated documentation. Tested on individual homes before larger programs.</p><p class="msg">Less ambiguity before work begins. Better coordination while it’s underway.</p><svg class="path-arrow" viewBox="0 0 48 24" aria-hidden="true"><path d="M0 12h44M34 2l10 10-10 10" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
       </div>
     </div>
   </section>
@@ -1778,9 +1760,11 @@ html[data-page="try-it-free"] nav.primary,html[data-page="try-it-free"] .burger{
             <label for="f-type" class="full">I’m interested as
               <select id="f-type" name="type">
                 <option>Future homeowner: early access</option>
-                <option>Investor</option>
                 <option>Lender or underwriter</option>
-                <option>Builder or delivery partner</option>
+                <option>Architect or engineer</option>
+                <option>Builder, contractor or trade</option>
+                <option>Material supplier or fabricator</option>
+                <option>Investor</option>
                 <option>Developer or landowner</option>
                 <option>Privacy, legal or copyright request</option>
                 <option>Other</option>
@@ -1808,6 +1792,9 @@ html[data-page="try-it-free"] nav.primary,html[data-page="try-it-free"] .burger{
         <h2 id="pfaq-h">Questions from lenders, builders and partners</h2>
       </div>
       <div class="faq-list">
+          <details class="faq-item"><summary><h3>Is Autonodwell trying to replace contractors or architects?</h3><span class="faq-plus" aria-hidden="true"></span></summary><p>No. Homes still need licensed architects, engineers, lenders, contractors and trades. What slows the industry down is that each works from different information, and cost shows up last. Autonodwell gives everyone one model, defined scopes and early costs, so the people who already build homes can work together with less guesswork.</p></details>
+          <details class="faq-item"><summary><h3>How does Autonodwell approach energy efficiency?</h3><span class="faq-plus" aria-hidden="true"></span></summary><p>Energy efficiency is part of the design from the first step, not an add-on. Every permit set includes the state’s energy compliance, such as California’s Title 24, and precision-cut parts help reduce jobsite waste.</p></details>
+          <details class="faq-item"><summary><h3>Can material suppliers or fabricators work with Autonodwell?</h3><span class="faq-plus" aria-hidden="true"></span></summary><p>We’re talking with suppliers and shops that could cut, label and pack kits from our cut lists. Use the inquiry form and choose “Material supplier or fabricator” to start a conversation.</p></details>
           <details class="faq-item"><summary><h3>How do lenders fit into the Autonodwell process?</h3><span class="faq-plus" aria-hidden="true"></span></summary><p>From the first step. The lender checks borrowing capacity, explains construction financing and checks whether owned land can count as equity. Before construction, the lender reviews the plans, contract, appraisal and draw schedule, and at the end handles any final draw or loan conversion.</p></details>
           <details class="faq-item"><summary><h3>What project information can a lender or underwriter expect?</h3><span class="faq-plus" aria-hidden="true"></span></summary><p>An all-in budget, a lot feasibility screen, drawings, a construction contract and a price breakdown that separates quoted amounts from allowances and exclusions. We want to shape this package with lenders. Autonodwell outputs have not yet been validated by a lender for underwriting.</p></details>
           <details class="faq-item"><summary><h3>When do builders and contractors get involved?</h3><span class="faq-plus" aria-hidden="true"></span></summary><p>Early. The contractor or estimator prices the house and site work while the home is being fitted to the lot, then gathers trade bids, reconciles them with the estimate and finalizes the contract as scope is confirmed. During construction, the contractor manages trades, change orders and draw requests.</p></details>
@@ -3427,6 +3414,12 @@ document.querySelectorAll("template[data-page]").forEach(t => t.replaceWith(t.co
     finally { btn.disabled = false; btn.textContent = label; }
   });
 })();
+
+/* Partner grid: preset the inquiry form to the card's partner type */
+document.addEventListener("click", e => {
+  const c = e.target.closest(".pt-card[data-type]"); if (!c) return;
+  const sel = document.getElementById("f-type"); if (sel) sel.value = c.dataset.type;
+});
 </script>
 </body>
 </html>
