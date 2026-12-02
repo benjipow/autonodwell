@@ -6,7 +6,7 @@ Static site. No build step.
 - `hero.mp4` / `hero-poster.jpg`: home hero background video and its poster image
 - `logo.png`: header logo and favicon
 - `autonodwell-app/`: a copy of the Autonodwell customer app (from `Arcitu/autonodwell-app`): React web app, FastAPI API, migrations and deploy pipeline. See its own README. It is not part of the website; `_redirects` keeps it from being served.
-  - Last synced from `Arcitu/autonodwell-app` at commit `d475262` (2026-11-29). Edits made here stay in this repo; they do not change `Arcitu/autonodwell-app`.
+  - Last synced from `Arcitu/autonodwell-app` at commit `1d3cd00` (2026-12-01). Edits made here stay in this repo; they do not change `Arcitu/autonodwell-app`.
 
 ## Deploy on Cloudflare (Workers)
 

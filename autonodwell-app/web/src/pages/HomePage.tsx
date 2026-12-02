@@ -10,8 +10,8 @@ const STEPS = [
   ['01', 'Start', 'Share your land and your budget. Either answer can be “I don’t know yet.”'],
   ['02', 'Plan & style', 'Choose a starter home. A monthly budget, if you set one, shapes the estimate.'],
   ['03', 'Make it yours', 'Choose finishes and upgrades and see the cost change as you go.'],
-  ['04', 'Your site', 'Enter a ZIP to see the path home: site, financing, permits, construction.'],
-  ['05', 'Understand', 'See the full estimate and review it with an Autonodwell consultant.'],
+  ['04', 'Your site', 'Enter your land’s ZIP to see your permit roadmap: site, permits, financing options and construction.'],
+  ['05', 'Understand', 'See the full estimate and review it with a licensed architect in a free 30-minute call.'],
 ]
 
 export default function HomePage() {
@@ -21,8 +21,8 @@ export default function HomePage() {
     <div className="wrap page">
       <section className="hero">
         <span className="mono status">Free · No commitment</span>
-        <h1 className="display">Design your home <em>within your budget.</em></h1>
-        <p className="lede">Start with one of three starter homes, make it yours, then see what it could take to build it where you want to live.</p>
+        <h1 className="display">Home design from what you can <em>afford.</em></h1>
+        <p className="lede">Design a home around your budget. Get a licensed architect, a cost estimate and a permit roadmap for your land, before you commit.</p>
         <div className="actions">
           <Link to="/design/new" className="btn fill">Start designing</Link>
         </div>

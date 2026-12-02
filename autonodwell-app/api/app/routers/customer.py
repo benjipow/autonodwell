@@ -179,7 +179,7 @@ def submit_design(
 ):
     """Step 4 → 'Review with a consultant'. Creates (or updates) the sales lead and syncs it to the CRM."""
     if user.is_anonymous:
-        raise HTTPException(401, "Sign in to send your design to a consultant")
+        raise HTTPException(401, "Sign in to send your design to an architect")
     if not body.contact_consent:
         raise HTTPException(422, "Consent to be contacted is required")
     d = _own_design(db, user, design_id)

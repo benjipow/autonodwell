@@ -4,7 +4,7 @@
  *  02 Plan & style — model picker; monthly slider only when budget_mode is monthly
  *  03 Make it yours — finishes and upgrades, live indicative cost change
  *  04 Your site     — ZIP → path home (who's involved, cost, time, next action)
- *  05 Understand    — full estimate, then "Review with a consultant" (creates the sales lead)
+ *  05 Understand    — full estimate, then "Review with an architect" (creates the sales lead)
  * All numbers come from the API's estimator; this file only displays them.
  */
 import { Marker } from '../../components/Marker'
@@ -466,7 +466,7 @@ function LandBudgetBox({ data }: { data: S['LandBudgetOut'] }) {
         </div>
       ))}
       {allOver && (
-        <p>Your budget doesn’t cover land plus a home in {data.market.name} yet. A consultant can look at other areas, a smaller home, or financing options.</p>
+        <p>Your budget doesn’t cover land plus a home in {data.market.name} yet. An architect can look at other areas, a smaller home, or financing options to explore.</p>
       )}
       {data.limited_by === 'cash' && (
         <p>Limited by the cash you have available for the down payment and closing costs.</p>
@@ -819,7 +819,7 @@ function StepDiscover({ design, onZip }: { design: Design; onZip: (zip: string) 
         </div>
         {design.zip_code && (
           <p className="dim">
-            Costs shown for <b className="bone">{m.area_label ?? m.name}</b>, based on regional averages. A consultant confirms local costs before anything is final.
+            Costs shown for <b className="bone">{m.area_label ?? m.name}</b>, based on regional averages. An architect confirms local costs before anything is final.
           </p>
         )}
       </form>
@@ -842,7 +842,7 @@ function StepDiscover({ design, onZip }: { design: Design; onZip: (zip: string) 
 }
 
 // ------------------------------------------------------------------ step 5
-const CONSENT = 'I agree that Autonodwell and its consultants may contact me about this home design by the method I chose. This is not a reservation, deposit or purchase commitment.'
+const CONSENT = 'I agree that Autonodwell and its architects and team may contact me about this home design by the method I chose. This is not a reservation, deposit or purchase commitment.'
 
 function StepUnderstand({ design, onSubmitted }: { design: Design; onSubmitted: (d: Design) => void }) {
   const { user } = useAuth()
@@ -877,7 +877,7 @@ function StepUnderstand({ design, onSubmitted }: { design: Design; onSubmitted: 
         <span className="mono accent">Step 05 · Understand</span>
         <h1>Your estimate</h1>
         <p className="mono">{homeLabel(design.home_model.name, styleByKey(design.style).name, design.stories)}</p>
-        <p className="lede">Modeled purchase cost, monthly payment, financing assumptions and cash needed. Then walk through them with an Autonodwell consultant.</p>
+        <p className="lede">Modeled purchase cost, monthly payment, financing assumptions and cash needed. Then walk through them with a licensed architect.</p>
       </header>
       <div className="est-table">
         {e.lines.map((l) => (
@@ -910,16 +910,16 @@ function StepUnderstand({ design, onSubmitted }: { design: Design; onSubmitted: 
 
       {design.status === 'submitted' ? (
         <div className="callout ok">
-          <span className="mono accent">Sent to a consultant</span>
-          <h3>Thanks. An Autonodwell consultant will reach out to walk through these numbers.</h3>
-          <p className="dim">Status: {design.lead_status?.replace('_', ' ') ?? 'new'}. You can keep editing; if you change things, send it again so your consultant sees the latest version.</p>
+          <span className="mono accent">Sent to an architect</span>
+          <h3>Thanks. An Autonodwell architect will reach out to walk through these numbers.</h3>
+          <p className="dim">Status: {design.lead_status?.replace('_', ' ') ?? 'new'}. You can keep editing; if you change things, send it again so your architect sees the latest version.</p>
           <button className="btn ghost sm" onClick={start}>Send updated design</button>
         </div>
       ) : !showForm && (
         <div className="callout">
-          <h3>Review with a consultant</h3>
-          <p className="dim">Free, no commitment. We’ll explain the numbers and the next steps for your location.</p>
-          <button className="btn fill" onClick={start}>Review with a consultant</button>
+          <h3>Review with an architect</h3>
+          <p className="dim">Free 30-minute call, no commitment. A licensed architect explains the numbers and your permit roadmap.</p>
+          <button className="btn fill" onClick={start}>Review with an architect</button>
         </div>
       )}
 
@@ -937,7 +937,7 @@ function StepUnderstand({ design, onSubmitted }: { design: Design; onSubmitted: 
           <label className="full">Anything we should know? (land, timing, questions)<textarea value={form.message} onChange={set('message')} /></label>
           <label className="check full"><input type="checkbox" required checked={form.consent} onChange={set('consent')} /><span>{CONSENT}</span></label>
           {err && <p className="error full" role="alert">{err}</p>}
-          <div className="full"><button className="btn fill" disabled={busy}>{busy ? 'Sending…' : 'Send to a consultant'}</button></div>
+          <div className="full"><button className="btn fill" disabled={busy}>{busy ? 'Sending…' : 'Send to an architect'}</button></div>
         </form>
       )}
 
@@ -947,7 +947,7 @@ function StepUnderstand({ design, onSubmitted }: { design: Design; onSubmitted: 
         <p>When you’re ready, we can share contact information for licensed lenders and other financing providers. Autonodwell is not a lender or mortgage broker and doesn’t make credit decisions.</p>
         <ul><li>This affordability estimate is an illustration. It is not mortgage preapproval or a loan offer.</li><li>Rates, terms and payments shown are examples only. Your actual rate, APR, fees and eligibility come from your lender.</li><li>Lenders make their own credit decisions.</li></ul>
       </div>
-      <SignInDialog open={signIn} reason="Create a free account so your consultant can see this design and you can come back to it." onClose={(ok) => { setSignIn(false); if (ok) setShowForm(true) }} />
+      <SignInDialog open={signIn} reason="Create a free account so your architect can see this design and you can come back to it." onClose={(ok) => { setSignIn(false); if (ok) setShowForm(true) }} />
     </>
   )
 }

@@ -77,7 +77,7 @@ MARKETS = [
 PATH_STAGES = [
     dict(slug="design", name="Design", who="Autonodwell architect · engineer", weeks_low=4, weeks_high=8, cost_key="soft_contingency",
          description="Your selections become a permit-ready plan set, engineered for your site.",
-         next_action="Review your design with an Autonodwell consultant."),
+         next_action="Review your design with a licensed architect in a free 30-minute call."),
     dict(slug="site", name="Site", who="Land · zoning · utilities", weeks_low=4, weeks_high=12, cost_key="land",
          description="Confirm a buildable lot: zoning, setbacks, access, water, power and sewer.",
          next_action="Tell us whether you own land or need help finding it."),

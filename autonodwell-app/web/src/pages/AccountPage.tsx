@@ -56,7 +56,7 @@ export default function AccountPage() {
               <input className="title-input" defaultValue={d.name} aria-label="Design name" onBlur={(e) => e.target.value !== d.name && rename(d.id, e.target.value)} />
               <p className="mono">{homeLabel(d.home_model.name, look.name, d.stories)}</p>
               <p className="mono">{d.zip_code ?? 'No ZIP yet'} · Step {d.current_step} of 5</p>
-              <p className="dim small">{d.status === 'submitted' ? 'Sent to a consultant' : 'Draft'} · updated {new Date(d.updated_at).toLocaleDateString()}</p>
+              <p className="dim small">{d.status === 'submitted' ? 'Sent to an architect' : 'Draft'} · updated {new Date(d.updated_at).toLocaleDateString()}</p>
             </div>
             <div className="row-actions">
               <Link className="btn sm fill" to={`/design/${d.id}/step/${d.current_step}`}>Open</Link>
