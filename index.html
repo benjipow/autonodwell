@@ -1022,6 +1022,16 @@ html[data-page="try-it-free"] nav.primary,html[data-page="try-it-free"] .burger{
 header.site .cta.head,body.on-home header.site:not(.solid):not(.menu-open) .cta.head{background:#E9F056;border-color:#E9F056;color:#121212}
 header.site .cta.head:hover{background:#351E28;border-color:#351E28;color:#E9F056}
 
+
+/* About: platform map, center circle zooms and shows the logo cut-out on hover */
+.ab-map .pm-svg{display:block;width:100%;height:auto}
+.pm-core{cursor:pointer;outline:none;transform-box:view-box;transform-origin:450px 440px;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.pm-core:hover,.pm-core:focus-visible{transform:scale(1.14)}
+.pm-core-txt{transition:opacity .35s ease}
+.pm-core-logo{opacity:0;transition:opacity .5s ease .08s}
+.pm-core:hover .pm-core-txt,.pm-core:focus-visible .pm-core-txt{opacity:0}
+.pm-core:hover .pm-core-logo,.pm-core:focus-visible .pm-core-logo{opacity:1}
+@media (prefers-reduced-motion:reduce){.pm-core,.pm-core-txt,.pm-core-logo{transition:none}}
 </style>
 <script type="application/ld+json" id="ld-site">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.autonodwell.com/#organization", "name": "Autonodwell", "url": "https://www.autonodwell.com/", "logo": {"@type": "ImageObject", "url": "https://www.autonodwell.com/logo.png", "width": 512, "height": 477}, "image": "https://www.autonodwell.com/img/og-image.jpg?v=3", "description": "Autonodwell connects landowners with a licensed architect, a home cost estimate and a permit roadmap for their land, before they commit.", "founder": {"@type": "Person", "@id": "https://www.autonodwell.com/#sarah-sapone", "name": "Sarah Sapone", "jobTitle": "Founder and CEO", "honorificSuffix": "AIA, NCARB", "description": "Licensed California architect", "image": "https://www.autonodwell.com/img/sarah.jpg"}, "areaServed": {"@type": "Country", "name": "United States"}, "knowsAbout": ["custom home design", "home affordability", "homebuilding costs", "factory-built homes", "construction financing"]}, {"@type": "WebSite", "@id": "https://www.autonodwell.com/#website", "name": "Autonodwell", "url": "https://www.autonodwell.com/", "publisher": {"@id": "https://www.autonodwell.com/#organization"}, "inLanguage": "en-US"}]}</script>
 <script type="application/ld+json" id="ld-page">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://www.autonodwell.com/#webpage", "url": "https://www.autonodwell.com/", "name": "Custom Homebuilding Made More Attainable | Autonodwell", "description": "Choose a thoughtfully designed home for your land. Get a cost estimate, permit roadmap and licensed architect. Built for landowners planning a home, ADU or rental.", "isPartOf": {"@id": "https://www.autonodwell.com/#website"}, "about": {"@id": "https://www.autonodwell.com/#organization"}, "inLanguage": "en-US"}</script>
@@ -1633,7 +1643,80 @@ header.site .cta.head:hover{background:#351E28;border-color:#351E28;color:#E9F05
         <span class="mono">06 · Who we work with</span>
         <h2>One platform, built with partners.</h2>
       </div>
-      <figure class="ab-map" style="margin:0 auto 56px;max-width:900px"><img src="/img/platform-map.svg" width="900" height="820" loading="lazy" alt="Autonodwell platform map: one home model in the middle, connected to landowners, licensed architects, and local trades and suppliers, with building departments, lenders and shared cost and permit data around the outside" style="display:block;width:100%;height:auto;border-radius:24px"></figure>
+      <figure class="ab-map" style="margin:0 auto 56px;max-width:900px;border-radius:24px;overflow:hidden"><svg class="pm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 820" role="img" aria-labelledby="pm-t pm-d">
+  <title id="pm-t">Autonodwell platform map: one home model in the middle</title>
+  <desc id="pm-d">The Autonodwell platform and its one home model sit at the center, connected to landowners, licensed architects, and local trades and suppliers. Building departments, lenders, and shared cost and permit data link them around the outside.</desc>
+  <style>
+    .pm-disp{font-family:Archivo,'Helvetica Neue',Arial,sans-serif;font-weight:700;letter-spacing:-0.02em}
+    .pm-serif{font-family:Newsreader,Georgia,serif;font-style:italic;font-weight:350}
+    .pm-mono{font-family:'IBM Plex Mono',Menlo,monospace;font-weight:500;letter-spacing:0.08em;text-transform:uppercase}
+  </style>
+  <rect width="900" height="820" fill="#D7EFFF"/>
+  <!-- blueprint grid -->
+  <g stroke="#351E28" stroke-opacity=".06" stroke-width="1">
+    <path d="M0 60H900M0 120H900M0 180H900M0 240H900M0 300H900M0 360H900M0 420H900M0 480H900M0 540H900M0 600H900M0 660H900M0 720H900M0 780H900"/>
+    <path d="M60 0V820M120 0V820M180 0V820M240 0V820M300 0V820M360 0V820M420 0V820M480 0V820M540 0V820M600 0V820M660 0V820M720 0V820M780 0V820M840 0V820"/>
+  </g>
+  <!-- title block -->
+  <text x="40" y="54" class="pm-mono" font-size="12" fill="#6B5662">Autonodwell · Platform map</text>
+  <text x="40" y="92" class="pm-disp" font-size="30" fill="#351E28">One model. Everyone on the same page.</text>
+  <!-- outer ring -->
+  <circle cx="450" cy="440" r="250" fill="none" stroke="#351E28" stroke-opacity=".45" stroke-width="1.2" stroke-dasharray="3 6"/>
+  <!-- spokes -->
+  <g stroke="#351E28" stroke-width="1.5">
+    <line x1="450" y1="315" x2="450" y2="275"/>
+    <line x1="341.7" y1="502.5" x2="307" y2="522.5"/>
+    <line x1="558.3" y1="502.5" x2="593" y2="522.5"/>
+  </g>
+  <!-- ring labels -->
+  <g class="pm-mono" font-size="12" fill="#351E28" text-anchor="middle">
+    <rect x="128" y="300" width="196" height="26" fill="#D7EFFF"/>
+    <text x="226" y="318">Building departments</text>
+    <rect x="606" y="300" width="96" height="26" fill="#D7EFFF"/>
+    <text x="654" y="318">Lenders</text>
+    <rect x="310" y="677" width="280" height="26" fill="#D7EFFF"/>
+    <text x="450" y="695">Shared cost &amp; permit data</text>
+  </g>
+  <!-- center (zooms on hover, logo cut-out fades in) -->
+  <g class="pm-core" tabindex="0" aria-label="One home model">
+    <circle cx="450" cy="440" r="125" fill="#EAF7FF" stroke="#FF5C34" stroke-width="2.5"/>
+    <g class="pm-core-txt">
+  
+  <text x="450" y="392" class="pm-mono" font-size="12" fill="#FF5C34" text-anchor="middle">Autonodwell</text>
+  <text x="450" y="432" class="pm-disp" font-size="30" fill="#351E28" text-anchor="middle">One home</text>
+  <text x="450" y="466" class="pm-disp" font-size="30" fill="#351E28" text-anchor="middle">model</text>
+  <text x="450" y="498" class="pm-mono" font-size="10.5" fill="#6B5662" text-anchor="middle">Estimate · Permit set</text>
+  <text x="450" y="515" class="pm-mono" font-size="10.5" fill="#6B5662" text-anchor="middle">Kit · Bid packages</text>
+    </g>
+    <g class="pm-core-logo" aria-hidden="true">
+      <circle cx="450" cy="440" r="125" fill="#FF5C34"/>
+      <svg x="380" y="375" width="140" height="130" viewBox="234 249 1663 1549"><path fill="#EAF7FF" fill-rule="evenodd" d="M1464.5 1782.0C1458.5 1781.6 1452.4 1781.0 1451.0 1780.7C1432.1 1776.3 1423.5 1773.5 1412.5 1767.9C1365.8 1744.1 1325.4 1690.3 1306.9 1627.1C1304.7 1619.7 1302.6 1613.0 1302.1 1612.2C1301.5 1611.1 1300.3 1611.9 1297.0 1615.6C1282.6 1631.8 1254.1 1657.6 1233.2 1673.5C1194.4 1702.8 1148.2 1727.4 1098.0 1745.4C1066.1 1756.8 1011.5 1769.9 974.5 1775.0C931.9 1780.8 961.0 1780.4 594.0 1780.7C277.1 1781.0 257.4 1780.9 256.3 1779.3C254.6 1777.1 254.4 1378.3 256.0 1357.0C262.8 1266.1 297.9 1184.9 360.7 1114.8C413.8 1055.6 479.8 1014.8 551.5 997.1C563.8 994.1 589.2 989.6 601.2 988.4C604.9 988.0 608.4 987.2 608.9 986.6C609.6 985.8 610.0 920.2 610.1 809.1C610.3 638.3 610.3 632.7 608.5 631.4C607.1 630.3 602.5 630.0 590.4 630.0C524.0 630.0 456.1 608.2 399.8 568.7C381.5 555.9 370.1 546.2 352.5 528.5C315.7 491.7 290.7 454.0 271.8 407.0C257.3 370.8 250.0 331.6 250.0 289.9C250.0 272.5 250.2 270.0 251.8 268.0L253.6 265.8L578.9 265.9C917.6 266.1 908.0 266.0 931.0 269.9C939.4 271.3 956.4 275.7 967.0 279.2C987.4 285.9 1005.1 295.3 1080.5 339.0C1109.4 355.8 1183.8 398.7 1197.5 406.5C1203.5 410.0 1215.0 416.6 1223.0 421.2C1276.7 452.4 1304.0 468.2 1313.9 473.8C1320.2 477.3 1326.9 481.2 1328.9 482.4C1335.5 486.6 1346.0 492.0 1347.5 492.0C1348.8 492.0 1349.0 484.6 1349.0 435.7C1349.0 369.6 1349.4 361.5 1352.4 359.4C1354.2 358.3 1373.7 357.9 1471.0 357.4C1574.8 356.8 1587.7 356.9 1589.5 358.3C1591.5 359.8 1591.5 361.3 1592.0 494.7C1592.5 619.9 1592.6 629.8 1594.2 632.2C1595.2 633.6 1600.8 637.7 1606.7 641.3C1612.6 644.8 1631.0 656.0 1647.5 666.0C1664.0 676.1 1683.6 688.0 1691.0 692.5C1698.4 697.0 1709.9 704.1 1716.5 708.2C1723.1 712.3 1738.0 721.5 1749.5 728.7C1769.5 741.1 1801.2 761.0 1837.0 783.8C1880.4 811.4 1883.5 813.7 1881.4 817.1C1880.2 819.1 1873.9 817.4 1856.9 810.8C1847.9 807.2 1834.9 802.1 1828.0 799.5C1821.1 796.9 1810.5 792.8 1804.5 790.5C1704.6 752.2 1660.8 735.4 1643.5 728.8C1632.0 724.5 1617.5 719.0 1611.5 716.6C1597.4 711.1 1595.5 710.6 1594.0 712.5C1592.6 714.2 1593.0 864.9 1595.0 1095.0C1597.1 1333.5 1599.6 1429.3 1605.1 1470.0C1611.1 1515.0 1616.1 1538.2 1627.4 1572.4C1644.4 1623.8 1670.1 1668.1 1708.0 1711.5C1719.1 1724.2 1743.0 1748.5 1754.2 1758.5C1762.0 1765.5 1763.4 1769.3 1760.5 1775.4C1756.8 1783.1 1768.8 1782.5 1614.0 1782.6C1537.8 1782.7 1470.5 1782.4 1464.5 1782.0ZM979.0 1193.0C979.3 1098.1 979.3 1019.9 979.1 1019.2C978.9 1018.3 950.6 1018.0 842.3 1018.0L705.9 1018.0L706.2 1182.8C706.5 1365.5 705.9 1350.3 713.1 1358.5C720.1 1366.5 708.9 1365.9 851.5 1365.7L978.5 1365.5L979.0 1193.0ZM1155.0 1363.7C1177.5 1359.1 1189.9 1355.1 1206.5 1347.0C1260.9 1320.5 1298.3 1270.8 1309.3 1210.5C1311.5 1198.7 1311.5 1196.8 1311.5 1108.0L1311.5 1017.5L1170.6 1017.2C1058.5 1017.0 1029.5 1017.2 1028.8 1018.2C1027.9 1019.7 1027.7 1362.1 1028.6 1364.5C1029.2 1366.0 1034.1 1366.1 1087.9 1365.8C1138.4 1365.4 1147.7 1365.1 1155.0 1363.7ZM979.0 971.0C979.5 970.1 979.8 896.9 979.7 798.0L979.5 626.5L856.5 626.2C767.6 626.0 731.8 626.2 727.5 627.1C716.5 629.1 708.5 635.9 705.8 645.4C705.0 648.4 704.7 690.9 704.9 809.4C705.1 897.3 705.4 969.9 705.7 970.6C705.9 971.3 707.4 972.0 708.8 972.2C710.3 972.4 771.5 972.5 844.8 972.4C959.7 972.4 978.3 972.2 979.0 971.0ZM1301.6 972.1L1311.7 972.0L1312.3 888.8C1312.7 834.6 1312.6 801.3 1311.9 793.5C1305.9 723.2 1261.2 663.8 1194.6 637.9C1182.7 633.2 1164.1 628.6 1151.5 627.1C1141.2 625.8 1111.6 625.4 1062.8 625.8L1029.0 626.0L1029.0 798.9L1029.0 971.9L1031.8 972.2C1034.0 972.4 1264.4 972.3 1301.6 972.1Z"/></svg>
+    </g>
+  </g>
+  <!-- nodes -->
+  <g fill="#EAF7FF" stroke="#351E28" stroke-width="1.5">
+    <circle cx="450" cy="190" r="85"/>
+    <circle cx="233.5" cy="565" r="85"/>
+    <circle cx="666.5" cy="565" r="85"/>
+  </g>
+  <g class="pm-disp" fill="#351E28" text-anchor="middle" font-size="21">
+    <text x="450" y="198">Landowners</text>
+    <text x="233.5" y="553">Licensed</text>
+    <text x="233.5" y="578">architects</text>
+    <text x="666.5" y="550">Local trades</text>
+    <text x="666.5" y="575">&amp; suppliers</text>
+  </g>
+  <g class="pm-mono" font-size="10" fill="#6B5662" text-anchor="middle">
+    <text x="450" y="222">Budget · Land · Goal</text>
+    <text x="233.5" y="602">Design · Stamp</text>
+    <text x="233.5" y="617">Submit</text>
+    <text x="666.5" y="601">Cut · Ship · Build</text>
+  </g>
+  <!-- footer -->
+  <line x1="40" y1="752" x2="860" y2="752" stroke="#351E28" stroke-opacity=".16"/>
+  <text x="40" y="786" class="pm-serif" font-size="20" fill="#351E28">We organize the industry around one shared plan.</text>
+</svg>
+</figure>
       <div class="ab-cards">
         <div><span class="mono">Landowners</span><h3>Design from what you can afford</h3><p>See a home that fits your budget and your lot, with an architect in your corner.</p><a href="#start" data-quiz>Design Your Dream Home →</a></div>
         <div><span class="mono">Builders &amp; trades · coming soon</span><h3>Bid on clearly defined work</h3><p>Every home comes with drawings and quantities, so you price the same scope as everyone else.</p><a href="/partner" data-route="partner" data-anchor="inquiry">Get on the list →</a></div>
