@@ -1032,6 +1032,24 @@ header.site .cta.head:hover{background:#351E28;border-color:#351E28;color:#E9F05
 .pm-core:hover .pm-core-txt,.pm-core:focus-visible .pm-core-txt{opacity:0}
 .pm-core:hover .pm-core-logo,.pm-core:focus-visible .pm-core-logo{opacity:1}
 @media (prefers-reduced-motion:reduce){.pm-core,.pm-core-txt,.pm-core-logo{transition:none}}
+
+/* About: one-platform scroll story */
+.ps-svg{width:min(100%, calc((100svh - 150px) * 1000 / 860));height:auto;display:block;overflow:visible}
+.ps-caps{position:relative;height:96px;width:min(92%, 980px);flex:none}
+.ps-cap{position:absolute;inset:0;margin:0;display:flex;align-items:center;justify-content:center;text-align:center;font-family:Archivo,'Helvetica Neue',Arial,sans-serif;font-weight:700;font-stretch:112%;letter-spacing:-.025em;font-size:clamp(26px,3.2vw,44px);line-height:1.05;color:#351E28}
+.ps-cap em{font-family:Newsreader,Georgia,serif;font-weight:400;color:#B23A1C}
+.ps-lab{font-family:Archivo,'Helvetica Neue',Arial,sans-serif;font-weight:700;font-size:21px;fill:#351E28}
+.ps-coretxt{font-family:Archivo,'Helvetica Neue',Arial,sans-serif;font-weight:700;font-size:23px;fill:#EAF7FF}
+.ps-pilltxt,.ps-sc{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:13px;letter-spacing:.08em;text-transform:uppercase;fill:#351E28}
+.ps-sc{font-size:11px}
+.ps-track.is-static{height:auto !important}.ps-track.is-static .ps-stage{position:relative !important;height:auto !important;padding:24px 0}.ps-track.is-static .ps-svg{width:min(100%,960px)}
+.ps-st1{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:11px;letter-spacing:.12em;fill:#FF5C34}
+.ps-st2{font-family:Archivo,'Helvetica Neue',Arial,sans-serif;font-weight:800;font-size:17px;letter-spacing:.04em;fill:#FF5C34}
+.ps-emb{stroke:#FFFFFF;stroke-width:5;stroke-linecap:round;stroke-dasharray:.1 11;opacity:.9;transform:translate(1.5px,1.5px)}
+.ps-dot{stroke:#351E28;stroke-width:4;stroke-linecap:round;stroke-dasharray:.1 11}
+.ps-core-in{cursor:pointer;outline:none;transform-box:view-box;transform-origin:500px 430px;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.ps-core-in:hover,.ps-core-in:focus-visible{transform:scale(1.1)}
+@media (max-width:760px){.ps-track{margin:0 0 40px !important;height:calc(100svh * 6) !important}.ps-caps{height:84px}.ps-svg{width:min(100%, calc((100svh - 130px) * 1000 / 860))}.ps-lab{font-size:27px}.ps-pilltxt{font-size:16px}}
 </style>
 <script type="application/ld+json" id="ld-site">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.autonodwell.com/#organization", "name": "Autonodwell", "url": "https://www.autonodwell.com/", "logo": {"@type": "ImageObject", "url": "https://www.autonodwell.com/logo.png", "width": 512, "height": 477}, "image": "https://www.autonodwell.com/img/og-image.jpg?v=3", "description": "Autonodwell connects landowners with a licensed architect, a home cost estimate and a permit roadmap for their land, before they commit.", "founder": {"@type": "Person", "@id": "https://www.autonodwell.com/#sarah-sapone", "name": "Sarah Sapone", "jobTitle": "Founder and CEO", "honorificSuffix": "AIA, NCARB", "description": "Licensed California architect", "image": "https://www.autonodwell.com/img/sarah.jpg"}, "areaServed": {"@type": "Country", "name": "United States"}, "knowsAbout": ["custom home design", "home affordability", "homebuilding costs", "factory-built homes", "construction financing"]}, {"@type": "WebSite", "@id": "https://www.autonodwell.com/#website", "name": "Autonodwell", "url": "https://www.autonodwell.com/", "publisher": {"@id": "https://www.autonodwell.com/#organization"}, "inLanguage": "en-US"}]}</script>
 <script type="application/ld+json" id="ld-page">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://www.autonodwell.com/#webpage", "url": "https://www.autonodwell.com/", "name": "Custom Homebuilding Made More Attainable | Autonodwell", "description": "Choose a thoughtfully designed home for your land. Get a cost estimate, permit roadmap and licensed architect. Built for landowners planning a home, ADU or rental.", "isPartOf": {"@id": "https://www.autonodwell.com/#website"}, "about": {"@id": "https://www.autonodwell.com/#organization"}, "inLanguage": "en-US"}</script>
@@ -1643,80 +1661,26 @@ header.site .cta.head:hover{background:#351E28;border-color:#351E28;color:#E9F05
         <span class="mono">06 · Who we work with</span>
         <h2>One platform, built with partners.</h2>
       </div>
-      <figure class="ab-map" style="margin:0 auto 56px;max-width:900px;border-radius:24px;overflow:hidden"><svg class="pm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 820" role="img" aria-labelledby="pm-t pm-d">
-  <title id="pm-t">Autonodwell platform map: one home model in the middle</title>
-  <desc id="pm-d">The Autonodwell platform and its one home model sit at the center, connected to landowners, licensed architects, and local trades and suppliers. Building departments, lenders, and shared cost and permit data link them around the outside.</desc>
-  <style>
-    .pm-disp{font-family:Archivo,'Helvetica Neue',Arial,sans-serif;font-weight:700;letter-spacing:-0.02em}
-    .pm-serif{font-family:Newsreader,Georgia,serif;font-style:italic;font-weight:350}
-    .pm-mono{font-family:'IBM Plex Mono',Menlo,monospace;font-weight:500;letter-spacing:0.08em;text-transform:uppercase}
-  </style>
-  <rect width="900" height="820" fill="#D7EFFF"/>
-  <!-- blueprint grid -->
-  <g stroke="#351E28" stroke-opacity=".06" stroke-width="1">
-    <path d="M0 60H900M0 120H900M0 180H900M0 240H900M0 300H900M0 360H900M0 420H900M0 480H900M0 540H900M0 600H900M0 660H900M0 720H900M0 780H900"/>
-    <path d="M60 0V820M120 0V820M180 0V820M240 0V820M300 0V820M360 0V820M420 0V820M480 0V820M540 0V820M600 0V820M660 0V820M720 0V820M780 0V820M840 0V820"/>
-  </g>
-  <!-- title block -->
-  <text x="40" y="54" class="pm-mono" font-size="12" fill="#6B5662">Autonodwell · Platform map</text>
-  <text x="40" y="92" class="pm-disp" font-size="30" fill="#351E28">One model. Everyone on the same page.</text>
-  <!-- outer ring -->
-  <circle cx="450" cy="440" r="250" fill="none" stroke="#351E28" stroke-opacity=".45" stroke-width="1.2" stroke-dasharray="3 6"/>
-  <!-- spokes -->
-  <g stroke="#351E28" stroke-width="1.5">
-    <line x1="450" y1="315" x2="450" y2="275"/>
-    <line x1="341.7" y1="502.5" x2="307" y2="522.5"/>
-    <line x1="558.3" y1="502.5" x2="593" y2="522.5"/>
-  </g>
-  <!-- ring labels -->
-  <g class="pm-mono" font-size="12" fill="#351E28" text-anchor="middle">
-    <rect x="128" y="300" width="196" height="26" fill="#D7EFFF"/>
-    <text x="226" y="318">Building departments</text>
-    <rect x="606" y="300" width="96" height="26" fill="#D7EFFF"/>
-    <text x="654" y="318">Lenders</text>
-    <rect x="310" y="677" width="280" height="26" fill="#D7EFFF"/>
-    <text x="450" y="695">Shared cost &amp; permit data</text>
-  </g>
-  <!-- center (zooms on hover, logo cut-out fades in) -->
-  <g class="pm-core" tabindex="0" aria-label="One home model">
-    <circle cx="450" cy="440" r="125" fill="#EAF7FF" stroke="#FF5C34" stroke-width="2.5"/>
-    <g class="pm-core-txt">
-  
-  <text x="450" y="392" class="pm-mono" font-size="12" fill="#FF5C34" text-anchor="middle">Autonodwell</text>
-  <text x="450" y="432" class="pm-disp" font-size="30" fill="#351E28" text-anchor="middle">One home</text>
-  <text x="450" y="466" class="pm-disp" font-size="30" fill="#351E28" text-anchor="middle">model</text>
-  <text x="450" y="498" class="pm-mono" font-size="10.5" fill="#6B5662" text-anchor="middle">Estimate · Permit set</text>
-  <text x="450" y="515" class="pm-mono" font-size="10.5" fill="#6B5662" text-anchor="middle">Kit · Bid packages</text>
-    </g>
-    <g class="pm-core-logo" aria-hidden="true">
-      <circle cx="450" cy="440" r="125" fill="#FF5C34"/>
-      <svg x="380" y="375" width="140" height="130" viewBox="234 249 1663 1549"><path fill="#EAF7FF" fill-rule="evenodd" d="M1464.5 1782.0C1458.5 1781.6 1452.4 1781.0 1451.0 1780.7C1432.1 1776.3 1423.5 1773.5 1412.5 1767.9C1365.8 1744.1 1325.4 1690.3 1306.9 1627.1C1304.7 1619.7 1302.6 1613.0 1302.1 1612.2C1301.5 1611.1 1300.3 1611.9 1297.0 1615.6C1282.6 1631.8 1254.1 1657.6 1233.2 1673.5C1194.4 1702.8 1148.2 1727.4 1098.0 1745.4C1066.1 1756.8 1011.5 1769.9 974.5 1775.0C931.9 1780.8 961.0 1780.4 594.0 1780.7C277.1 1781.0 257.4 1780.9 256.3 1779.3C254.6 1777.1 254.4 1378.3 256.0 1357.0C262.8 1266.1 297.9 1184.9 360.7 1114.8C413.8 1055.6 479.8 1014.8 551.5 997.1C563.8 994.1 589.2 989.6 601.2 988.4C604.9 988.0 608.4 987.2 608.9 986.6C609.6 985.8 610.0 920.2 610.1 809.1C610.3 638.3 610.3 632.7 608.5 631.4C607.1 630.3 602.5 630.0 590.4 630.0C524.0 630.0 456.1 608.2 399.8 568.7C381.5 555.9 370.1 546.2 352.5 528.5C315.7 491.7 290.7 454.0 271.8 407.0C257.3 370.8 250.0 331.6 250.0 289.9C250.0 272.5 250.2 270.0 251.8 268.0L253.6 265.8L578.9 265.9C917.6 266.1 908.0 266.0 931.0 269.9C939.4 271.3 956.4 275.7 967.0 279.2C987.4 285.9 1005.1 295.3 1080.5 339.0C1109.4 355.8 1183.8 398.7 1197.5 406.5C1203.5 410.0 1215.0 416.6 1223.0 421.2C1276.7 452.4 1304.0 468.2 1313.9 473.8C1320.2 477.3 1326.9 481.2 1328.9 482.4C1335.5 486.6 1346.0 492.0 1347.5 492.0C1348.8 492.0 1349.0 484.6 1349.0 435.7C1349.0 369.6 1349.4 361.5 1352.4 359.4C1354.2 358.3 1373.7 357.9 1471.0 357.4C1574.8 356.8 1587.7 356.9 1589.5 358.3C1591.5 359.8 1591.5 361.3 1592.0 494.7C1592.5 619.9 1592.6 629.8 1594.2 632.2C1595.2 633.6 1600.8 637.7 1606.7 641.3C1612.6 644.8 1631.0 656.0 1647.5 666.0C1664.0 676.1 1683.6 688.0 1691.0 692.5C1698.4 697.0 1709.9 704.1 1716.5 708.2C1723.1 712.3 1738.0 721.5 1749.5 728.7C1769.5 741.1 1801.2 761.0 1837.0 783.8C1880.4 811.4 1883.5 813.7 1881.4 817.1C1880.2 819.1 1873.9 817.4 1856.9 810.8C1847.9 807.2 1834.9 802.1 1828.0 799.5C1821.1 796.9 1810.5 792.8 1804.5 790.5C1704.6 752.2 1660.8 735.4 1643.5 728.8C1632.0 724.5 1617.5 719.0 1611.5 716.6C1597.4 711.1 1595.5 710.6 1594.0 712.5C1592.6 714.2 1593.0 864.9 1595.0 1095.0C1597.1 1333.5 1599.6 1429.3 1605.1 1470.0C1611.1 1515.0 1616.1 1538.2 1627.4 1572.4C1644.4 1623.8 1670.1 1668.1 1708.0 1711.5C1719.1 1724.2 1743.0 1748.5 1754.2 1758.5C1762.0 1765.5 1763.4 1769.3 1760.5 1775.4C1756.8 1783.1 1768.8 1782.5 1614.0 1782.6C1537.8 1782.7 1470.5 1782.4 1464.5 1782.0ZM979.0 1193.0C979.3 1098.1 979.3 1019.9 979.1 1019.2C978.9 1018.3 950.6 1018.0 842.3 1018.0L705.9 1018.0L706.2 1182.8C706.5 1365.5 705.9 1350.3 713.1 1358.5C720.1 1366.5 708.9 1365.9 851.5 1365.7L978.5 1365.5L979.0 1193.0ZM1155.0 1363.7C1177.5 1359.1 1189.9 1355.1 1206.5 1347.0C1260.9 1320.5 1298.3 1270.8 1309.3 1210.5C1311.5 1198.7 1311.5 1196.8 1311.5 1108.0L1311.5 1017.5L1170.6 1017.2C1058.5 1017.0 1029.5 1017.2 1028.8 1018.2C1027.9 1019.7 1027.7 1362.1 1028.6 1364.5C1029.2 1366.0 1034.1 1366.1 1087.9 1365.8C1138.4 1365.4 1147.7 1365.1 1155.0 1363.7ZM979.0 971.0C979.5 970.1 979.8 896.9 979.7 798.0L979.5 626.5L856.5 626.2C767.6 626.0 731.8 626.2 727.5 627.1C716.5 629.1 708.5 635.9 705.8 645.4C705.0 648.4 704.7 690.9 704.9 809.4C705.1 897.3 705.4 969.9 705.7 970.6C705.9 971.3 707.4 972.0 708.8 972.2C710.3 972.4 771.5 972.5 844.8 972.4C959.7 972.4 978.3 972.2 979.0 971.0ZM1301.6 972.1L1311.7 972.0L1312.3 888.8C1312.7 834.6 1312.6 801.3 1311.9 793.5C1305.9 723.2 1261.2 663.8 1194.6 637.9C1182.7 633.2 1164.1 628.6 1151.5 627.1C1141.2 625.8 1111.6 625.4 1062.8 625.8L1029.0 626.0L1029.0 798.9L1029.0 971.9L1031.8 972.2C1034.0 972.4 1264.4 972.3 1301.6 972.1Z"/></svg>
-    </g>
-  </g>
-  <!-- nodes -->
-  <g fill="#EAF7FF" stroke="#351E28" stroke-width="1.5">
-    <circle cx="450" cy="190" r="85"/>
-    <circle cx="233.5" cy="565" r="85"/>
-    <circle cx="666.5" cy="565" r="85"/>
-  </g>
-  <g class="pm-disp" fill="#351E28" text-anchor="middle" font-size="21">
-    <text x="450" y="198">Landowners</text>
-    <text x="233.5" y="553">Licensed</text>
-    <text x="233.5" y="578">architects</text>
-    <text x="666.5" y="550">Local trades</text>
-    <text x="666.5" y="575">&amp; suppliers</text>
-  </g>
-  <g class="pm-mono" font-size="10" fill="#6B5662" text-anchor="middle">
-    <text x="450" y="222">Budget · Land · Goal</text>
-    <text x="233.5" y="602">Design · Stamp</text>
-    <text x="233.5" y="617">Submit</text>
-    <text x="666.5" y="601">Cut · Ship · Build</text>
-  </g>
-  <!-- footer -->
-  <line x1="40" y1="752" x2="860" y2="752" stroke="#351E28" stroke-opacity=".16"/>
-  <text x="40" y="786" class="pm-serif" font-size="20" fill="#351E28">We organize the industry around one shared plan.</text>
-</svg>
-</figure>
+      <div class="ps-track" style="position: relative; height: calc(100svh * 7); margin: 0 0 56px">
+<div class="ps-stage" style="position: sticky; top: 0; height: 100svh; overflow: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center">
+<div class="ps-caps" aria-live="polite"><p class="ps-cap" style="opacity:0"><span>Landowners and home builders.</span></p><p class="ps-cap" style="opacity:0"><span>One platform.</span></p><p class="ps-cap" style="opacity:0"><span>Designs, reviews and stamps, in one place.</span></p><p class="ps-cap" style="opacity:0"><span>Licensed architects and finance, connected.</span></p><p class="ps-cap" style="opacity:0"><span>Engineers and construction crews, sharing cost and permit data.</span></p><p class="ps-cap" style="opacity:0"><span>Lenders and building departments. <em>All in one process.</em></span></p></div>
+<svg class="ps-svg" viewBox="0 0 1000 860" role="img" aria-labelledby="ps-title">
+<title id="ps-title">One platform connecting landowners, home builders, licensed architects, finance, engineers, construction crews, lenders and building departments, with shared cost and permit data</title>
+<defs><filter id="ps-shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#351E28" flood-opacity=".14"/></filter></defs>
+<g id="ps-cam">
+<g id="ps-bp" style="opacity:0"><image href="/img/home/iso-lines.jpg" x="160" y="160" width="680" height="538" opacity=".55" style="mix-blend-mode:multiply"/><g transform="translate(500 430)"><g class="ps-plan" stroke="#4670C8" fill="none" stroke-width="2"><rect x="-220" y="-150" width="440" height="300"/><path d="M-220 -10h170v160M-50 -150v80M60 -150v300M60 30h160M-50 -10v40"/><path d="M-20 -150a40 40 0 0 1 40 40" stroke-dasharray="4 4"/><path d="M60 70a36 36 0 0 0 -36 36" stroke-dasharray="4 4"/><path d="M-260 -150v300M-270 -150h20M-270 150h20M-220 190h440M-220 180v20M220 180v20" stroke-width="1"/></g></g></g>
+<circle id="ps-outer" cx="500" cy="430" r="395" fill="none" stroke="#351E28" stroke-opacity=".45" stroke-width="1.3" stroke-dasharray="2 7" stroke-linecap="round" style="opacity:0"/>
+<g class="ps-line" id="ps-l-lo"><line class="ps-emb" x1="500" y1="430" x2="500" y2="430"/><line class="ps-dot" x1="500" y1="430" x2="500" y2="430"/></g><g class="ps-line" id="ps-l-hb"><line class="ps-emb" x1="500" y1="430" x2="500" y2="430"/><line class="ps-dot" x1="500" y1="430" x2="500" y2="430"/></g><g class="ps-line" id="ps-l-ar"><line class="ps-emb" x1="500" y1="430" x2="500" y2="430"/><line class="ps-dot" x1="500" y1="430" x2="500" y2="430"/></g><g class="ps-line" id="ps-l-fi"><line class="ps-emb" x1="500" y1="430" x2="500" y2="430"/><line class="ps-dot" x1="500" y1="430" x2="500" y2="430"/></g><g class="ps-line" id="ps-l-en"><line class="ps-emb" x1="500" y1="430" x2="500" y2="430"/><line class="ps-dot" x1="500" y1="430" x2="500" y2="430"/></g><g class="ps-line" id="ps-l-co"><line class="ps-emb" x1="500" y1="430" x2="500" y2="430"/><line class="ps-dot" x1="500" y1="430" x2="500" y2="430"/></g>
+<g class="ps-scroll" style="opacity:0"><rect x="-24" y="-18" width="48" height="36" rx="3" fill="#EAF7FF" stroke="#351E28" stroke-width="1.4"/><rect x="-28" y="-22" width="8" height="44" rx="4" fill="#D7EFFF" stroke="#351E28" stroke-width="1.4"/><rect x="20" y="-22" width="8" height="44" rx="4" fill="#D7EFFF" stroke="#351E28" stroke-width="1.4"/><path d="M-14 -6h28M-14 0h22M-14 6h26" stroke="#351E28" stroke-width="1.2" opacity=".6"/><text class="ps-sc" y="34" text-anchor="middle">Cost</text></g><g class="ps-scroll" style="opacity:0"><rect x="-24" y="-18" width="48" height="36" rx="3" fill="#EAF7FF" stroke="#351E28" stroke-width="1.4"/><rect x="-28" y="-22" width="8" height="44" rx="4" fill="#D7EFFF" stroke="#351E28" stroke-width="1.4"/><rect x="20" y="-22" width="8" height="44" rx="4" fill="#D7EFFF" stroke="#351E28" stroke-width="1.4"/><path d="M-14 -6h28M-14 0h22M-14 6h26" stroke="#351E28" stroke-width="1.2" opacity=".6"/><text class="ps-sc" y="34" text-anchor="middle">Permit</text></g><g class="ps-scroll" style="opacity:0"><rect x="-24" y="-18" width="48" height="36" rx="3" fill="#EAF7FF" stroke="#351E28" stroke-width="1.4"/><rect x="-28" y="-22" width="8" height="44" rx="4" fill="#D7EFFF" stroke="#351E28" stroke-width="1.4"/><rect x="20" y="-22" width="8" height="44" rx="4" fill="#D7EFFF" stroke="#351E28" stroke-width="1.4"/><path d="M-14 -6h28M-14 0h22M-14 6h26" stroke="#351E28" stroke-width="1.2" opacity=".6"/><text class="ps-sc" y="34" text-anchor="middle">Cost</text></g>
+<g class="ps-node" id="ps-lo" style="opacity:0"><circle r="76" fill="#EAF7FF" stroke="#351E28" stroke-width="1.6"/><g transform="translate(0 4) scale(1.22)"><g transform="translate(-20 -4) scale(1.0)"><path d="M-15 26v-13a15 15 0 0 1 30 0v13z" fill="#FF5C34"/><circle cy="-12" r="9.5" fill="#E8B796"/></g><g transform="translate(20 -4) scale(1.0)"><path d="M-15 26v-13a15 15 0 0 1 30 0v13z" fill="#351E28"/><circle cy="-12" r="9.5" fill="#6B4532"/></g><g transform="translate(0 8) scale(0.66)"><path d="M-15 26v-13a15 15 0 0 1 30 0v13z" fill="#E9F056"/><circle cy="-12" r="9.5" fill="#C98F6B"/></g></g><text class="ps-lab" y="102" text-anchor="middle"><tspan x="0" dy="0">Landowners</tspan></text></g><g class="ps-node" id="ps-hb" style="opacity:0"><circle r="76" fill="#EAF7FF" stroke="#351E28" stroke-width="1.6"/><g transform="translate(0 4) scale(1.22)"><g transform="translate(-17 0) scale(1.0)"><path d="M-15 26v-13a15 15 0 0 1 30 0v13z" fill="#FF5C34"/><circle cy="-12" r="9.5" fill="#A8714F"/><path d="M-11 -14a11 11 0 0 1 22 0z" fill="#E9F056"/><rect x="-13" y="-15" width="26" height="3" rx="1.5" fill="#E9F056"/></g><g transform="translate(17 0) scale(1.0)"><path d="M-15 26v-13a15 15 0 0 1 30 0v13z" fill="#351E28"/><circle cy="-12" r="9.5" fill="#E8B796"/><path d="M-11 -14a11 11 0 0 1 22 0z" fill="#E9F056"/><rect x="-13" y="-15" width="26" height="3" rx="1.5" fill="#E9F056"/></g><path d="M28 -6l12 -10M36 -20l8 6" stroke="#351E28" stroke-width="3" stroke-linecap="round"/></g><text class="ps-lab" y="102" text-anchor="middle"><tspan x="0" dy="0">Home builders</tspan></text></g><g class="ps-node" id="ps-ar" style="opacity:0"><circle r="76" fill="#EAF7FF" stroke="#351E28" stroke-width="1.6"/><g transform="translate(0 4) scale(1.22)"><g transform="translate(-17 0) scale(1.0)"><path d="M-15 26v-13a15 15 0 0 1 30 0v13z" fill="#351E28"/><circle cy="-12" r="9.5" fill="#C98F6B"/><rect x="10" y="-2" width="7" height="26" rx="3.5" transform="rotate(-28 13 11)" fill="#D7EFFF" stroke="#351E28" stroke-width="1.2"/></g><g transform="translate(17 0) scale(1.0)"><path d="M-15 26v-13a15 15 0 0 1 30 0v13z" fill="#6B5662"/><circle cy="-12" r="9.5" fill="#A8714F"/></g></g><text class="ps-lab" y="102" text-anchor="middle"><tspan x="0" dy="0">Licensed</tspan><tspan x="0" dy="20">architects</tspan></text></g><g class="ps-node" id="ps-fi" style="opacity:0"><circle r="76" fill="#EAF7FF" stroke="#351E28" stroke-width="1.6"/><g transform="translate(0 4) scale(1.22)"><g transform="translate(-17 0) scale(1.0)"><path d="M-15 26v-13a15 15 0 0 1 30 0v13z" fill="#351E28"/><path d="M-5 -1l5 9l5 -9z" fill="#EAF7FF"/><path d="M-1.6 2h3.2l1.2 12l-2.8 4l-2.8-4z" fill="#FF5C34"/><circle cy="-12" r="9.5" fill="#E8B796"/></g><g transform="translate(17 0) scale(1.0)"><path d="M-15 26v-13a15 15 0 0 1 30 0v13z" fill="#351E28"/><path d="M-5 -1l5 9l5 -9z" fill="#EAF7FF"/><path d="M-1.6 2h3.2l1.2 12l-2.8 4l-2.8-4z" fill="#FF5C34"/><circle cy="-12" r="9.5" fill="#6B4532"/></g></g><text class="ps-lab" y="102" text-anchor="middle"><tspan x="0" dy="0">Finance</tspan></text></g><g class="ps-node" id="ps-en" style="opacity:0"><circle r="76" fill="#EAF7FF" stroke="#351E28" stroke-width="1.6"/><g transform="translate(0 4) scale(1.22)"><g transform="translate(-17 0) scale(1.0)"><path d="M-15 26v-13a15 15 0 0 1 30 0v13z" fill="#6B5662"/><circle cy="-12" r="9.5" fill="#6B4532"/><path d="M-11 -14a11 11 0 0 1 22 0z" fill="#EAF7FF"/><rect x="-13" y="-15" width="26" height="3" rx="1.5" fill="#EAF7FF"/><rect x="8" y="4" width="13" height="17" rx="2" fill="#EAF7FF" stroke="#351E28" stroke-width="1.2"/><path d="M11 10h7M11 14h7" stroke="#351E28" stroke-width="1"/></g><g transform="translate(17 0) scale(1.0)"><path d="M-15 26v-13a15 15 0 0 1 30 0v13z" fill="#351E28"/><circle cy="-12" r="9.5" fill="#C98F6B"/><path d="M-11 -14a11 11 0 0 1 22 0z" fill="#EAF7FF"/><rect x="-13" y="-15" width="26" height="3" rx="1.5" fill="#EAF7FF"/></g></g><text class="ps-lab" y="102" text-anchor="middle"><tspan x="0" dy="0">Engineers</tspan></text></g><g class="ps-node" id="ps-co" style="opacity:0"><circle r="76" fill="#EAF7FF" stroke="#351E28" stroke-width="1.6"/><g transform="translate(0 4) scale(1.22)"><g transform="translate(-24 2) scale(1.0)"><path d="M-15 26v-13a15 15 0 0 1 30 0v13z" fill="#FF5C34"/><path d="M-15 16h30v3h-30z" fill="#E9F056"/><path d="M-6 0v26M6 0v26" stroke="#E9F056" stroke-width="2.4"/><circle cy="-12" r="9.5" fill="#A8714F"/><path d="M-11 -14a11 11 0 0 1 22 0z" fill="#E9F056"/><rect x="-13" y="-15" width="26" height="3" rx="1.5" fill="#E9F056"/></g><g transform="translate(0 -4) scale(1.0)"><path d="M-15 26v-13a15 15 0 0 1 30 0v13z" fill="#FF5C34"/><path d="M-15 16h30v3h-30z" fill="#E9F056"/><path d="M-6 0v26M6 0v26" stroke="#E9F056" stroke-width="2.4"/><circle cy="-12" r="9.5" fill="#E8B796"/><path d="M-11 -14a11 11 0 0 1 22 0z" fill="#E9F056"/><rect x="-13" y="-15" width="26" height="3" rx="1.5" fill="#E9F056"/></g><g transform="translate(24 2) scale(1.0)"><path d="M-15 26v-13a15 15 0 0 1 30 0v13z" fill="#FF5C34"/><path d="M-15 16h30v3h-30z" fill="#E9F056"/><path d="M-6 0v26M6 0v26" stroke="#E9F056" stroke-width="2.4"/><circle cy="-12" r="9.5" fill="#6B4532"/><path d="M-11 -14a11 11 0 0 1 22 0z" fill="#E9F056"/><rect x="-13" y="-15" width="26" height="3" rx="1.5" fill="#E9F056"/></g></g><text class="ps-lab" y="102" text-anchor="middle"><tspan x="0" dy="0">Construction</tspan></text></g><g class="ps-node" id="ps-le" style="opacity:0"><circle r="62" fill="#EAF7FF" stroke="#351E28" stroke-width="1.6"/><g transform="translate(0 4) scale(1.22)"><path d="M-30 -10L0 -28L30 -10z" fill="#351E28"/><rect x="-30" y="16" width="60" height="7" fill="#351E28"/><rect x="-25" y="-6" width="7" height="20" fill="#351E28"/><rect x="-11" y="-6" width="7" height="20" fill="#351E28"/><rect x="4" y="-6" width="7" height="20" fill="#351E28"/><rect x="18" y="-6" width="7" height="20" fill="#351E28"/></g><text class="ps-lab" y="88" text-anchor="middle"><tspan x="0" dy="0">Lenders</tspan></text></g><g class="ps-node" id="ps-bd" style="opacity:0"><circle r="62" fill="#EAF7FF" stroke="#351E28" stroke-width="1.6"/><g transform="translate(0 4) scale(1.22)"><path d="M-14 -12a14 14 0 0 1 28 0z" fill="#351E28"/><rect x="-1" y="-34" width="2" height="9" fill="#351E28"/><rect x="-30" y="-10" width="60" height="5" fill="#351E28"/><rect x="-30" y="16" width="60" height="7" fill="#351E28"/><rect x="-26" y="-3" width="6" height="18" fill="#351E28"/><rect x="-14" y="-3" width="6" height="18" fill="#351E28"/><rect x="-3" y="-3" width="6" height="18" fill="#351E28"/><rect x="8" y="-3" width="6" height="18" fill="#351E28"/><rect x="20" y="-3" width="6" height="18" fill="#351E28"/></g><text class="ps-lab" y="88" text-anchor="middle"><tspan x="0" dy="0">Building</tspan><tspan x="0" dy="20">departments</tspan></text></g>
+<g id="ps-pill" style="opacity:0"><rect x="350" y="808" width="300" height="34" rx="17" fill="#EAF7FF" stroke="#351E28" stroke-width="1.2"/><text class="ps-pilltxt" x="500" y="830" text-anchor="middle">Shared cost &amp; permit data</text></g>
+<g id="ps-core" style="opacity:0"><g class="ps-core-in" tabindex="0" aria-label="One platform">
+<circle cx="500" cy="430" r="108" fill="#FF5C34" filter="url(#ps-shadow)"/>
+<svg x="448" y="352" width="104" height="96" viewBox="234 249 1663 1549"><path fill="#EAF7FF" fill-rule="evenodd" d="M1464.5 1782.0C1458.5 1781.6 1452.4 1781.0 1451.0 1780.7C1432.1 1776.3 1423.5 1773.5 1412.5 1767.9C1365.8 1744.1 1325.4 1690.3 1306.9 1627.1C1304.7 1619.7 1302.6 1613.0 1302.1 1612.2C1301.5 1611.1 1300.3 1611.9 1297.0 1615.6C1282.6 1631.8 1254.1 1657.6 1233.2 1673.5C1194.4 1702.8 1148.2 1727.4 1098.0 1745.4C1066.1 1756.8 1011.5 1769.9 974.5 1775.0C931.9 1780.8 961.0 1780.4 594.0 1780.7C277.1 1781.0 257.4 1780.9 256.3 1779.3C254.6 1777.1 254.4 1378.3 256.0 1357.0C262.8 1266.1 297.9 1184.9 360.7 1114.8C413.8 1055.6 479.8 1014.8 551.5 997.1C563.8 994.1 589.2 989.6 601.2 988.4C604.9 988.0 608.4 987.2 608.9 986.6C609.6 985.8 610.0 920.2 610.1 809.1C610.3 638.3 610.3 632.7 608.5 631.4C607.1 630.3 602.5 630.0 590.4 630.0C524.0 630.0 456.1 608.2 399.8 568.7C381.5 555.9 370.1 546.2 352.5 528.5C315.7 491.7 290.7 454.0 271.8 407.0C257.3 370.8 250.0 331.6 250.0 289.9C250.0 272.5 250.2 270.0 251.8 268.0L253.6 265.8L578.9 265.9C917.6 266.1 908.0 266.0 931.0 269.9C939.4 271.3 956.4 275.7 967.0 279.2C987.4 285.9 1005.1 295.3 1080.5 339.0C1109.4 355.8 1183.8 398.7 1197.5 406.5C1203.5 410.0 1215.0 416.6 1223.0 421.2C1276.7 452.4 1304.0 468.2 1313.9 473.8C1320.2 477.3 1326.9 481.2 1328.9 482.4C1335.5 486.6 1346.0 492.0 1347.5 492.0C1348.8 492.0 1349.0 484.6 1349.0 435.7C1349.0 369.6 1349.4 361.5 1352.4 359.4C1354.2 358.3 1373.7 357.9 1471.0 357.4C1574.8 356.8 1587.7 356.9 1589.5 358.3C1591.5 359.8 1591.5 361.3 1592.0 494.7C1592.5 619.9 1592.6 629.8 1594.2 632.2C1595.2 633.6 1600.8 637.7 1606.7 641.3C1612.6 644.8 1631.0 656.0 1647.5 666.0C1664.0 676.1 1683.6 688.0 1691.0 692.5C1698.4 697.0 1709.9 704.1 1716.5 708.2C1723.1 712.3 1738.0 721.5 1749.5 728.7C1769.5 741.1 1801.2 761.0 1837.0 783.8C1880.4 811.4 1883.5 813.7 1881.4 817.1C1880.2 819.1 1873.9 817.4 1856.9 810.8C1847.9 807.2 1834.9 802.1 1828.0 799.5C1821.1 796.9 1810.5 792.8 1804.5 790.5C1704.6 752.2 1660.8 735.4 1643.5 728.8C1632.0 724.5 1617.5 719.0 1611.5 716.6C1597.4 711.1 1595.5 710.6 1594.0 712.5C1592.6 714.2 1593.0 864.9 1595.0 1095.0C1597.1 1333.5 1599.6 1429.3 1605.1 1470.0C1611.1 1515.0 1616.1 1538.2 1627.4 1572.4C1644.4 1623.8 1670.1 1668.1 1708.0 1711.5C1719.1 1724.2 1743.0 1748.5 1754.2 1758.5C1762.0 1765.5 1763.4 1769.3 1760.5 1775.4C1756.8 1783.1 1768.8 1782.5 1614.0 1782.6C1537.8 1782.7 1470.5 1782.4 1464.5 1782.0ZM979.0 1193.0C979.3 1098.1 979.3 1019.9 979.1 1019.2C978.9 1018.3 950.6 1018.0 842.3 1018.0L705.9 1018.0L706.2 1182.8C706.5 1365.5 705.9 1350.3 713.1 1358.5C720.1 1366.5 708.9 1365.9 851.5 1365.7L978.5 1365.5L979.0 1193.0ZM1155.0 1363.7C1177.5 1359.1 1189.9 1355.1 1206.5 1347.0C1260.9 1320.5 1298.3 1270.8 1309.3 1210.5C1311.5 1198.7 1311.5 1196.8 1311.5 1108.0L1311.5 1017.5L1170.6 1017.2C1058.5 1017.0 1029.5 1017.2 1028.8 1018.2C1027.9 1019.7 1027.7 1362.1 1028.6 1364.5C1029.2 1366.0 1034.1 1366.1 1087.9 1365.8C1138.4 1365.4 1147.7 1365.1 1155.0 1363.7ZM979.0 971.0C979.5 970.1 979.8 896.9 979.7 798.0L979.5 626.5L856.5 626.2C767.6 626.0 731.8 626.2 727.5 627.1C716.5 629.1 708.5 635.9 705.8 645.4C705.0 648.4 704.7 690.9 704.9 809.4C705.1 897.3 705.4 969.9 705.7 970.6C705.9 971.3 707.4 972.0 708.8 972.2C710.3 972.4 771.5 972.5 844.8 972.4C959.7 972.4 978.3 972.2 979.0 971.0ZM1301.6 972.1L1311.7 972.0L1312.3 888.8C1312.7 834.6 1312.6 801.3 1311.9 793.5C1305.9 723.2 1261.2 663.8 1194.6 637.9C1182.7 633.2 1164.1 628.6 1151.5 627.1C1141.2 625.8 1111.6 625.4 1062.8 625.8L1029.0 626.0L1029.0 798.9L1029.0 971.9L1031.8 972.2C1034.0 972.4 1264.4 972.3 1301.6 972.1Z"/></svg>
+<text class="ps-coretxt" x="500" y="482" text-anchor="middle">One platform</text></g></g>
+<g class="ps-stamp" style="opacity:0" data-x="300" data-y="250" data-r="-12"><circle r="58" fill="none" stroke="#FF5C34" stroke-width="4"/><circle r="47" fill="none" stroke="#FF5C34" stroke-width="1.5" stroke-dasharray="2 4"/><text class="ps-st1" y="-16" text-anchor="middle">PLAN REVIEW</text><text class="ps-st2" y="8" text-anchor="middle">READY</text><path d="M-26 20h52" stroke="#FF5C34" stroke-width="2"/></g><g class="ps-stamp" style="opacity:0" data-x="715" data-y="285" data-r="9"><circle r="58" fill="none" stroke="#FF5C34" stroke-width="4"/><circle r="47" fill="none" stroke="#FF5C34" stroke-width="1.5" stroke-dasharray="2 4"/><text class="ps-st1" y="-16" text-anchor="middle">PERMIT SET</text><text class="ps-st2" y="8" text-anchor="middle">COMPLETE</text><path d="M-26 20h52" stroke="#FF5C34" stroke-width="2"/></g><g class="ps-stamp" style="opacity:0" data-x="520" data-y="640" data-r="-5"><circle r="58" fill="none" stroke="#FF5C34" stroke-width="4"/><circle r="47" fill="none" stroke="#FF5C34" stroke-width="1.5" stroke-dasharray="2 4"/><text class="ps-st1" y="-16" text-anchor="middle">ARCHITECT</text><text class="ps-st2" y="8" text-anchor="middle">STAMPED</text><path d="M-26 20h52" stroke="#FF5C34" stroke-width="2"/></g>
+</g></svg>
+</div></div>
       <div class="ab-cards">
         <div><span class="mono">Landowners</span><h3>Design from what you can afford</h3><p>See a home that fits your budget and your lot, with an architect in your corner.</p><a href="#start" data-quiz>Design Your Dream Home →</a></div>
         <div><span class="mono">Builders &amp; trades · coming soon</span><h3>Bid on clearly defined work</h3><p>Every home comes with drawings and quantities, so you price the same scope as everyone else.</p><a href="/partner" data-route="partner" data-anchor="inquiry">Get on the list →</a></div>
@@ -3521,6 +3485,103 @@ win.addEventListener('scroll', onScroll, { passive: true });
 doc.addEventListener('scroll', onScroll, { passive: true, capture: true });
 win.addEventListener('resize', onScroll);
 update();
+})();
+</script>
+<script>
+/* About: one-platform scroll story */
+(function () {
+
+const psClamp = v => Math.max(0, Math.min(1, v));
+const psEase = t => t * t * (3 - 2 * t);
+const PS_NODES = [["lo", -90, 238], ["hb", 90, 238], ["ar", -150, 238], ["fi", -30, 238], ["en", 150, 238], ["co", 30, 238], ["le", 180, 395], ["bd", 0, 395]];
+const psRun = () => {
+  document.querySelectorAll('.ps-track').forEach(tr => {
+    const vh = window.innerHeight, r = tr.getBoundingClientRect();
+    const still = vh > 1600 || (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    tr.classList.toggle('is-static', still);
+    const p = still ? 1 : psClamp(-r.top / Math.max(1, r.height - vh));
+    const seg = (a, b) => psEase(psClamp((p - a) / (b - a)));
+    const q = s => tr.querySelector(s);
+    const C = [500, 430];
+    // camera: close-up first, then pull back to the whole picture
+    const S = 1.42 - 0.17 * seg(0.12, 0.3) - 0.1 * seg(0.46, 0.62) - 0.15 * seg(0.7, 0.88);
+    q('#ps-cam').setAttribute('transform', `translate(${C[0]} ${C[1]}) scale(${S.toFixed(4)}) translate(${-C[0]} ${-C[1]})`);
+    // the ring keeps spinning into place as people join
+    const R = -100 * (1 - seg(0.44, 0.86));
+    const place = (el, ang, rad, sc, op) => {
+      const a = ang * Math.PI / 180;
+      el.setAttribute('transform', `translate(${(C[0] + rad * Math.cos(a)).toFixed(2)} ${(C[1] + rad * Math.sin(a)).toFixed(2)}) scale(${sc.toFixed(4)})`);
+      el.style.opacity = op.toFixed(3);
+    };
+    const timing = { ar: [0.46, 0.54], fi: [0.48, 0.56], en: [0.62, 0.7], co: [0.64, 0.72], lo: [0.72, 0.8], hb: [0.73, 0.81], le: [0.8, 0.88], bd: [0.81, 0.89] };
+    PS_NODES.forEach(([id, ang, rad]) => {
+      const el = q('#ps-' + id);
+      const [a, b] = timing[id];
+      const inT = seg(a, b);
+      let A = ang + (rad < 300 ? R : 0), RAD = rad, sc = 0.5 + 0.5 * inT, op = inT;
+      if ((id === 'lo' || id === 'hb') && p < 0.34) {
+        // opening: landowners and builders side by side, then orbit inward into one platform
+        const m = seg(0.13, 0.32), arrive = 1;
+        A = (id === 'lo' ? 180 : 0) + 220 * m;
+        RAD = 230 * (1 - m);
+        sc = (0.85 + 0.15 * arrive) * (1 - 0.7 * m);
+        op = arrive * (1 - seg(0.25, 0.32));
+      }
+      place(el, A, RAD, sc, op);
+      if (rad < 300) {
+        const L = q('#ps-l-' + id), t = seg(a, b + 0.04);
+        const ar = A * Math.PI / 180, inner = 108, outer = RAD - 76;
+        const len = inner + (outer - inner) * t;
+        L.querySelectorAll('line').forEach(ln => {
+          ln.setAttribute('x1', (C[0] + inner * Math.cos(ar)).toFixed(2)); ln.setAttribute('y1', (C[1] + inner * Math.sin(ar)).toFixed(2));
+          ln.setAttribute('x2', (C[0] + len * Math.cos(ar)).toFixed(2)); ln.setAttribute('y2', (C[1] + len * Math.sin(ar)).toFixed(2));
+        });
+        L.style.opacity = (p < 0.34 ? 0 : t > 0.001 ? 1 : 0);
+      }
+    });
+    // one platform
+    const core = q('#ps-core'), cIn = seg(0.2, 0.32);
+    core.style.opacity = cIn.toFixed(3);
+    core.setAttribute('transform', `translate(500 430) scale(${(0.2 + 0.8 * cIn).toFixed(4)}) translate(-500 -430)`);
+    // faint blueprints scale through
+    const bp = q('#ps-bp'), bpo = 0.34 * seg(0.28, 0.34) * (1 - seg(0.44, 0.52));
+    bp.style.opacity = bpo.toFixed(3);
+    bp.setAttribute('transform', `translate(500 430) scale(${(0.75 + 1.1 * seg(0.28, 0.52)).toFixed(4)}) translate(-500 -430)`);
+    // approval stamps press in, then lift away
+    tr.querySelectorAll('.ps-stamp').forEach((st, k) => {
+      const a = 0.32 + 0.035 * k, t = seg(a, a + 0.03), out = seg(0.44, 0.5);
+      const sc = (1.7 - 0.7 * t) * (1 + 0.6 * out);
+      st.setAttribute('transform', `translate(${st.dataset.x} ${st.dataset.y}) rotate(${st.dataset.r}) scale(${sc.toFixed(4)})`);
+      st.style.opacity = (t * (1 - out)).toFixed(3);
+    });
+    // scrolls of shared cost and permit data circle the platform, then settle
+    tr.querySelectorAll('.ps-scroll').forEach((sc, k) => {
+      const t = seg(0.63 + 0.02 * k, 0.69 + 0.02 * k), orbit = seg(0.63, 0.9);
+      const endA = [55, 125, 90][k], A = endA - 300 * (1 - orbit), rad = k === 2 ? 0 : 395;
+      if (k === 2) { sc.style.opacity = 0; return; }
+      place(sc, A, rad, 0.6 + 0.4 * t, t);
+    });
+    q('#ps-outer').style.opacity = seg(0.78, 0.88).toFixed(3);
+    q('#ps-pill').style.opacity = seg(0.82, 0.9).toFixed(3);
+    // captions
+    const caps = tr.querySelectorAll('.ps-cap');
+    const win = [[-1, 0.13], [0.2, 0.3], [0.3, 0.45], [0.46, 0.6], [0.62, 0.77], [0.8, 2]];
+    caps.forEach((c, k) => {
+      const [a, b] = win[k];
+      const o = Math.min(psClamp((p - a) / 0.03), psClamp((b - p) / 0.03));
+      c.style.opacity = (still ? (k === caps.length - 1 ? 1 : 0) : o).toFixed(3);
+      c.style.transform = `translateY(${((1 - o) * 14).toFixed(1)}px)`;
+    });
+  });
+};
+
+let raf = 0;
+const go = () => { if (!raf) raf = requestAnimationFrame(() => { raf = 0; psRun(); }); };
+window.addEventListener('scroll', go, { passive: true });
+window.addEventListener('resize', go);
+window.addEventListener('popstate', go);
+document.addEventListener('click', () => setTimeout(go, 60));
+go();
 })();
 </script>
 </body>
