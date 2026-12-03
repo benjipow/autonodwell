@@ -3266,6 +3266,9 @@ document.querySelectorAll("template[data-page]").forEach(t => t.replaceWith(t.co
 </aside>
 <script>
 (() => {
+  /* Offer pop-up is switched off for now. Set OFFER_POPUP_ON to true to bring it back. */
+  const OFFER_POPUP_ON = false;
+  if (!OFFER_POPUP_ON) return;
   const el = document.getElementById("offer"); if (!el) return;
   const KEY = "autonodwell-offer-closed";
   const read = () => { try { return sessionStorage.getItem(KEY); } catch { return null; } };
