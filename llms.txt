@@ -6,7 +6,7 @@ Autonodwell starts from what a household can afford, then shows a preliminary al
 
 ## Pages
 
-- [Home](https://www.autonodwell.com/): what Autonodwell is, the Try It Free dream home questionnaire, and answers to common questions about cost, land and financing.
+- [Home](https://www.autonodwell.com/): what Autonodwell is, the Design Your Dream Home questionnaire, and answers to common questions about cost, land and financing.
 - [How it works](https://www.autonodwell.com/how-it-works): the seven stages from budget to move-in and the licensed professionals behind each one.
 - [The vision](https://www.autonodwell.com/vision): why new-home prices have outpaced wages since 1970, with the numbers, and what Autonodwell is building in response.
 - [About us](https://www.autonodwell.com/about-us): founder Sarah Sapone's profile, the mission, and what Autonodwell does after the design: permit-ready drawings from licensed architects, a pre-cut kit of parts and delivery to the lot (in development).
