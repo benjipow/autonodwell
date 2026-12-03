@@ -986,6 +986,42 @@ html[data-page="try-it-free"] nav.primary,html[data-page="try-it-free"] .burger{
 .hp-end .cta.fill{background:#121212;border-color:#121212;color:#EAF7FF;padding:18px 28px;font-size:17px}
 .hp-end .cta.fill:hover{background:var(--cassis);border-color:var(--cassis);color:var(--wasabi)}
 @media (max-width:900px){.hp-model{grid-template-columns:1fr;gap:16px}.hp-arrow{display:none}}
+
+/* Homepage (Claude Design port, Dec 2026) */
+#page-home .btn-p:hover{background:#351E28 !important;color:#E9F056 !important}
+@media (max-width:900px){#page-home .hp-hero{height:clamp(560px, 100svh, 780px) !important;padding:96px 22px 32px !important}#page-home .hp-h1{font-size:46px !important}}
+#page-home .zc-card{transform:scale(calc(.84 + .16 * var(--e, 1)));border-radius:calc(32px + 40px * (1 - var(--e, 1))) !important;will-change:transform}
+#page-home .zc-card video{transform:scale(calc(1.2 - .2 * var(--e, 1)))}
+#page-home .zc-title{opacity:var(--t, 1);transform:translate(calc(var(--dx, 0) * (1 - var(--t, 1))), calc(var(--dy, 0) * (1 - var(--t, 1)))) scale(calc(2.2 - 1.2 * var(--t, 1)));will-change:transform,opacity}
+#page-home .zl{--dx:-50vw}#page-home .zr{--dx:50vw}#page-home .zt{--dy:-320px}#page-home .zb{--dy:320px}
+#page-home .zc-sub{opacity:var(--s, 1);transform:translateY(calc(80px * (1 - var(--s, 1))))}
+#page-home .bt-a{opacity:var(--b, 1);transform:translateX(calc(110% * (1 - var(--b, 1))))}
+#page-home .bt-t{display:inline-block;transform-origin:left center;transform:scale(calc(.45 + .55 * var(--g, 1)))}
+#page-home .band.bt-sec{padding:0 !important}
+#page-home .tr-model img{transform:translate(-50%,-50%) scale(var(--ms, 1))}
+@media (max-width:760px){#page-home .tr-model img{width:112vw !important}}
+#page-home .tr-clay{clip-path:inset(calc(var(--cl, 1) * 100%) 0 0 0)}
+#page-home .tr-iso{opacity:var(--co, 0)}
+#page-home .tr-grid{opacity:var(--go, 1)}
+#page-home .tr-front{opacity:var(--fo, 0);transform:scale(var(--fs, 1.12))}
+#page-home .tr-shade{opacity:var(--fo, 0)}
+#page-home .tr-cap0{opacity:var(--c0, 1)}#page-home .tr-cap1{opacity:var(--c1, 0)}
+#page-home .pr-btn{background:linear-gradient(#D7EFFF,#D7EFFF) left/0% 100% no-repeat,#FF5C34;transition:background-size .55s cubic-bezier(.2,.7,.2,1)}
+#page-home .pr-btn:hover,#page-home .pr-card:focus-visible .pr-btn{background-size:100% 100%}
+#page-home .pr-img{transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+#page-home .pr-card:hover .pr-img,#page-home .pr-card:focus-visible .pr-img{transform:scale(1.08)}
+#page-home .pr-card{transform:scale(calc(.9 + .1 * var(--pc, 1)));opacity:calc(.3 + .7 * var(--pc, 1))}
+#page-home .is-static.tr-track{height:auto !important}#page-home .is-static .tr-stage{position:relative !important;height:min(900px, 80vw) !important}
+@media (max-width:760px){#page-home .pr-grid{grid-template-columns:1fr !important}}
+#page-home .is-static.zc-track{height:auto !important}
+#page-home .is-static.zc-track{margin-bottom:16px}#page-home .is-static .zc-card{position:relative !important;top:0 !important}
+@media (max-width:760px){#page-home .bt-a svg{width:28px}}
+@media (max-width:760px){#page-home .zc-card{height:min(600px, calc(100svh - 32px)) !important;padding:40px 24px !important;border-radius:24px !important}#page-home .zc-card h2{font-size:84px !important}#page-home .zc-card p:first-of-type{font-size:28px !important}}
+#page-home .hp-hero h1,#page-home .zc-card h2,#page-home .pr-card h2{color:inherit}
+#page-home .bt-a,#page-home .pr-card{text-decoration:none}
+header.site .cta.head,body.on-home header.site:not(.solid):not(.menu-open) .cta.head{background:#E9F056;border-color:#E9F056;color:#121212}
+header.site .cta.head:hover{background:#351E28;border-color:#351E28;color:#E9F056}
+
 </style>
 <script type="application/ld+json" id="ld-site">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.autonodwell.com/#organization", "name": "Autonodwell", "url": "https://www.autonodwell.com/", "logo": {"@type": "ImageObject", "url": "https://www.autonodwell.com/logo.png", "width": 512, "height": 477}, "image": "https://www.autonodwell.com/img/og-image.jpg?v=3", "description": "Autonodwell connects landowners with a licensed architect, a home cost estimate and a permit roadmap for their land, before they commit.", "founder": {"@type": "Person", "@id": "https://www.autonodwell.com/#sarah-sapone", "name": "Sarah Sapone", "jobTitle": "Founder and CEO", "honorificSuffix": "AIA, NCARB", "description": "Licensed California architect", "image": "https://www.autonodwell.com/img/sarah.jpg"}, "areaServed": {"@type": "Country", "name": "United States"}, "knowsAbout": ["custom home design", "home affordability", "homebuilding costs", "factory-built homes", "construction financing"]}, {"@type": "WebSite", "@id": "https://www.autonodwell.com/#website", "name": "Autonodwell", "url": "https://www.autonodwell.com/", "publisher": {"@id": "https://www.autonodwell.com/#organization"}, "inLanguage": "en-US"}]}</script>
 <script type="application/ld+json" id="ld-page">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://www.autonodwell.com/#webpage", "url": "https://www.autonodwell.com/", "name": "Custom Homebuilding Made More Attainable | Autonodwell", "description": "Choose a thoughtfully designed home for your land. Get a cost estimate, permit roadmap and licensed architect. Built for landowners planning a home, ADU or rental.", "isPartOf": {"@id": "https://www.autonodwell.com/#website"}, "about": {"@id": "https://www.autonodwell.com/#organization"}, "inLanguage": "en-US"}</script>
@@ -1005,7 +1041,6 @@ html[data-page="try-it-free"] nav.primary,html[data-page="try-it-free"] .burger{
     </a>
     <nav class="primary" aria-label="Primary">
       <ul>
-        <li><a href="/" data-route="home">Home</a></li>
         <li><a href="/how-it-works" data-route="how-it-works">How it works</a></li>
         <li><a href="/vision" data-route="vision">The vision</a></li>
         <li><a href="/about-us" data-route="about">About us</a></li>
@@ -1040,113 +1075,120 @@ html[data-page="try-it-free"] nav.primary,html[data-page="try-it-free"] .burger{
 
 <!-- ================= HOME ================= -->
 <article class="page" id="page-home" data-title="Custom Homebuilding Made More Attainable | Autonodwell">
-  <section class="hero hero-video">
-    <video class="bgv" id="bgv" poster="hero-poster.jpg" autoplay muted loop playsinline webkit-playsinline preload="auto" aria-hidden="true" tabindex="-1">
-      <source src="hero.mp4?v=2" type="video/mp4">
-    </video>
-    <svg class="bgv-plan" viewBox="0 0 480 300" aria-hidden="true">
-      <g stroke="#351E28" stroke-width="1" fill="none">
-        <rect x="20" y="30" width="440" height="250" stroke-width="2.4"/>
-        <line x1="150" y1="30" x2="150" y2="280" stroke-width="1.4"/>
-        <line x1="20" y1="155" x2="150" y2="155" stroke-width="1.4"/>
-        <line x1="230" y1="30" x2="230" y2="280" stroke-width="1.4"/>
-        <line x1="150" y1="110" x2="230" y2="110" stroke-width="1.4"/>
-        <line x1="150" y1="160" x2="230" y2="160" stroke-width="1.4"/>
-        <line x1="360" y1="30" x2="360" y2="280" stroke-width="1.4"/>
-        <line x1="360" y1="170" x2="460" y2="170" stroke-width="1.4"/>
-        <line x1="230" y1="120" x2="360" y2="120" stroke-dasharray="3 4" opacity=".5"/>
-        <path d="M150 196 A24 24 0 0 1 174 220" opacity=".6"/>
-        <path d="M360 196 A24 24 0 0 0 336 220" opacity=".6"/>
-        <path d="M180 280 A26 26 0 0 1 206 254" opacity=".6"/>
-      </g>
-      <g stroke="#FF5C34" stroke-width="2.6">
-        <line x1="60" y1="30" x2="110" y2="30"/><line x1="60" y1="280" x2="110" y2="280"/>
-        <line x1="260" y1="30" x2="330" y2="30"/><line x1="260" y1="280" x2="330" y2="280"/>
-        <line x1="460" y1="70" x2="460" y2="130"/><line x1="20" y1="70" x2="20" y2="115"/>
-      </g>
-      <g stroke="#8d918e" stroke-width=".8">
-        <line x1="20" y1="14" x2="460" y2="14"/><line x1="472" y1="30" x2="472" y2="280"/>
-      </g>
-      <g font-family="IBM Plex Mono, monospace" font-size="9" fill="#351E28" text-anchor="middle" letter-spacing=".06em">
-        <text x="85" y="95">BED 2</text><text x="85" y="221">BED 3</text><text x="190" y="72">BATH</text>
-        <text x="295" y="78">KITCHEN</text><text x="295" y="203">LIVING / DINING</text><text x="410" y="103">PRIMARY</text><text x="410" y="230">BATH 2</text>
-      </g>
-    </svg>
-    <div class="bgv-shade" aria-hidden="true"></div>
-    <div class="grain" aria-hidden="true"></div>
-    <div class="wrap hero-grid">
-      <div>
-        <h1 class="display rise">Making the American Dream <em>buildable</em> again.</h1>
-        <p class="lede rise">Choose a thoughtfully designed home for your land, with a licensed architect, a cost estimate and a permit roadmap, before you commit.</p>
-        <div class="actions rise">
-          <a class="cta fill" href="#start" data-quiz>Design Your Dream Home, FREE!</a>
-          <a class="cta ghost" href="/how-it-works" data-route="how-it-works">See how it works</a>
-        </div>
-        <div class="hp-strip rise" aria-label="Design, finance, build, own"><span>Design</span><span>Finance</span><span>Build</span><span>Own</span></div>
-      </div>
-    </div>
-  </section>
+<section class="hp-hero" style="position: relative; isolation: isolate; height: clamp(600px, 100svh, 920px); box-sizing: border-box; display: flex; align-items: center; padding: 104px 56px 48px; overflow: hidden; background: #121212">
+<video src="/hero.mp4?v=2" poster="/hero-poster.jpg" autoplay="autoplay" muted="muted" loop="loop" playsinline="playsinline" aria-hidden="true" tabindex="-1" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2"></video>
+<div aria-hidden="true" style="position: absolute; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(180deg, rgba(53,30,40,.25) 0%, rgba(53,30,40,.72) 100%)"></div>
+<div style="width: 100%; max-width: 1328px; margin: 0 auto">
+<div style="max-width: 820px">
+<h1 class="hp-h1" style="margin: 0 0 24px; font-size: 92px; line-height: .98; letter-spacing: -.035em; font-weight: 700; font-stretch: 112%; color: #D7EFFF; text-shadow: 0 2px 24px rgba(53,30,40,.45)">Making the American Dream <em style="font-family: Newsreader, Georgia, serif; font-weight: 400; color: #FF8A6B">buildable</em> again.</h1>
+<p style="margin: 0; font-family: Newsreader, Georgia, serif; font-size: 24px; line-height: 1.4; max-width: 40ch; color: #D7EFFF; text-shadow: 0 2px 24px rgba(53,30,40,.45)">A thoughtfully designed home with a licensed architect, a cost estimate and a permit roadmap, before you commit.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: center; margin-top: 36px">
+<a class="btn-p" href="#start" data-quiz style="background: #FF5C34; color: #121212; text-decoration: none; padding: 18px 28px; font-weight: 700">Design Your Dream Home, FREE!</a>
+<a href="/how-it-works" data-route="how-it-works" style="border: 1px solid #D7EFFF; color: #D7EFFF; text-decoration: none; padding: 18px 28px; font-weight: 600">See how it works</a>
+</div>
+</div>
+</div>
+</section>
 
-  <section class="band" id="problem" aria-labelledby="problem-h">
-    <div class="wrap">
-      <div class="sec-head">
-        <span class="mono">01 · The problem</span>
-        <div>
-          <h2 id="problem-h">Owning a home feels out of reach. Building one feels even harder.</h2>
-          <p>Rising costs, finding land, designing a home and securing financing. It’s hard to know where to begin, or what it will really cost.</p>
-        </div>
-      </div>
-      <div class="ab-cols">
-        <div><h3>One team with the whole picture.</h3><p>Land, zoning, architects, engineers, contractors, suppliers, lenders, permits and utilities. A family can work through all of them before learning whether the home is achievable.</p></div>
-        <div><h3>Cost arrives after you’ve fallen in love.</h3><p>Projects die when the numbers finally catch up with the drawings. Cost should shape the design from the very first step.</p></div>
-        <div><h3>Attainable and beautiful.</h3><p>A starter home designed with daylight, function and beauty. Good design belongs in every attainable home from the start.</p></div>
-      </div>
-    </div>
-  </section>
+<section class="zc-wrap" aria-label="Design, finance, build, own" style="padding: 16px 16px 0; background: #D7EFFF">
+<div style="display: flex; flex-direction: column">
+<div class="zc-track" style="height: calc(min(760px, 100svh - 32px) + 100svh)">
+<div class="zc-card" style="position: sticky; top: 16px; isolation: isolate; overflow: hidden; border-radius: 32px; height: min(760px, calc(100svh - 32px)); display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 72px 72px; box-sizing: border-box; background: #351E28">
+<video data-rate="0.5" src="/img/design-floor-plan.mp4" autoplay="autoplay" muted="muted" loop="loop" playsinline="playsinline" aria-hidden="true" tabindex="-1" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2"></video>
+<div aria-hidden="true" style="position: absolute; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(180deg, rgba(53,30,40,.25) 0%, rgba(53,30,40,.72) 100%)"></div>
+<div style="max-width: 860px; display: flex; flex-direction: column; gap: 18px; align-items: center">
+<h2 class="zc-title zl" style="margin: 0; font-size: 176px; line-height: .9; letter-spacing: -.045em; font-weight: 800; font-stretch: 118%; color: #D7EFFF">Design</h2>
+<p class="zc-sub" style="margin: 6px 0 0; font-family: Newsreader, Georgia, serif; font-size: 40px; line-height: 1.15; color: #EAF7FF">Pick a home, or make it yours.</p>
+<p class="zc-sub" style="margin: 0; font-size: 18px; line-height: 1.5; color: #EAF7FF; max-width: 52ch; margin-inline: auto">Choose a pre-designed home, or customize your floor plan, with a licensed architect from the first step.</p>
+</div>
+</div>
+</div>
+<div class="zc-track" style="height: calc(min(760px, 100svh - 32px) + 100svh)">
+<div class="zc-card" style="position: sticky; top: 16px; isolation: isolate; overflow: hidden; border-radius: 32px; height: min(760px, calc(100svh - 32px)); display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 72px 72px; box-sizing: border-box; background: #351E28">
+<video src="/img/finance.mp4" autoplay="autoplay" muted="muted" loop="loop" playsinline="playsinline" aria-hidden="true" tabindex="-1" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2"></video>
+<div aria-hidden="true" style="position: absolute; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(180deg, rgba(53,30,40,.25) 0%, rgba(53,30,40,.72) 100%)"></div>
+<div style="max-width: 860px; display: flex; flex-direction: column; gap: 18px; align-items: center">
+<h2 class="zc-title zr" style="margin: 0; font-size: 172px; line-height: .9; letter-spacing: -.045em; font-weight: 800; font-stretch: 118%; color: #D7EFFF">Finance</h2>
+<p class="zc-sub" style="margin: 6px 0 0; font-family: Newsreader, Georgia, serif; font-size: 40px; line-height: 1.15; color: #EAF7FF; text-align: center">See your monthly cost<br>from day one.</p>
+<p class="zc-sub" style="margin: 0; font-size: 18px; line-height: 1.5; color: #EAF7FF; max-width: 52ch; margin-inline: auto">Get matched with a licensed lender you choose, who checks what you can borrow. Your lender makes the credit decision.</p>
+</div>
+</div>
+</div>
+<div class="zc-track" style="height: calc(min(760px, 100svh - 32px) + 100svh)">
+<div class="zc-card" style="position: sticky; top: 16px; isolation: isolate; overflow: hidden; border-radius: 32px; height: min(760px, calc(100svh - 32px)); display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 72px 72px; box-sizing: border-box; background: #351E28">
+<video src="/img/build-frame.mp4" autoplay="autoplay" muted="muted" loop="loop" playsinline="playsinline" aria-hidden="true" tabindex="-1" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2"></video>
+<div aria-hidden="true" style="position: absolute; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(180deg, rgba(53,30,40,.25) 0%, rgba(53,30,40,.72) 100%)"></div>
+<div style="max-width: 860px; display: flex; flex-direction: column; gap: 18px; align-items: center">
+<h2 class="zc-title zt" style="margin: 0; font-size: 176px; line-height: .9; letter-spacing: -.045em; font-weight: 800; font-stretch: 118%; color: #D7EFFF">Build</h2>
+<p class="zc-sub" style="margin: 6px 0 0; font-family: Newsreader, Georgia, serif; font-size: 40px; line-height: 1.15; color: #EAF7FF">Permitted plans &amp; pre-cut kits, delivered.</p>
+<p class="zc-sub" style="margin: 0; font-size: 18px; line-height: 1.5; color: #EAF7FF; max-width: 52ch; margin-inline: auto">Our licensed architects get your drawings permit-ready, a pre-cut kit ships to your lot, and local trades build it.</p>
+</div>
+</div>
+</div>
+<div class="zc-track" style="height: calc(min(760px, 100svh - 32px) + 100svh)">
+<div class="zc-card" style="position: sticky; top: 16px; isolation: isolate; overflow: hidden; border-radius: 32px; height: min(760px, calc(100svh - 32px)); display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 72px 72px; box-sizing: border-box; background: #351E28">
+<video src="/img/own-kitchen.mp4" autoplay="autoplay" muted="muted" loop="loop" playsinline="playsinline" aria-hidden="true" tabindex="-1" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 28%; z-index: -2"></video>
+<div aria-hidden="true" style="position: absolute; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(180deg, rgba(53,30,40,.25) 0%, rgba(53,30,40,.72) 100%)"></div>
+<div style="max-width: 860px; display: flex; flex-direction: column; gap: 18px; align-items: center">
+<h2 class="zc-title zb" style="margin: 0; font-size: 176px; line-height: .9; letter-spacing: -.045em; font-weight: 800; font-stretch: 118%; color: #D7EFFF">Own</h2>
+<p class="zc-sub" style="margin: 6px 0 0; font-family: Newsreader, Georgia, serif; font-size: 40px; line-height: 1.15; color: #EAF7FF">Your keys, on your land.</p>
+<p class="zc-sub" style="margin: 0; font-size: 18px; line-height: 1.5; color: #EAF7FF; max-width: 52ch; margin-inline: auto">Plus a home operating system that keeps your warranties, manuals and upkeep in one place.</p>
+</div>
+</div>
+</div>
+</div>
+<p style="margin: 0 auto; padding: 15px 40px; font-size: 13.5px; max-width: 1328px; box-sizing: border-box">What the city approves is exactly what gets priced, cut and built. In development; availability depends on your state and site.</p>
+</section>
 
-  <section class="band pop-wasabi" id="answer" aria-labelledby="answer-h">
-    <div class="wrap">
-      <div class="sec-head">
-        <span class="mono">02 · Our answer</span>
-        <div>
-          <h2 id="answer-h">Design. Finance. Build. Own.</h2>
-          <p class="ab-sub">From design to your keys, in four steps.</p>
-        </div>
-      </div>
-      <div class="hp-model">
-        <div class="hp-src"><span class="mono">01 · Design</span><h3>Pick a home, or make it yours.</h3><p>Choose a pre-designed home, or customize your floor plan.</p></div>
-        <div class="hp-arrow" aria-hidden="true"><svg width="40" height="16" viewBox="0 0 40 16"><path d="M0 8h36M30 2l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <div class="ab-cards">
-          <div><span class="n">02 · Finance</span><h3>See your monthly cost from day one.</h3><p>Get matched with a licensed lender you choose, who checks what you can borrow and whether your land’s equity can count. Financing comes from your lender, who makes the credit decision.</p></div>
-          <div><span class="n">03 · Build</span><h3>Permitted, cut and delivered.</h3><p>Our licensed architects get your drawings permit-ready, a pre-cut kit ships to your lot, and we connect you with local trades to build it.</p></div>
-          <div><span class="n">04 · Own</span><h3>Your keys, on your land.</h3><p>Your keys, plus a home operating system that keeps your warranties, manuals and upkeep in one place. Built the way it was approved, and yours to own.</p></div>
-        </div>
-      </div>
-      <p class="ab-fine">What the city approves is exactly what gets priced, cut and built. In development; availability depends on your state and site.</p>
-    </div>
-  </section>
+<section class="bt-sec" style="padding: 0; overflow: hidden">
+<div style="display: flex; flex-wrap: nowrap; gap: 0; overflow: hidden">
+<a class="bt-a" href="#start" data-quiz style="flex: 1 1 0; min-width: 0; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: clamp(40px, 5.5vw, 80px) clamp(16px, 3.4vw, 48px); background: #E9F056; color: #121212; text-decoration: none; border: 0; font-size: clamp(18px, 3vw, 44px); font-weight: 700; letter-spacing: -.02em; font-stretch: 110%"><span class="bt-t">Design Your Home</span><svg width="48" height="20" viewBox="0 0 48 20" aria-hidden="true"><path d="M0 10h44M36 2l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+<a class="bt-a" href="/how-it-works" data-route="how-it-works" style="flex: 1 1 0; min-width: 0; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: clamp(40px, 5.5vw, 80px) clamp(16px, 3.4vw, 48px); background: #FF5C34; color: #121212; text-decoration: none; border: 0; font-size: clamp(18px, 3vw, 44px); font-weight: 700; letter-spacing: -.02em; font-stretch: 110%"><span class="bt-t">Learn How It Works</span><svg width="48" height="20" viewBox="0 0 48 20" aria-hidden="true"><path d="M0 10h44M36 2l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+</div>
+</section>
 
+<section class="tr-track" aria-label="From design to a finished home" style="height: calc(100svh * 4); background: #D7EFFF">
+<div class="tr-stage" style="position: sticky; top: 0; height: 100svh; overflow: hidden; background: #D7EFFF">
+<div class="tr-grid" aria-hidden="true" style="position: absolute; inset: 0; background-image: linear-gradient(rgba(53,30,40,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(53,30,40,.07) 1px, transparent 1px); background-size: 48px 48px"></div>
+<div class="tr-model" style="position: absolute; inset: 0">
+<img class="tr-lines" src="/img/home/iso-lines.jpg" alt="" style="position: absolute; left: 50%; top: 54%; width: min(82vw, 1100px); max-height: 78svh; object-fit: contain; mix-blend-mode: multiply">
+<img class="tr-clay" src="/img/home/iso-clay.jpg" alt="" style="position: absolute; left: 50%; top: 54%; width: min(82vw, 1100px); max-height: 78svh; object-fit: contain; mix-blend-mode: multiply">
+<img class="tr-iso" src="/img/home/ext-iso.jpg" alt="An Autonodwell craftsman home on its lot" style="position: absolute; left: 50%; top: 54%; width: min(82vw, 1100px); max-height: 78svh; object-fit: contain; mix-blend-mode: multiply">
+</div>
+<img class="tr-front" src="/img/home/ext-front.jpg" alt="The finished home at dusk" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform-origin: 50% 60%">
+<div class="tr-shade" aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(18,18,18,0) 50%, rgba(18,18,18,.5) 100%); pointer-events: none"></div>
+<p class="tr-cap tr-cap0" style="position: absolute; left: 50%; transform: translateX(-50%); margin: 0; width: min(90%, 900px); text-align: center; top: clamp(32px, 8svh, 88px); font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; font-size: clamp(34px, 4.6vw, 72px); line-height: 1; letter-spacing: -.03em; font-weight: 700; font-stretch: 112%; color: #351E28">Designed for your land.</p>
+<p class="tr-cap tr-cap1" style="position: absolute; left: 50%; transform: translateX(-50%); margin: 0; width: min(90%, 900px); text-align: center; bottom: clamp(28px, 7svh, 72px); font-family: Newsreader, Georgia, serif; font-size: clamp(26px, 3vw, 44px); line-height: 1.15; color: #EAF7FF; text-shadow: 0 2px 24px rgba(18,18,18,.55)">From design to your keys.</p>
+</div>
+</section>
 
-
-  <section class="band hp-btns">
-    <div class="wrap">
-      <div class="bigcta-split">
-        <a class="bigcta reveal" href="#start" data-quiz>
-          <span class="bigcta-t">Try It Free</span>
-          <svg class="bigcta-arrow" viewBox="0 0 48 24" aria-hidden="true"><path d="M0 12h44M34 2l10 10-10 10" fill="none" stroke="currentColor" stroke-width="2"/></svg>
-        </a>
-        <a class="bigcta alt reveal" href="/how-it-works" data-route="how-it-works">
-          <span class="bigcta-t">Learn How It Works</span>
-          <svg class="bigcta-arrow" viewBox="0 0 48 24" aria-hidden="true"><path d="M0 12h44M34 2l10 10-10 10" fill="none" stroke="currentColor" stroke-width="2"/></svg>
-        </a>
-      </div>
-    </div>
-  </section>
+<section class="pr-sec" aria-label="Homes" style="padding: 16px; background: #D7EFFF">
+<div class="pr-grid" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+<a class="pr-card" href="#start" data-quiz style="position: relative; isolation: isolate; overflow: hidden; border-radius: 28px; min-height: clamp(420px, 70svh, 640px); display: flex; flex-direction: column; justify-content: space-between; padding: clamp(28px, 4vw, 56px); box-sizing: border-box; background: #351E28; color: #EAF7FF; text-decoration: none">
+<img class="pr-img" src="/img/home/ext-front.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2">
+<div aria-hidden="true" style="position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(53,30,40,.55) 0%, rgba(53,30,40,.1) 40%, rgba(53,30,40,.7) 100%)"></div>
+<div><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: .14em; text-transform: uppercase">For backyards and family close by</span>
+<h2 style="margin: 14px 0 0; font-size: clamp(40px, 5vw, 76px); line-height: 1; letter-spacing: -.035em; font-weight: 700; font-stretch: 112%; color: #EAF7FF">Compact Home</h2></div>
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap">
+<p style="margin: 0; font-size: 17px; line-height: 1.5; max-width: 34ch">Compact homes and ADUs, designed for your lot with a licensed architect.</p>
+<span class="pr-btn" style="color: #351E28; border-radius: 0; padding: 18px 30px; font-weight: 700; font-size: 15px; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap">Explore Homes</span></div>
+</a>
+<a class="pr-card" href="#start" data-quiz style="position: relative; isolation: isolate; overflow: hidden; border-radius: 28px; min-height: clamp(420px, 70svh, 640px); display: flex; flex-direction: column; justify-content: space-between; padding: clamp(28px, 4vw, 56px); box-sizing: border-box; background: #351E28; color: #EAF7FF; text-decoration: none">
+<img class="pr-img" src="/img/home/mcm-2story-wing.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2">
+<div aria-hidden="true" style="position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(53,30,40,.55) 0%, rgba(53,30,40,.1) 40%, rgba(53,30,40,.7) 100%)"></div>
+<div><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: .14em; text-transform: uppercase">Room to grow</span>
+<h2 style="margin: 14px 0 0; font-size: clamp(40px, 5vw, 76px); line-height: 1; letter-spacing: -.035em; font-weight: 700; font-stretch: 112%; color: #EAF7FF">2 Bed – 3 Bed Homes</h2></div>
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap">
+<p style="margin: 0; font-size: 17px; line-height: 1.5; max-width: 34ch">Pre-designed family homes, or customize your floor plan.</p>
+<span class="pr-btn" style="color: #351E28; border-radius: 0; padding: 18px 30px; font-weight: 700; font-size: 15px; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap">Explore homes</span></div>
+</a>
+</div>
+</section>
 
   <section class="band faq" id="faq" aria-labelledby="faq-h">
     <div class="wrap">
       <div class="sec-head">
-        <span class="mono">03 · Questions</span>
+        <span class="mono">Questions</span>
         <h2 id="faq-h">Real questions, straight answers.</h2>
       </div>
       <div class="faq-list">
@@ -1170,13 +1212,10 @@ html[data-page="try-it-free"] nav.primary,html[data-page="try-it-free"] .burger{
     </div>
   </section>
 
-  <section class="band hp-end">
-    <div class="wrap">
-      <div>
-        <span class="mono">Free · No commitment</span>
-        <h2>See what your home will cost.</h2>
-      </div>
-      <a class="cta fill" href="#start" data-quiz>Start with your number</a>
+  <section class="hp-close" style="background: #FF5C34; padding: clamp(56px, 7vw, 104px) var(--gutter, 56px)">
+    <div style="max-width: 1328px; margin: 0 auto; display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; flex-wrap: wrap">
+      <div><span class="mono" style="color: #121212">Free · No commitment</span><h2 style="margin: 16px 0 0; font-size: clamp(40px, 5vw, 64px); line-height: 1; letter-spacing: -.03em; font-weight: 700; font-stretch: 112%; color: #121212; max-width: 16ch">See what your home will cost.</h2></div>
+      <a href="#start" data-quiz style="background: #121212; color: #EAF7FF; text-decoration: none; padding: 20px 32px; font-weight: 700; font-size: 18px">Design Your Dream Home, FREE!</a>
     </div>
   </section>
 </article>
@@ -1352,6 +1391,23 @@ html[data-page="try-it-free"] nav.primary,html[data-page="try-it-free"] .burger{
       <span class="mono rise">The vision</span>
       <h1 class="display rise" style="max-width:16ch">We want Americans to dream again.</h1>
       <p class="lede rise">Homeownership depends on more than a floor plan. Design, land, materials, labor, costs, financing and delivery need to work together. We’re building a platform to connect those pieces, and to test its predictions against the realities of building a home.</p>
+    </div>
+  </section>
+
+  <section class="band" id="vision-problem" aria-labelledby="vproblem-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="mono">The problem</span>
+        <div>
+          <h2 id="vproblem-h">Owning a home feels out of reach. Building one feels even harder.</h2>
+          <p>Rising costs, finding land, designing a home and securing financing. It’s hard to know where to begin, or what it will really cost.</p>
+        </div>
+      </div>
+      <div class="ab-cols">
+        <div><h3>One team with the whole picture.</h3><p>Land, zoning, architects, engineers, contractors, suppliers, lenders, permits and utilities. A family can work through all of them before learning whether the home is achievable.</p></div>
+        <div><h3>Cost arrives after you’ve fallen in love.</h3><p>Projects die when the numbers finally catch up with the drawings. Cost should shape the design from the very first step.</p></div>
+        <div><h3>Attainable and beautiful.</h3><p>A starter home designed with daylight, function and beauty. Good design belongs in every attainable home from the start.</p></div>
+      </div>
     </div>
   </section>
 
@@ -3321,6 +3377,63 @@ document.addEventListener("click", e => {
   const c = e.target.closest(".pt-card[data-type]"); if (!c) return;
   const sel = document.getElementById("f-type"); if (sel) sel.value = c.dataset.type;
 });
+</script>
+<script>
+/* Homepage scroll effects (from the Claude Design homepage) */
+(function () {
+document.querySelectorAll('video[data-rate]').forEach(v => { const r = +v.dataset.rate; const f = () => { v.defaultPlaybackRate = r; v.playbackRate = r; }; f(); v.addEventListener('loadedmetadata', f); v.addEventListener('play', f); });
+const doc = document, win = window;
+const clamp = v => Math.max(0, Math.min(1, v));
+const still = win.matchMedia && win.matchMedia('(prefers-reduced-motion: reduce)').matches;
+let raf = 0;
+const update = () => {
+raf = 0;
+const vh = win.innerHeight;
+const tall = vh > 1600 || still;
+doc.querySelectorAll('.zc-track').forEach(el => el.classList.toggle('is-static', tall));
+doc.querySelectorAll('.zc-track').forEach(tr => {
+const r = tr.getBoundingClientRect();
+const c = tall ? 1 : clamp(-r.top / Math.max(1, r.height - vh * 0.9));
+const e = tall ? 1 : clamp((vh - r.top) / vh);
+tr.style.setProperty('--e', e.toFixed(3));
+tr.style.setProperty('--t', clamp(c / 0.3).toFixed(3));
+tr.style.setProperty('--s', clamp((c - 0.4) / 0.3).toFixed(3));
+});
+doc.querySelectorAll('.tr-track').forEach(tr => {
+tr.classList.toggle('is-static', tall);
+const r = tr.getBoundingClientRect();
+const c = tall ? 0.5 : clamp(-r.top / Math.max(1, r.height - vh));
+const seg = (a, b) => clamp((c - a) / (b - a));
+const ease = t => t * t * (3 - 2 * t);
+const set = (k, v) => tr.style.setProperty(k, (+v).toFixed(4));
+const f = ease(seg(0.62, 0.8));
+set('--cl', 1 - ease(seg(0.1, 0.36))); set('--co', ease(seg(0.38, 0.56)));
+set('--go', 1 - seg(0.3, 0.56)); set('--ms', 1 + 0.3 * ease(seg(0, 0.8)));
+set('--fo', f); set('--fs', 1.12 - 0.12 * ease(seg(0.62, 1)));
+set('--c0', 1 - f); set('--c1', f);
+});
+doc.querySelectorAll('.pr-sec').forEach(sec => {
+const r = sec.getBoundingClientRect();
+const p = tall ? 1 : clamp((vh - r.top) / (vh * 0.6));
+sec.querySelectorAll('.pr-card').forEach((cd, k) => cd.style.setProperty('--pc', clamp((p - k * 0.12) / 0.7).toFixed(3)));
+});
+doc.querySelectorAll('.bt-sec').forEach(sec => {
+const r = sec.getBoundingClientRect();
+const p = tall ? 1 : clamp((vh - r.top) / (vh * 0.7));
+const btns = sec.querySelectorAll('.bt-a');
+btns.forEach((a, k) => {
+const b = clamp(p / 0.5);
+a.style.setProperty('--b', b.toFixed(3));
+a.style.setProperty('--g', clamp((p - 0.15) / 0.5).toFixed(3));
+});
+});
+};
+const onScroll = () => { if (!raf) raf = win.requestAnimationFrame(update); };
+win.addEventListener('scroll', onScroll, { passive: true });
+doc.addEventListener('scroll', onScroll, { passive: true, capture: true });
+win.addEventListener('resize', onScroll);
+update();
+})();
 </script>
 </body>
 </html>
