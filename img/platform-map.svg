@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 820" width="900" height="820" role="img" aria-labelledby="t d">
+  <title id="t">Autonodwell platform map: one home model in the middle</title>
+  <desc id="d">The Autonodwell platform and its one home model sit at the center, connected to landowners, licensed architects, and local trades and suppliers. Building departments, lenders, and shared cost and permit data link them around the outside.</desc>
+  <style>
+    .disp{font-family:Archivo,'Helvetica Neue',Arial,sans-serif;font-weight:700;letter-spacing:-0.02em}
+    .serif{font-family:Newsreader,Georgia,serif;font-style:italic;font-weight:350}
+    .mono{font-family:'IBM Plex Mono',Menlo,monospace;font-weight:500;letter-spacing:0.08em;text-transform:uppercase}
+  </style>
+  <rect width="900" height="820" fill="#D7EFFF"/>
+  <!-- blueprint grid -->
+  <g stroke="#351E28" stroke-opacity=".06" stroke-width="1">
+    <path d="M0 60H900M0 120H900M0 180H900M0 240H900M0 300H900M0 360H900M0 420H900M0 480H900M0 540H900M0 600H900M0 660H900M0 720H900M0 780H900"/>
+    <path d="M60 0V820M120 0V820M180 0V820M240 0V820M300 0V820M360 0V820M420 0V820M480 0V820M540 0V820M600 0V820M660 0V820M720 0V820M780 0V820M840 0V820"/>
+  </g>
+  <!-- title block -->
+  <text x="40" y="54" class="mono" font-size="12" fill="#6B5662">Autonodwell · Platform map</text>
+  <text x="40" y="92" class="disp" font-size="30" fill="#351E28">One model. Everyone on the same page.</text>
+  <!-- outer ring -->
+  <circle cx="450" cy="440" r="250" fill="none" stroke="#351E28" stroke-opacity=".45" stroke-width="1.2" stroke-dasharray="3 6"/>
+  <!-- spokes -->
+  <g stroke="#351E28" stroke-width="1.5">
+    <line x1="450" y1="315" x2="450" y2="275"/>
+    <line x1="341.7" y1="502.5" x2="307" y2="522.5"/>
+    <line x1="558.3" y1="502.5" x2="593" y2="522.5"/>
+  </g>
+  <!-- ring labels -->
+  <g class="mono" font-size="12" fill="#351E28" text-anchor="middle">
+    <rect x="128" y="300" width="196" height="26" fill="#D7EFFF"/>
+    <text x="226" y="318">Building departments</text>
+    <rect x="606" y="300" width="96" height="26" fill="#D7EFFF"/>
+    <text x="654" y="318">Lenders</text>
+    <rect x="310" y="677" width="280" height="26" fill="#D7EFFF"/>
+    <text x="450" y="695">Shared cost &amp; permit data</text>
+  </g>
+  <!-- center -->
+  <circle cx="450" cy="440" r="125" fill="#EAF7FF" stroke="#FF5C34" stroke-width="2.5"/>
+  <text x="450" y="392" class="mono" font-size="12" fill="#FF5C34" text-anchor="middle">Autonodwell</text>
+  <text x="450" y="432" class="disp" font-size="30" fill="#351E28" text-anchor="middle">One home</text>
+  <text x="450" y="466" class="disp" font-size="30" fill="#351E28" text-anchor="middle">model</text>
+  <text x="450" y="498" class="mono" font-size="10.5" fill="#6B5662" text-anchor="middle">Estimate · Permit set</text>
+  <text x="450" y="515" class="mono" font-size="10.5" fill="#6B5662" text-anchor="middle">Kit · Bid packages</text>
+  <!-- nodes -->
+  <g fill="#EAF7FF" stroke="#351E28" stroke-width="1.5">
+    <circle cx="450" cy="190" r="85"/>
+    <circle cx="233.5" cy="565" r="85"/>
+    <circle cx="666.5" cy="565" r="85"/>
+  </g>
+  <g class="disp" fill="#351E28" text-anchor="middle" font-size="21">
+    <text x="450" y="198">Landowners</text>
+    <text x="233.5" y="553">Licensed</text>
+    <text x="233.5" y="578">architects</text>
+    <text x="666.5" y="550">Local trades</text>
+    <text x="666.5" y="575">&amp; suppliers</text>
+  </g>
+  <g class="mono" font-size="10" fill="#6B5662" text-anchor="middle">
+    <text x="450" y="222">Budget · Land · Goal</text>
+    <text x="233.5" y="602">Design · Stamp</text>
+    <text x="233.5" y="617">Submit</text>
+    <text x="666.5" y="601">Cut · Ship · Build</text>
+  </g>
+  <!-- footer -->
+  <line x1="40" y1="752" x2="860" y2="752" stroke="#351E28" stroke-opacity=".16"/>
+  <text x="40" y="786" class="serif" font-size="20" fill="#351E28">We organize the industry around one shared plan.</text>
+</svg>
