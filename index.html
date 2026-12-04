@@ -2940,8 +2940,8 @@ document.querySelectorAll("template[data-page]").forEach(t => t.replaceWith(t.co
     "floor-lvp": "Living room with luxury vinyl plank floors", "floor-oak": "Living room with white oak floors", "floor-tile": "Living room with porcelain tile floors", "floor-concrete": "Living room with polished concrete floors" };
   const finishPic = slug => {
     if (slug.startsWith("siding-")) {
-      if (a.style === "mcm" && a.stories === 2) return null;
-      return { src: `img/finishes/${a.style}-${slug.slice(7)}.jpg`, alt: `${styleOf().name} home with ${FIN_ALT[slug]}, concept rendering` };
+      const two = a.style === "mcm" && a.stories === 2;
+      return { src: `img/finishes/${two ? "mcm2" : a.style}-${slug.slice(7)}.jpg`, alt: `${two ? "Two-story " : ""}${styleOf().name} home with ${FIN_ALT[slug]}, concept rendering` };
     }
     return FIN_ALT[slug] ? { src: `img/finishes/${slug}.jpg`, alt: `${FIN_ALT[slug]}, concept rendering` } : null;
   };
