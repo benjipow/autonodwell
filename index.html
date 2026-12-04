@@ -1050,6 +1050,31 @@ header.site .cta.head:hover{background:#351E28;border-color:#351E28;color:#E9F05
 .ps-core-in{cursor:pointer;outline:none;transform-box:view-box;transform-origin:500px 430px;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .ps-core-in:hover,.ps-core-in:focus-visible{transform:scale(1.1)}
 @media (max-width:760px){.ps-track{margin:0 0 40px !important;height:calc(100svh * 6) !important}.ps-caps{height:84px}.ps-svg{width:min(100%, calc((100svh - 130px) * 1000 / 860))}.ps-lab{font-size:27px}.ps-pilltxt{font-size:16px}}
+
+/* Homepage 3D home (three.js; model in /img/home/bungalow.glb) */
+.h3-canvas canvas{display:block;width:100%;height:100%}
+.h3-fallback{display:none}
+.h3-nogl .h3-fallback{display:block}
+.h3-track.is-static{height:auto !important}
+.h3-track.is-static .h3-stage{position:relative !important;height:820px !important}
+/* Liquid Glass buttons */
+.lg{position:relative;isolation:isolate;overflow:hidden;-webkit-backdrop-filter:blur(16px) saturate(180%);backdrop-filter:blur(16px) saturate(180%);border:1px solid rgba(255,255,255,.5) !important;box-shadow:inset 0 1px 1px rgba(255,255,255,.8),inset 0 -3px 8px rgba(255,255,255,.16),inset 0 0 0 1px rgba(255,255,255,.1),0 12px 32px -10px rgba(18,18,18,.38);transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s ease,background-color .4s ease}
+.lg::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(160px 110px at var(--mx,28%) var(--my,0%),rgba(255,255,255,.6),rgba(255,255,255,0) 70%),linear-gradient(180deg,rgba(255,255,255,.38) 0%,rgba(255,255,255,0) 46%);transition:opacity .3s}
+.lg::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(0deg,rgba(255,255,255,.22) 0%,rgba(255,255,255,0) 28%)}
+.lg:hover,.lg:focus-visible{transform:translateY(-2px) scale(1.02);box-shadow:inset 0 1px 1px rgba(255,255,255,.9),inset 0 -3px 10px rgba(255,255,255,.22),inset 0 0 0 1px rgba(255,255,255,.14),0 18px 40px -12px rgba(18,18,18,.45)}
+.lg:active{transform:scale(.985)}
+.lg-clear{background:rgba(255,255,255,.14) !important;color:#FFFFFF !important}
+.lg-yellow{background:rgba(233,240,86,.82) !important;color:#121212 !important}
+.lg-orange{background:rgba(255,92,52,.84) !important;color:#121212 !important}
+.lg-dark{background:rgba(18,18,18,.58) !important;color:#EAF7FF !important}
+.bt-a.lg{border-width:0 !important;box-shadow:inset 0 1px 1px rgba(255,255,255,.8),inset 0 -6px 18px rgba(255,255,255,.18)}
+.bt-a.lg:hover{transform:none;filter:brightness(1.04)}
+.bt-a.lg::before{opacity:0}.bt-a.lg:hover::before{opacity:.75}
+.pr-btn.lg{background:linear-gradient(rgba(215,239,255,.9),rgba(215,239,255,.9)) left/0% 100% no-repeat,rgba(255,255,255,.16) !important;color:#FFFFFF !important;transition:background-size .55s cubic-bezier(.2,.7,.2,1),color .35s ease,transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s ease}
+.pr-btn.lg:hover,.pr-card:focus-visible .pr-btn.lg{background-size:100% 100%,auto !important;color:#351E28 !important}
+header.site .cta.head.lg:hover{background:rgba(233,240,86,.92) !important;color:#121212 !important}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.lg-clear{background:rgba(53,30,40,.55) !important}}
+@media (max-width:760px){header.site .cta.head{display:none !important}}
 </style>
 <script type="application/ld+json" id="ld-site">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.autonodwell.com/#organization", "name": "Autonodwell", "url": "https://www.autonodwell.com/", "logo": {"@type": "ImageObject", "url": "https://www.autonodwell.com/logo.png", "width": 512, "height": 477}, "image": "https://www.autonodwell.com/img/og-image.jpg?v=3", "description": "Autonodwell connects landowners with a licensed architect, a home cost estimate and a permit roadmap for their land, before they commit.", "founder": {"@type": "Person", "@id": "https://www.autonodwell.com/#sarah-sapone", "name": "Sarah Sapone", "jobTitle": "Founder and CEO", "honorificSuffix": "AIA, NCARB", "description": "Licensed California architect", "image": "https://www.autonodwell.com/img/sarah.jpg"}, "areaServed": {"@type": "Country", "name": "United States"}, "knowsAbout": ["custom home design", "home affordability", "homebuilding costs", "factory-built homes", "construction financing"]}, {"@type": "WebSite", "@id": "https://www.autonodwell.com/#website", "name": "Autonodwell", "url": "https://www.autonodwell.com/", "publisher": {"@id": "https://www.autonodwell.com/#organization"}, "inLanguage": "en-US"}]}</script>
 <script type="application/ld+json" id="ld-page">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://www.autonodwell.com/#webpage", "url": "https://www.autonodwell.com/", "name": "Custom Homebuilding Made More Attainable | Autonodwell", "description": "Choose a thoughtfully designed home for your land. Get a cost estimate, permit roadmap and licensed architect. Built for landowners planning a home, ADU or rental.", "isPartOf": {"@id": "https://www.autonodwell.com/#website"}, "about": {"@id": "https://www.autonodwell.com/#organization"}, "inLanguage": "en-US"}</script>
@@ -1075,7 +1100,7 @@ header.site .cta.head:hover{background:#351E28;border-color:#351E28;color:#E9F05
         <li><a href="/partner" data-route="partner" data-anchor="inquiry">Contact</a></li>
       </ul>
     </nav>
-    <a class="cta head" href="#start" data-quiz>Design Your Dream Home</a>
+    <a class="cta head lg lg-yellow" href="#start" data-quiz>Design Your Dream Home</a>
     <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><span></span><span></span></button>
   </div>
 </header>
@@ -1111,8 +1136,8 @@ header.site .cta.head:hover{background:#351E28;border-color:#351E28;color:#E9F05
 <h1 class="hp-h1" style="margin: 0 0 24px; font-size: 92px; line-height: .98; letter-spacing: -.035em; font-weight: 700; font-stretch: 112%; color: #D7EFFF; text-shadow: 0 2px 24px rgba(53,30,40,.45)">Making the American Dream <em style="font-family: Newsreader, Georgia, serif; font-weight: 400; color: #FF8A6B">buildable</em> again.</h1>
 <p style="margin: 0; font-family: Newsreader, Georgia, serif; font-size: 24px; line-height: 1.4; max-width: 40ch; color: #D7EFFF; text-shadow: 0 2px 24px rgba(53,30,40,.45)">A thoughtfully designed home with a licensed architect, a cost estimate and a permit roadmap, before you commit.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: center; margin-top: 36px">
-<a class="btn-p" href="#start" data-quiz style="background: #FF5C34; color: #121212; text-decoration: none; padding: 18px 28px; font-weight: 700">Design Your Dream Home, FREE!</a>
-<a href="/how-it-works" data-route="how-it-works" style="border: 1px solid #D7EFFF; color: #D7EFFF; text-decoration: none; padding: 18px 28px; font-weight: 600">See how it works</a>
+<a class="btn-p lg lg-orange" href="#start" data-quiz style="background: #FF5C34; color: #121212; text-decoration: none; padding: 18px 28px; font-weight: 700">Design Your Dream Home, FREE!</a>
+<a class="lg lg-clear" href="/how-it-works" data-route="how-it-works" style="border: 1px solid #D7EFFF; color: #D7EFFF; text-decoration: none; padding: 18px 28px; font-weight: 600">See how it works</a>
 </div>
 </div>
 </div>
@@ -1170,23 +1195,17 @@ header.site .cta.head:hover{background:#351E28;border-color:#351E28;color:#E9F05
 
 <section class="bt-sec" style="padding: 0; overflow: hidden">
 <div style="display: flex; flex-wrap: nowrap; gap: 0; overflow: hidden">
-<a class="bt-a" href="#start" data-quiz style="flex: 1 1 0; min-width: 0; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: clamp(56px, 7.7vw, 112px) clamp(16px, 3.4vw, 48px); background: #E9F056; color: #121212; text-decoration: none; border: 0; font-size: clamp(18px, 3vw, 44px); font-weight: 700; letter-spacing: -.02em; font-stretch: 110%"><span class="bt-t">Design Your Home</span><svg width="48" height="20" viewBox="0 0 48 20" aria-hidden="true"><path d="M0 10h44M36 2l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
-<a class="bt-a" href="/how-it-works" data-route="how-it-works" style="flex: 1 1 0; min-width: 0; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: clamp(56px, 7.7vw, 112px) clamp(16px, 3.4vw, 48px); background: #FF5C34; color: #121212; text-decoration: none; border: 0; font-size: clamp(18px, 3vw, 44px); font-weight: 700; letter-spacing: -.02em; font-stretch: 110%"><span class="bt-t">Learn How It Works</span><svg width="48" height="20" viewBox="0 0 48 20" aria-hidden="true"><path d="M0 10h44M36 2l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+<a class="bt-a lg lg-yellow" href="#start" data-quiz style="flex: 1 1 0; min-width: 0; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: clamp(56px, 7.7vw, 112px) clamp(16px, 3.4vw, 48px); background: #E9F056; color: #121212; text-decoration: none; border: 0; font-size: clamp(18px, 3vw, 44px); font-weight: 700; letter-spacing: -.02em; font-stretch: 110%"><span class="bt-t">Design Your Home</span><svg width="48" height="20" viewBox="0 0 48 20" aria-hidden="true"><path d="M0 10h44M36 2l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+<a class="bt-a lg lg-orange" href="/how-it-works" data-route="how-it-works" style="flex: 1 1 0; min-width: 0; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: clamp(56px, 7.7vw, 112px) clamp(16px, 3.4vw, 48px); background: #FF5C34; color: #121212; text-decoration: none; border: 0; font-size: clamp(18px, 3vw, 44px); font-weight: 700; letter-spacing: -.02em; font-stretch: 110%"><span class="bt-t">Learn How It Works</span><svg width="48" height="20" viewBox="0 0 48 20" aria-hidden="true"><path d="M0 10h44M36 2l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
 </div>
 </section>
 
-<section class="tr-track" aria-label="From design to a finished home" style="height: calc(100svh * 4); background: #D7EFFF">
-<div class="tr-stage" style="position: sticky; top: 0; height: 100svh; overflow: hidden; background: #D7EFFF">
-<div class="tr-grid" aria-hidden="true" style="position: absolute; inset: 0; background-image: linear-gradient(rgba(53,30,40,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(53,30,40,.07) 1px, transparent 1px); background-size: 48px 48px"></div>
-<div class="tr-model" style="position: absolute; inset: 0">
-<img class="tr-lines" src="/img/home/iso-lines.jpg" alt="" style="position: absolute; left: 50%; top: 54%; width: min(82vw, 1100px); max-height: 78svh; object-fit: contain; mix-blend-mode: multiply">
-<img class="tr-clay" src="/img/home/iso-clay.jpg" alt="" style="position: absolute; left: 50%; top: 54%; width: min(82vw, 1100px); max-height: 78svh; object-fit: contain; mix-blend-mode: multiply">
-<img class="tr-iso" src="/img/home/ext-iso.jpg" alt="An Autonodwell craftsman home on its lot" style="position: absolute; left: 50%; top: 54%; width: min(82vw, 1100px); max-height: 78svh; object-fit: contain; mix-blend-mode: multiply">
-</div>
-<img class="tr-front" src="/img/home/ext-front.jpg" alt="The finished home at dusk" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform-origin: 50% 60%">
-<div class="tr-shade" aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(18,18,18,0) 50%, rgba(18,18,18,.5) 100%); pointer-events: none"></div>
-<p class="tr-cap tr-cap0" style="position: absolute; left: 50%; transform: translateX(-50%); margin: 0; width: min(90%, 900px); text-align: center; top: clamp(32px, 8svh, 88px); font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; font-size: clamp(34px, 4.6vw, 72px); line-height: 1; letter-spacing: -.03em; font-weight: 700; font-stretch: 112%; color: #351E28">Designed for your land.</p>
-
+<section class="h3-track" data-model="/img/home/bungalow.glb" aria-label="A home designed for your land, shown in 3D from site plan to finished home" style="position: relative; height: calc(100svh * 5); background: #D7EFFF">
+<div class="h3-stage" style="position: sticky; top: 0; height: 100svh; overflow: hidden; background: #D7EFFF">
+<div class="h3-canvas" style="position: absolute; inset: 0"></div>
+<img class="h3-photo" data-h3-fade=".7,.9" src="/img/home/ext-front.jpg" alt="" aria-hidden="true" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transform-origin: 50% 60%; pointer-events: none">
+<img class="h3-fallback" src="/img/home/ext-front.jpg" alt="A finished Autonodwell home at dusk" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+<p data-h3-cap="-1,.38" style="position: absolute; left: 50%; top: clamp(88px, 12svh, 120px); transform: translateX(-50%); margin: 0; width: min(90%, 900px); text-align: center; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; font-size: clamp(34px, 4.6vw, 72px); line-height: 1; letter-spacing: -.03em; font-weight: 700; font-stretch: 112%; color: #351E28; pointer-events: none">Designed for your land.</p>
 </div>
 </section>
 
@@ -1199,7 +1218,7 @@ header.site .cta.head:hover{background:#351E28;border-color:#351E28;color:#E9F05
 <h2 style="margin: 14px 0 0; font-size: clamp(40px, 5vw, 76px); line-height: 1; letter-spacing: -.035em; font-weight: 700; font-stretch: 112%; color: #EAF7FF">Compact Home</h2></div>
 <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap">
 <p style="margin: 0; font-size: 17px; line-height: 1.5; max-width: 34ch">Compact homes and ADUs, designed for your lot with a licensed architect.</p>
-<span class="pr-btn" style="color: #351E28; border-radius: 0; padding: 18px 30px; font-weight: 700; font-size: 15px; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap">Explore Homes</span></div>
+<span class="pr-btn lg" style="color: #351E28; border-radius: 0; padding: 18px 30px; font-weight: 700; font-size: 15px; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap">Explore Homes</span></div>
 </a>
 <a class="pr-card" href="#start" data-quiz style="position: relative; isolation: isolate; overflow: hidden; border-radius: 28px; min-height: clamp(420px, 70svh, 640px); display: flex; flex-direction: column; justify-content: space-between; padding: clamp(28px, 4vw, 56px); box-sizing: border-box; background: #351E28; color: #EAF7FF; text-decoration: none">
 <img class="pr-img" src="/img/home/mcm-2story-wing.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2">
@@ -1208,7 +1227,7 @@ header.site .cta.head:hover{background:#351E28;border-color:#351E28;color:#E9F05
 <h2 style="margin: 14px 0 0; font-size: clamp(40px, 5vw, 76px); line-height: 1; letter-spacing: -.035em; font-weight: 700; font-stretch: 112%; color: #EAF7FF">2 Bed – 3 Bed Homes</h2></div>
 <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap">
 <p style="margin: 0; font-size: 17px; line-height: 1.5; max-width: 34ch">Pre-designed family homes, or customize your floor plan.</p>
-<span class="pr-btn" style="color: #351E28; border-radius: 0; padding: 18px 30px; font-weight: 700; font-size: 15px; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap">Explore homes</span></div>
+<span class="pr-btn lg" style="color: #351E28; border-radius: 0; padding: 18px 30px; font-weight: 700; font-size: 15px; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap">Explore homes</span></div>
 </a>
 </div>
 </section>
@@ -1243,7 +1262,7 @@ header.site .cta.head:hover{background:#351E28;border-color:#351E28;color:#E9F05
   <section class="hp-close" style="background: #FF5C34; padding: clamp(56px, 7vw, 104px) var(--gutter, 56px)">
     <div style="max-width: 1328px; margin: 0 auto; display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; flex-wrap: wrap">
       <div><span class="mono" style="color: #121212">Free · No commitment</span><h2 style="margin: 16px 0 0; font-size: clamp(40px, 5vw, 64px); line-height: 1; letter-spacing: -.03em; font-weight: 700; font-stretch: 112%; color: #121212; max-width: 16ch">See what your home will cost.</h2></div>
-      <a href="#start" data-quiz style="background: #121212; color: #EAF7FF; text-decoration: none; padding: 20px 32px; font-weight: 700; font-size: 18px">Design Your Dream Home, FREE!</a>
+      <a class="lg lg-dark" href="#start" data-quiz style="background: #121212; color: #EAF7FF; text-decoration: none; padding: 20px 32px; font-weight: 700; font-size: 18px">Design Your Dream Home, FREE!</a>
     </div>
   </section>
 </article>
@@ -3582,6 +3601,18 @@ window.addEventListener('resize', go);
 window.addEventListener('popstate', go);
 document.addEventListener('click', () => setTimeout(go, 60));
 go();
+})();
+</script>
+<script>
+/* Liquid Glass highlight follows the pointer */
+document.addEventListener('pointermove', e => { const el = e.target.closest && e.target.closest('.lg'); if (!el) return; const r = el.getBoundingClientRect(); el.style.setProperty('--mx', (e.clientX - r.left) + 'px'); el.style.setProperty('--my', (e.clientY - r.top) + 'px'); }, { passive: true });
+/* Homepage 3D home: load three.js only when the section is near */
+(function () {
+  const tracks = document.querySelectorAll('.h3-track'); if (!tracks.length) return;
+  let loading = false;
+  const mount = () => tracks.forEach(t => { if (!t._h3 && window.AutonodwellHome3D) t._h3 = window.AutonodwellHome3D.mount(t, { modelUrl: t.dataset.model || '' }); });
+  const load = () => { if (loading) return; loading = true; const sc = document.createElement('script'); sc.src = '/js/home3d.js'; sc.onload = mount; sc.onerror = () => tracks.forEach(t => t.classList.add('h3-nogl')); document.head.appendChild(sc); };
+  if ('IntersectionObserver' in window) { const io = new IntersectionObserver(es => { if (es.some(x => x.isIntersecting)) { load(); io.disconnect(); } }, { rootMargin: '1200px 0px' }); tracks.forEach(t => io.observe(t)); } else load();
 })();
 </script>
 </body>
