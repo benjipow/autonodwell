@@ -1,3 +1,6 @@
 # Keep the app source in /autonodwell-app out of the public website
 /autonodwell-app /  302
 /autonodwell-app/* /  302
+# Keep the Ad Lab source out of the public website
+/ad-lab /  302
+/ad-lab/* /  302

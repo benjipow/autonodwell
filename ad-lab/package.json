@@ -1,0 +1,20 @@
+{
+  "name": "ad-lab",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc -p .",
+    "deploy": "wrangler deploy",
+    "db:init": "wrangler d1 execute ad-lab --remote --file=schema.sql"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261203.1",
+    "@types/better-sqlite3": "^9.6.0",
+    "better-sqlite3": "^13.2.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.171.0"
+  },
+  "private": true,
+  "type": "module"
+}
